@@ -11,6 +11,7 @@ import { PostHeroOfficeListings } from '@/components/sections/post-hero-office-l
 import { Phone, MapPin, ArrowRight, Sparkles, TrendingUp, DollarSign, Calendar, Bed, Bath, Square, ExternalLink, ChevronDown } from 'lucide-react';
 import FloatingActionButton from '@/components/ui/FloatingActionButton';
 import ScrollToTop from '@/components/ui/ScrollToTop';
+import { GBP_OFFICE_ADDRESS, getGbpLinks, getGbpMapEmbedUrl, gbpTelHref } from '@/lib/gbp';
 
 export default function Home() {
   const faqTeasers = [
@@ -27,6 +28,7 @@ export default function Home() {
       a: 'Use the dedicated communities and search pages for the most complete and current inventory.',
     },
   ];
+  const { directions: directionsUrl, reviews: reviewsUrl, reviewsLabel } = getGbpLinks();
 
   return (
     <div className="flex min-h-screen flex-col font-secondary text-text-light dark-luxury-bg">
@@ -246,6 +248,32 @@ export default function Home() {
         </section>
 
         <HomeEvaluationSection />
+
+        <section className="dark-luxury-bg">
+          <div className="section-shell">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+              <div>
+                <h2 className="text-4xl font-bold text-[#f0eaff] mb-4">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
+                <p className="text-lg text-[#9b8ecf] mb-2">{GBP_OFFICE_ADDRESS}</p>
+                <p className="text-lg text-[#9b8ecf] mb-8">Call, get directions, or read reviews on Google.</p>
+                <div className="flex flex-wrap gap-4">
+                  <a href={gbpTelHref()} className="btn-primary">Call (702) 500-0607</a>
+                  <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">Get Directions</a>
+                  <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">{reviewsLabel}</a>
+                </div>
+              </div>
+              <div className="property-glass-card overflow-hidden">
+                <iframe
+                  title="Google Map - Dr. Jan Duffy office, The Vistas Summerlin"
+                  src={getGbpMapEmbedUrl()}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="h-80 w-full"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* FAQ Teasers (full answers on /faq) */}
         <section className="dark-luxury-bg">
