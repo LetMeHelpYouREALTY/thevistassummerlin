@@ -25,6 +25,5 @@ export default function robots(): MetadataRoute.Robots {
       `${site}/image-sitemap.xml`,
       `${site}/feed.xml`,
     ],
-    host: site,
   }
 }
