@@ -6,7 +6,6 @@ import "@/styles/realscout-widgets.css";
 import Script from 'next/script';
 import { 
   RealEstateExpertSchema, 
-  RealEstateListingSchema,
   WebsiteSchema,
   OrganizationSchema,
   ReviewSchema,
@@ -173,7 +172,6 @@ export default function RootLayout({
         
         {/* 2025 SEO Schema Markup */}
         <RealEstateExpertSchema />
-        <RealEstateListingSchema />
         <WebsiteSchema />
         <OrganizationSchema />
         <ReviewSchema />

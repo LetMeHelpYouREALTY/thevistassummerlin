@@ -122,63 +122,6 @@ export function LocalBusinessSchema() {
   return null;
 }
 
-// Real Estate Listing Schema
-export function RealEstateListingSchema() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "RealEstateListing",
-    "name": "Luxury Homes in The Vistas Summerlin",
-    "description": "Discover luxury homes for sale in The Vistas Summerlin, Las Vegas's premier master-planned community.",
-    "url": `${siteUrl}/search`,
-    "priceRange": "$800,000 - $2,500,000+",
-    "numberOfRooms": "4-6 bedrooms",
-    "floorSize": {
-      "@type": "QuantitativeValue",
-      "minValue": "2500",
-      "maxValue": "5000",
-      "unitCode": "SQF"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Las Vegas",
-      "addressRegion": "NV",
-      "postalCode": "89138",
-      "addressCountry": "US"
-    },
-    "amenityFeature": [
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Golf Course Access",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Community Pool",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Tennis Courts",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Walking Trails",
-        "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Mountain Views",
-        "value": true
-      }
-    ],
-    "datePosted": new Date().toISOString(),
-    "validThrough": new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString()
-  };
-
-  return <JsonLd id="real-estate-listing-schema" data={schema} />;
-}
-
 // Website Schema
 export function WebsiteSchema() {
   const schema = {

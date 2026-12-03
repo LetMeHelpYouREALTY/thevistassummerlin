@@ -31,7 +31,6 @@ export default function robots(): MetadataRoute.Robots {
     sitemap: [
       `${site}/sitemap.xml`,
       `${site}/image-sitemap.xml`,
-      `${site}/feed.xml`,
     ],
   }
 }
