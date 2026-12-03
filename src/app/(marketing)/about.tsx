@@ -35,7 +35,7 @@ export default function About() {
           </div>
           <div className="relative h-96 rounded-2xl shadow-2xl overflow-hidden">
             <Image 
-              src="https://placehold.co/600x400/0A2540/FFF?text=Dr.+Jan+Duffy" 
+              src="/images/dr-jan-duffy.png"
               alt="Dr. Jan Duffy - Real Estate Expert in The Vistas Summerlin"
               layout="fill"
               objectFit="cover"

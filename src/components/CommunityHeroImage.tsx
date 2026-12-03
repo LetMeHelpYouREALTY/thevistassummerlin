@@ -19,7 +19,7 @@ export default function CommunityHeroImage({ name, imgSrc, children }: Community
         layout="fill"
         objectFit="cover"
         className="transform transition-transform duration-300 ease-in-out"
-        onError={() => setSrc("https://placehold.co/1200x400/0A2540/FFF?text=Image+Not+Found")}
+        onError={() => setSrc("/images/generated/community-fallback.jpg")}
         priority
       />
       <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center text-white p-4">

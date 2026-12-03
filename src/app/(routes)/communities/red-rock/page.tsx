@@ -121,9 +121,9 @@ const CommunityHero = () => (
           <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-300">
             <Image
               src="/subcommunities/red-rock-canyon.jpg"
-              alt="Red Rock Canyon Views"
+              alt="Illustration of Red Rock Canyon views near The Vistas Summerlin"
               width={600}
-              height={400}
+              height={800}
               className="rounded-2xl shadow-xl"
               priority
             />

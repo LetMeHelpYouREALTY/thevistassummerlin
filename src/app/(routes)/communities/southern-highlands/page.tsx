@@ -124,9 +124,9 @@ const CommunityHero = () => (
           <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8 shadow-2xl hover:shadow-3xl transition-all duration-300">
             <Image
               src="/subcommunities/southern-highlands.jpg"
-              alt="Southern Highlands Luxury Community"
+              alt="Illustration of gated estate homes in Southern Highlands"
               width={600}
-              height={400}
+              height={800}
               className="rounded-2xl shadow-xl"
               priority
             />
