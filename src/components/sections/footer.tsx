@@ -92,7 +92,7 @@ export default function Footer() {
 
             {/* Social Links */}
             <div className="mt-8">
-              <h4 className="text-lg font-semibold mb-4">Follow Us</h4>
+              <h3 className="text-lg font-semibold mb-4">Follow Us</h3>
               <div className="flex space-x-4">
                 {socialLinks.map((social) => {
                   const IconComponent = social.icon;
@@ -113,7 +113,7 @@ export default function Footer() {
 
           {/* Communities */}
           <div>
-            <h4 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Communities</h4>
+            <h3 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Communities</h3>
             <ul className="space-y-3">
               {footerLinks.communities.map((link) => (
                 <li key={link.name}>
@@ -131,7 +131,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Services</h4>
+            <h3 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Services</h3>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.name}>
@@ -149,7 +149,7 @@ export default function Footer() {
 
           {/* Resources */}
           <div>
-            <h4 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Resources</h4>
+            <h3 className="text-sm font-semibold mb-6 uppercase tracking-[0.12em] text-[#D4A843]">Resources</h3>
             <ul className="space-y-3">
               {footerLinks.resources.map((link) => (
                 <li key={link.name}>
@@ -176,9 +176,9 @@ export default function Footer() {
         {/* Newsletter Signup */}
         <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 mb-12">
           <div className="max-w-2xl mx-auto text-center">
-            <h4 className="text-2xl font-bold mb-4">
+            <h3 className="text-2xl font-bold mb-4">
               Stay Updated with Market Insights
-            </h4>
+            </h3>
             <p className="text-blue-100 mb-6">
               Get the latest market updates and property alerts delivered to your inbox.
             </p>
