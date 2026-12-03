@@ -40,7 +40,7 @@ export default function ReviewCollectionWidget() {
             Thank You for Your Review!
           </h3>
           <p className="text-gray-600 mb-6">
-            Your feedback helps other families find the perfect real estate expert.
+            Your feedback helps future clients find the perfect real estate expert.
           </p>
           <div className="flex items-center justify-center space-x-2 text-green-600">
             <Sparkles className="w-5 h-5" />
@@ -87,7 +87,7 @@ export default function ReviewCollectionWidget() {
           </h2>
           
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Your review helps families discover the exceptional service Dr. Jan Duffy provides in The Vistas Summerlin
+            Your review helps future clients discover the exceptional service Dr. Jan Duffy provides in The Vistas Summerlin
           </p>
         </div>
 
@@ -104,7 +104,7 @@ export default function ReviewCollectionWidget() {
               </h3>
               
               <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-                Share your experience and help other families discover the exceptional service 
+                Share your experience and help future clients discover the exceptional service 
                 that makes The Vistas Summerlin real estate journey unforgettable.
               </p>
 
@@ -121,17 +121,17 @@ export default function ReviewCollectionWidget() {
                 <div className="bg-gradient-to-br from-pink-50 to-pink-100 rounded-2xl p-6">
                   <div className="flex items-center justify-center space-x-2 mb-2">
                     <Users className="w-6 h-6 text-blue-500" />
-                    <span className="text-2xl font-bold text-gray-900">150+</span>
+                    <span className="text-2xl font-bold text-gray-900">28</span>
                   </div>
-                  <p className="text-gray-600 font-medium">Happy Families</p>
+                  <p className="text-gray-600 font-medium">Vistas subcommunities tracked</p>
                 </div>
                 
                 <div className="bg-gradient-to-br from-rose-50 to-rose-100 rounded-2xl p-6">
                   <div className="flex items-center justify-center space-x-2 mb-2">
                     <Award className="w-6 h-6 text-green-500" />
-                    <span className="text-2xl font-bold text-gray-900">15+</span>
+                    <span className="text-2xl font-bold text-gray-900">2007</span>
                   </div>
-                  <p className="text-gray-600 font-medium">Years Experience</p>
+                  <p className="text-gray-600 font-medium">Business established</p>
                 </div>
               </div>
 
@@ -152,7 +152,7 @@ export default function ReviewCollectionWidget() {
                 Share Your Experience
               </h3>
               <p className="text-gray-600">
-                Your feedback helps other families make informed decisions
+                Your feedback helps future clients make informed decisions
               </p>
             </div>
 

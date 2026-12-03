@@ -77,28 +77,6 @@ export default function SummerfieldPage() {
               </p>
 
               {/* Community Stats */}
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <DollarSign className="w-8 h-8 text-yellow-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">$500K+</div>
-                  <div className="text-yellow-200 text-sm">Starting Price</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Home className="w-8 h-8 text-yellow-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">28+</div>
-                  <div className="text-yellow-200 text-sm">Homes Available</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Star className="w-8 h-8 text-yellow-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">4.6</div>
-                  <div className="text-yellow-200 text-sm">Community Rating</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Users className="w-8 h-8 text-orange-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">1,100+</div>
-                  <div className="text-yellow-200 text-sm">Residents</div>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -158,10 +136,10 @@ export default function SummerfieldPage() {
                   </h3>
                   
                   <p className="mb-6">
-                    Summerfield is designed for families who appreciate summer activities 
+                    Summerfield is designed for buyers who appreciate summer activities 
                     and community spirit. This welcoming community features homes with 
                     family amenities, community pools, and access to playgrounds and 
-                    walking trails perfect for active families.
+                    walking trails perfect for active residents.
                   </p>
                   
                   <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -239,7 +217,7 @@ export default function SummerfieldPage() {
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Playground</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Safe, modern playground equipment designed for children 
+                  Modern playground equipment 
                   of all ages with soft surfacing and shade structures.
                 </p>
               </div>

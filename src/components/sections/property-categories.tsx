@@ -227,18 +227,14 @@ export default function PropertyCategories() {
           <div className="mt-12 pt-12 border-t border-gray-200">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
               <div className="bg-blue-50 rounded-2xl p-6 hover:bg-blue-100 transition-all duration-300 hover:scale-105 group">
-                <div className="text-3xl font-bold text-blue-600 mb-2 group-hover:scale-110 transition-transform">550+</div>
-                <div className="text-gray-600">Total Properties</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2 group-hover:scale-110 transition-transform">2007</div>
+                <div className="text-gray-600">Business established</div>
               </div>
               <div className="bg-purple-50 rounded-2xl p-6 hover:bg-purple-100 transition-all duration-300 hover:scale-105 group">
                 <div className="text-3xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform">28</div>
                 <div className="text-gray-600">Subcommunities</div>
               </div>
-              <div className="bg-green-50 rounded-2xl p-6 hover:bg-green-100 transition-all duration-300 hover:scale-105 group">
-                <div className="text-3xl font-bold text-green-600 mb-2 group-hover:scale-110 transition-transform">98%</div>
-                <div className="text-gray-600">Client Satisfaction</div>
               </div>
-            </div>
           </div>
         </div>
       </div>

@@ -162,8 +162,7 @@ export default function SellPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Local Expert</h3>
               <p className="text-gray-700">
-                15+ years specializing in The Vistas Summerlin. Deep knowledge of local market trends, 
-                pricing, and buyer preferences.
+                Focused on The Vistas Summerlin's 28 subcommunities. Pricing and marketing use recent closings in your subcommunity, not a citywide average.
               </p>
             </div>
 

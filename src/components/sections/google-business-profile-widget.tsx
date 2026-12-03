@@ -262,7 +262,7 @@ export default function GoogleBusinessProfileWidget() {
               Ready to Work with The Vistas Summerlin Expert?
             </h3>
             <p className="text-xl text-gray-600 mb-8">
-              Join 150+ families who chose Dr. Jan Duffy for their luxury real estate needs
+              Work with Dr. Jan Duffy on your next move in The Vistas Summerlin
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

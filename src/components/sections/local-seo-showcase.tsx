@@ -5,12 +5,10 @@ import { MapPin, Phone, Clock, Star, Users, TrendingUp, Award, CheckCircle, Spar
 
 export default function LocalSEOShowcase() {
   const [stats, setStats] = useState({
-    googleRanking: 'Top 3',
-    localVisibility: '95%',
-    reviewCount: 150,
-    averageRating: 5.0,
-    responseTime: '< 2 hours',
-    marketShare: '23%'
+    googleRanking: '2007',
+    localVisibility: '28',
+        responseTime: 'Veteran-owned',
+    marketShare: 'Summerlin West'
   });
 
   const localKeywords = [
@@ -31,20 +29,20 @@ export default function LocalSEOShowcase() {
     },
     {
       icon: Star,
-      title: '4.9 Star Rating',
-      description: 'Consistently high client satisfaction',
+      title: 'Veteran-owned business',
+      description: 'Owner-operated Summerlin West practice',
       color: 'yellow'
     },
     {
       icon: TrendingUp,
-      title: 'Top 3 Local Rankings',
-      description: 'Dominating local search results',
+      title: '28 Vistas subcommunities',
+      description: 'Tracked closed sales across the village',
       color: 'green'
     },
     {
       icon: Users,
-      title: '150+ Happy Clients',
-      description: 'Families who found their dream homes',
+      title: 'Business established 2007',
+      description: 'Berkshire Hathaway HomeServices Nevada Properties',
       color: 'purple'
     }
   ];
@@ -96,25 +94,25 @@ export default function LocalSEOShowcase() {
             <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
               <h3 className="text-2xl font-bold text-white mb-6 flex items-center">
                 <TrendingUp className="w-6 h-6 mr-2 text-green-400" />
-                Search Performance
+                Business Profile
               </h3>
               
               <div className="grid grid-cols-2 gap-6">
                 <div className="text-center">
                   <div className="text-4xl font-bold text-green-400 mb-2">{stats.googleRanking}</div>
-                  <p className="text-blue-100">Google Ranking</p>
+                  <p className="text-blue-100">Business established</p>
                 </div>
                 <div className="text-center">
                   <div className="text-4xl font-bold text-blue-400 mb-2">{stats.localVisibility}</div>
-                  <p className="text-blue-100">Local Visibility</p>
+                  <p className="text-blue-100">Vistas subcommunities</p>
                 </div>
                 <div className="text-center">
                   <div className="text-4xl font-bold text-purple-400 mb-2">{stats.marketShare}</div>
-                  <p className="text-blue-100">Market Share</p>
+                  <p className="text-blue-100">Service area</p>
                 </div>
                 <div className="text-center">
                   <div className="text-4xl font-bold text-yellow-400 mb-2">{stats.responseTime}</div>
-                  <p className="text-blue-100">Response Time</p>
+                  <p className="text-blue-100">Ownership</p>
                 </div>
               </div>
             </div>
@@ -187,7 +185,7 @@ export default function LocalSEOShowcase() {
             </h3>
             
             <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-              Join 150+ families who chose the top-ranked real estate specialist 
+              Work with Dr. Jan Duffy on your next move 
               in The Vistas Summerlin community.
             </p>
             

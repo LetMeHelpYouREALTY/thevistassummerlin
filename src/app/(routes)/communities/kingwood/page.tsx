@@ -417,7 +417,7 @@ export default function KingwoodCommunityPage() {
       <section className="py-16 bg-gradient-to-br from-purple-600 to-purple-800 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6">
-            Ready to Join Kingwood's 322 Families?
+            Ready to Talk About Kingwood?
           </h2>
           <p className="text-xl text-purple-100 mb-8 max-w-3xl mx-auto">
             Experience the luxury lifestyle that Kingwood offers. Let Jan Duffy help you 

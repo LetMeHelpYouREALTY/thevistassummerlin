@@ -268,52 +268,7 @@ export default function KingwoodCommunityPage() {
                 </div>
               </div>
 
-              {/* Neighborhood Scores */}
-              <div className="bg-white rounded-3xl p-8 shadow-lg">
-                <h3 className="text-2xl font-bold mb-6 flex items-center">
-                  <Building className="mr-3 text-purple-600" /> 
-                  Neighborhood Scores
-                </h3>
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <Footprints className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Walk Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-14 h-2 bg-green-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">72</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <TrainFront className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Transit Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-10 h-2 bg-yellow-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">58</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <Bike className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Bike Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-12 h-2 bg-blue-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">68</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </aside>
+</aside>
           </div>
         </div>
       </section>

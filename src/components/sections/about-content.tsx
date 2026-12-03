@@ -36,11 +36,7 @@ export default function AboutContent() {
                 <div className="text-4xl font-primary font-medium text-primary-navy mb-3">15+</div>
                 <div className="text-lg font-secondary text-text-light">Years of Excellence</div>
               </div>
-              <div className="text-center p-6 bg-light-gray rounded-default">
-                <div className="text-4xl font-primary font-medium text-link-blue mb-3">98%</div>
-                <div className="text-lg font-secondary text-text-light">Client Satisfaction</div>
               </div>
-            </div>
             
             <div className="flex flex-col sm:flex-row gap-6">
               <Link 

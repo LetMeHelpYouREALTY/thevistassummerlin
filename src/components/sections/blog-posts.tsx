@@ -158,22 +158,22 @@ export default function BlogPosts() {
             <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-4">
               <TrendingUp className="w-6 h-6 text-blue-600" />
             </div>
-            <div className="text-2xl font-bold text-gray-900 mb-2">98%</div>
-            <div className="text-gray-600">Market Accuracy</div>
+            <div className="text-2xl font-bold text-gray-900 mb-2">2007</div>
+            <div className="text-gray-600">Business established</div>
           </div>
           <div className="text-center bg-white/80 backdrop-blur-sm rounded-2xl p-6 border border-white/50">
             <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-4">
               <Users className="w-6 h-6 text-green-600" />
             </div>
-            <div className="text-2xl font-bold text-gray-900 mb-2">500+</div>
-            <div className="text-gray-600">Happy Clients</div>
+            <div className="text-2xl font-bold text-gray-900 mb-2">28</div>
+            <div className="text-gray-600">Vistas subcommunities tracked</div>
           </div>
           <div className="text-center bg-white/80 backdrop-blur-sm rounded-2xl p-6 border border-white/50">
             <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mx-auto mb-4">
               <Star className="w-6 h-6 text-purple-600" />
             </div>
-            <div className="text-2xl font-bold text-gray-900 mb-2">15+</div>
-            <div className="text-gray-600">Years Experience</div>
+            <div className="text-2xl font-bold text-gray-900 mb-2">Summerlin West</div>
+            <div className="text-gray-600">Service area</div>
           </div>
         </div>
 

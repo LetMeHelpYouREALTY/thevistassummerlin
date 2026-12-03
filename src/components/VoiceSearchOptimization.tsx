@@ -15,7 +15,7 @@ export function VoiceSearchFAQ() {
     },
     {
       question: "What schools serve The Vistas Summerlin?",
-      answer: "The Vistas Summerlin is served by Palo Verde High School, Sig Rogich Middle School, and several top-rated elementary schools including Ernest May Elementary.",
+      answer: "The Vistas Summerlin is served by Clark County School District public schools. School assignments are set by address, so check the current assignment for any specific home with the district.",
       voiceQuery: "What schools are near The Vistas Summerlin?"
     },
     {
@@ -80,23 +80,23 @@ export function AnswerEngineOptimization() {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <div className="text-center p-6 bg-blue-50 rounded-lg">
-            <div className="text-3xl font-bold text-blue-600 mb-2">$800K+</div>
-            <div className="text-gray-700">Starting Home Prices</div>
+            <div className="text-3xl font-bold text-blue-600 mb-2">28</div>
+            <div className="text-gray-700">Vistas subcommunities</div>
           </div>
           
           <div className="text-center p-6 bg-green-50 rounded-lg">
             <div className="text-3xl font-bold text-green-600 mb-2">28</div>
-            <div className="text-gray-700">Subcommunities</div>
+            <div className="text-gray-700">Summerlin West</div>
           </div>
           
           <div className="text-center p-6 bg-purple-50 rounded-lg">
-            <div className="text-3xl font-bold text-purple-600 mb-2">15+</div>
-            <div className="text-gray-700">Years Experience</div>
+            <div className="text-3xl font-bold text-purple-600 mb-2">2007</div>
+            <div className="text-gray-700">Business established</div>
           </div>
           
           <div className="text-center p-6 bg-orange-50 rounded-lg">
-            <div className="text-3xl font-bold text-orange-600 mb-2">A+</div>
-            <div className="text-gray-700">Rated Schools</div>
+            <div className="text-3xl font-bold text-orange-600 mb-2">NV</div>
+            <div className="text-gray-700">Nevada license S.0197614.LLC</div>
           </div>
         </div>
         

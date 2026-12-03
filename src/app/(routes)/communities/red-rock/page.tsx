@@ -193,7 +193,7 @@ const CommunityFeatures = () => (
           },
           {
             icon: Award,
-            title: "Nearby Public Schools",
+            title: "Public Schools",
             description: "public schools in the Summerlin district",
             color: "from-indigo-500 to-purple-500"
           }
@@ -269,71 +269,6 @@ const MarketData = () => (
             <h3 className="text-lg font-semibold text-red-200 mb-2">{stat.title}</h3>
             <p className="text-3xl font-bold text-white mb-2">{stat.value}</p>
             <p className="text-sm text-green-300">{stat.change}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-);
-
-// V0 Neighborhood Scores Section
-const NeighborhoodScores = () => (
-  <section className="py-24 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50 relative overflow-hidden">
-    {/* V0 Background Elements */}
-    <div className="absolute inset-0">
-      <div className="absolute top-10 right-10 w-64 h-64 bg-blue-200/30 rounded-full blur-2xl animate-pulse"></div>
-      <div className="absolute bottom-10 left-10 w-80 h-80 bg-indigo-200/30 rounded-full blur-2xl animate-pulse delay-1000"></div>
-    </div>
-
-    <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
-        <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-          Neighborhood Scores
-        </h2>
-        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-          Red Rock's walkability, transit, and lifestyle scores
-        </p>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-        {/* V0 Score Cards */}
-        {[
-          {
-            icon: Footprints,
-            title: "Walk Score",
-            score: "45",
-            description: "Car-dependent",
-            color: "from-orange-500 to-red-500"
-          },
-          {
-            icon: TrainFront,
-            title: "Transit Score",
-            score: "25",
-            description: "Minimal transit",
-            color: "from-blue-500 to-indigo-500"
-          },
-          {
-            icon: Bike,
-            title: "Bike Score",
-            score: "65",
-            description: "Bike-friendly",
-            color: "from-green-500 to-emerald-500"
-          },
-          {
-            icon: GraduationCap,
-            title: "School Rating",
-            score: "9.2",
-            description: "Nearby public schools",
-            color: "from-purple-500 to-pink-500"
-          }
-        ].map((score, index) => (
-          <div key={index} className="bg-white/80 backdrop-blur-sm border border-white/50 rounded-2xl p-6 text-center hover:shadow-2xl transition-all duration-300 hover:scale-105 shadow-xl">
-            <div className={`w-16 h-16 bg-gradient-to-r ${score.color} rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg`}>
-              <score.icon className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">{score.title}</h3>
-            <p className="text-4xl font-bold text-gray-900 mb-2">{score.score}</p>
-            <p className="text-sm text-gray-600">{score.description}</p>
           </div>
         ))}
       </div>
@@ -420,7 +355,6 @@ export default function RedRockCommunity() {
         <CommunityHero />
         <CommunityFeatures />
         <MarketData />
-        <NeighborhoodScores />
         <ListingsSection />
         <ContactSection />
       </main>

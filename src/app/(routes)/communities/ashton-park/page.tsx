@@ -78,28 +78,6 @@ export default function AshtonParkPage() {
               </p>
 
               {/* Community Stats */}
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <DollarSign className="w-8 h-8 text-green-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">$500K+</div>
-                  <div className="text-blue-200 text-sm">Starting Price</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Home className="w-8 h-8 text-blue-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">25+</div>
-                  <div className="text-blue-200 text-sm">Homes Available</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Star className="w-8 h-8 text-yellow-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">4.8</div>
-                  <div className="text-blue-200 text-sm">Community Rating</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Users className="w-8 h-8 text-purple-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">1,200+</div>
-                  <div className="text-blue-200 text-sm">Residents</div>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -159,7 +137,7 @@ export default function AshtonParkPage() {
                   </h3>
                   
                   <p className="mb-6">
-                    Ashton Park is designed for modern families who appreciate contemporary design 
+                    Ashton Park is designed for modern buyers who appreciate contemporary design 
                     and community amenities. This older community features homes with 
                     clean architectural lines, updated interiors, and private outdoor spaces 
                     perfect for entertaining and relaxation.

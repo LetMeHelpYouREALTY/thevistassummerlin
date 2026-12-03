@@ -8,7 +8,7 @@ const PropertySearchFallback: React.FC = () => {
           Las Vegas Real Estate Search
         </h3>
         <p className="text-gray-600 mb-6">
-          Property listings are temporarily unavailable. Please contact Dr. Janet Duffy for assistance.
+          Property listings are temporarily unavailable. Please contact Dr. Jan Duffy for assistance.
         </p>
         <div className="space-y-4">
           <button className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">

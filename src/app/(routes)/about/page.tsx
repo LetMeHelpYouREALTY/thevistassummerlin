@@ -91,12 +91,12 @@ export default function AboutPage() {
                     
                     <div className="grid grid-cols-2 gap-4 text-center">
                       <div className="bg-white/10 rounded-xl p-4 hover:bg-white/20 transition-all duration-300 hover:scale-105 group">
-                        <div className="text-2xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">12+</div>
-                        <div className="text-blue-200 text-sm">Years Experience</div>
+                        <div className="text-2xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">2007</div>
+                        <div className="text-blue-200 text-sm">Business established</div>
                       </div>
                       <div className="bg-white/10 rounded-xl p-4 hover:bg-white/20 transition-all duration-300 hover:scale-105 group">
-                        <div className="text-2xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">150+</div>
-                        <div className="text-blue-200 text-sm">Happy Clients</div>
+                        <div className="text-2xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">28</div>
+                        <div className="text-blue-200 text-sm">Vistas subcommunities tracked</div>
                       </div>
                     </div>
                   </div>
@@ -253,7 +253,7 @@ export default function AboutPage() {
                 <p className="text-lg text-gray-700 mb-8 leading-relaxed">
                   With a deep understanding of market trends, local amenities, and community dynamics, 
                   Dr. Duffy provides personalized service that goes beyond buying and selling homes. 
-                  She's committed to helping families find not just a house, but a home where they can thrive.
+                  She's committed to helping every client find the right home in The Vistas Summerlin, on their timeline and within their goals.
                 </p>
 
                 <div className="space-y-4">
@@ -345,7 +345,7 @@ export default function AboutPage() {
               </h2>
               
               <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                Real stories from real families who found their dream homes in The Vistas Summerlin
+                Client experiences in The Vistas Summerlin
               </p>
             </div>
 
@@ -437,22 +437,22 @@ export default function AboutPage() {
                 <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <TrendingUp className="w-8 h-8 text-green-600" />
                 </div>
-                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">2009</div>
-                <div className="text-gray-600">Tracking Vistas Since</div>
+                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">28</div>
+                <div className="text-gray-600">Vistas subcommunities tracked</div>
               </div>
               <div className="text-center bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group">
                 <div className="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <Award className="w-8 h-8 text-purple-600" />
                 </div>
-                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">15+</div>
-                <div className="text-gray-600">Years Experience</div>
+                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">Summerlin West</div>
+                <div className="text-gray-600">Service area</div>
               </div>
               <div className="text-center bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 group">
                 <div className="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <Star className="w-8 h-8 text-orange-600" />
                 </div>
-                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">98%</div>
-                <div className="text-gray-600">Client Satisfaction</div>
+                <div className="text-3xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">Summerlin West</div>
+                <div className="text-gray-600">Service area</div>
               </div>
             </div>
 
@@ -463,7 +463,7 @@ export default function AboutPage() {
                   Ready to Start Your Journey?
                 </h3>
                 <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-                  Join hundreds of families who have found their perfect home in The Vistas Summerlin with Jan Duffy's expert guidance.
+                  Talk with Dr. Jan Duffy about buying or selling in The Vistas Summerlin, with pricing built on recent closings in your subcommunity.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link

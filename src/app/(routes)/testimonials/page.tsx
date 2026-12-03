@@ -121,10 +121,9 @@ export default function TestimonialsPage() {
   ];
 
   const stats = [
-    { label: 'Client Satisfaction', value: '100%', icon: Heart },
-    { label: 'Realtor.com Rating (50 reviews)', value: '5.0/5', icon: Star },
-    { label: 'Years Experience', value: '12+', icon: Award },
-    { label: 'Happy Clients', value: '150+', icon: Users }
+    { label: 'Business established', value: '2007', icon: Award },
+    { label: 'Vistas subcommunities tracked', value: '28', icon: Home },
+    { label: 'Service area', value: 'Summerlin West', icon: MapPin }
   ];
 
   return (
@@ -269,8 +268,7 @@ export default function TestimonialsPage() {
                 Ready to Experience Dr. Jan Duffy's Service?
               </h2>
               <p className="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
-                Join hundreds of satisfied clients who have found their dream home in The Vistas Summerlin 
-                with Dr. Jan Duffy's expert guidance and flexible scheduling.
+                Talk with Dr. Jan Duffy about your next move in The Vistas Summerlin. Flexible scheduling is available.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-6 justify-center">

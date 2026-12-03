@@ -11,48 +11,36 @@ const featuredCommunities = [
     name: 'Santaluz',
     description: 'Luxury homes with mountain views and resort-style amenities',
     priceRange: '$800K - $2.5M',
-    homesAvailable: 12,
     image: '/subcommunities/IMG_0737.JPG',
     features: ['Mountain Views', 'Resort Pool', 'Golf Course', 'Hiking Trails'],
-    rating: 4.9,
-    population: '2,400+',
     icon: Mountain,
     gradient: 'from-blue-500 to-purple-600',
     badge: 'Premium',
     color: 'blue',
-    stats: { appreciation: '5.2%', walkScore: 78, schoolRating: 9.2 }
   },
   {
     id: 'red-rock',
     name: 'Red Rock Canyon',
     description: 'Stunning homes with panoramic views of the iconic Red Rock Canyon',
     priceRange: '$650K - $1.8M',
-    homesAvailable: 8,
     image: '/subcommunities/red-rock-canyon.jpg',
     features: ['Canyon Views', 'Private Patios', 'Modern Design', 'Community Center'],
-    rating: 4.8,
-    population: '1,800+',
     icon: Mountain,
     gradient: 'from-green-500 to-teal-600',
     badge: 'Exclusive',
     color: 'green',
-    stats: { appreciation: '4.8%', walkScore: 65, schoolRating: 8.9 }
   },
   {
     id: 'summerlin-west',
     name: 'Summerlin West',
-    description: 'Community with parks, schools, and shopping nearby',
+    description: 'Community with parks and shopping nearby',
     priceRange: '$525K - $1.2M',
-    homesAvailable: 25,
     image: '/subcommunities/summerlin-west.jpg',
-    features: ['Parks & Playgrounds', 'Nearby Public Schools', 'Shopping Center', 'Walking Trails'],
-    rating: 4.7,
-    population: '3,200+',
+    features: ['Parks & Playgrounds', 'Shopping Center', 'Walking Trails'],
     icon: TreePine,
     gradient: 'from-purple-500 to-pink-600',
     badge: 'Family',
     color: 'purple',
-    stats: { appreciation: '4.1%', walkScore: 82, schoolRating: 9.5 }
   }
 ];
 
@@ -140,51 +128,13 @@ export default function FeaturedCommunities() {
 
                     {/* Enhanced Content Overlay */}
                     <div className="absolute bottom-6 left-6 right-6">
-                      <div className="flex items-center space-x-2 mb-3">
-                        <div className="flex items-center space-x-1">
-                          {[...Array(5)].map((_, i) => (
-                            <Star 
-                              key={i} 
-                              className={`w-4 h-4 ${i < Math.floor(community.rating) ? 'text-yellow-400 fill-current' : 'text-white/40'} group-hover:scale-110 transition-transform`} 
-                            />
-                          ))}
-                        </div>
-                        <span className="text-white/90 text-sm font-medium group-hover:text-white transition-colors">{community.rating}</span>
-                      </div>
-                      
                       <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-blue-200 transition-colors">
                         {community.name}
                       </h3>
-                      
                       <div className="flex items-center justify-between">
-                        <div className="flex items-center space-x-4">
-                          <div className="flex items-center space-x-1 text-white/90 group-hover:text-white transition-colors">
-                            <Home className="w-4 h-4" />
-                            <span className="text-sm font-medium">{community.homesAvailable} Available</span>
-                          </div>
-                          <div className="flex items-center space-x-1 text-white/90 group-hover:text-white transition-colors">
-                            <Users className="w-4 h-4" />
-                            <span className="text-sm font-medium">{community.population}</span>
-                          </div>
-                        </div>
-                        
-                        <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30 hover:bg-white/30 transition-all duration-300">
-                          <span className="text-sm font-semibold text-white">
-                            {community.priceRange}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Market Stats Overlay */}
-                    <div className="absolute top-6 left-6 right-6 flex justify-between">
-                      <div className="bg-white/20 backdrop-blur-sm rounded-lg px-3 py-1 hover:bg-white/30 transition-all duration-300">
-                        <div className="text-xs text-white/80">Appreciation</div>
-                        <div className="text-sm font-bold text-white">{community.stats.appreciation}</div>
-                      </div>
-                      <div className="bg-white/20 backdrop-blur-sm rounded-lg px-3 py-1 hover:bg-white/30 transition-all duration-300">
-                        <div className="text-xs text-white/80">Walk Score</div>
-                        <div className="text-sm font-bold text-white">{community.stats.walkScore}</div>
+                        <span className="text-sm font-semibold text-white bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
+                          {community.priceRange}
+                        </span>
                       </div>
                     </div>
                   </div>

@@ -338,7 +338,7 @@ export default function GoldenMomentsProperty() {
                       and family entertaining.
                     </p>
                     <p>
-                      Live in a prime vibrant Las Vegas location, close to top-rated Summerlin schools, beautiful 
+                      Live in a prime vibrant Las Vegas location, close to Summerlin schools, beautiful 
                       parks, and scenic trails. You'll also be just moments from Downtown Summerlin's premier 
                       shopping and dining.
                     </p>

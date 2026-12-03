@@ -68,23 +68,23 @@ export default function BlogPage() {
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:bg-white/20 transition-all duration-300 hover:scale-105 group">
                 <div className="flex items-center justify-center space-x-2 mb-2">
                   <TrendingUp className="w-6 h-6 text-blue-300 group-hover:scale-110 transition-transform" />
-                  <span className="text-2xl font-bold text-white">98%</span>
+                  <span className="text-2xl font-bold text-white">2007</span>
                 </div>
-                <div className="text-blue-200 text-sm">Market Accuracy</div>
+                <div className="text-blue-200 text-sm">Business established</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:bg-white/20 transition-all duration-300 hover:scale-105 group">
                 <div className="flex items-center justify-center space-x-2 mb-2">
                   <Users className="w-6 h-6 text-green-300 group-hover:scale-110 transition-transform" />
-                  <span className="text-2xl font-bold text-white">500+</span>
+                  <span className="text-2xl font-bold text-white">28</span>
                 </div>
-                <div className="text-blue-200 text-sm">Happy Clients</div>
+                <div className="text-blue-200 text-sm">Vistas subcommunities tracked</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20 hover:bg-white/20 transition-all duration-300 hover:scale-105 group">
                 <div className="flex items-center justify-center space-x-2 mb-2">
                   <Star className="w-6 h-6 text-purple-300 group-hover:scale-110 transition-transform" />
-                  <span className="text-2xl font-bold text-white">15+</span>
+                  <span className="text-2xl font-bold text-white">Summerlin West</span>
                 </div>
-                <div className="text-blue-200 text-sm">Years Experience</div>
+                <div className="text-blue-200 text-sm">Service area</div>
               </div>
             </div>
           </div>
@@ -98,22 +98,22 @@ export default function BlogPage() {
                 <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <TrendingUp className="w-6 h-6 text-blue-600" />
                 </div>
-                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">98%</div>
-                <div className="text-gray-600">Market Accuracy</div>
+                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">2007</div>
+                <div className="text-gray-600">Business established</div>
               </div>
               <div className="bg-green-50 rounded-2xl p-6 hover:bg-green-100 transition-all duration-300 hover:scale-105 group">
                 <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <Users className="w-6 h-6 text-green-600" />
                 </div>
-                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">500+</div>
-                <div className="text-gray-600">Happy Clients</div>
+                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">28</div>
+                <div className="text-gray-600">Vistas subcommunities tracked</div>
               </div>
               <div className="bg-purple-50 rounded-2xl p-6 hover:bg-purple-100 transition-all duration-300 hover:scale-105 group">
                 <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
                   <Star className="w-6 h-6 text-purple-600" />
                 </div>
-                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">15+</div>
-                <div className="text-gray-600">Years Experience</div>
+                <div className="text-2xl font-bold text-gray-900 mb-2 group-hover:scale-110 transition-transform">Summerlin West</div>
+                <div className="text-gray-600">Service area</div>
               </div>
             </div>
           </div>

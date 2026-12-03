@@ -84,19 +84,9 @@ export default function CanterraPage() {
               {/* Community Stats */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
                 <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <DollarSign className="w-8 h-8 text-blue-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">$550K+</div>
-                  <div className="text-blue-200 text-sm">Starting Price</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
                   <Square className="w-8 h-8 text-blue-300 mx-auto mb-3" />
                   <div className="text-2xl font-bold text-white">11,761</div>
                   <div className="text-blue-200 text-sm">Max Lot Size (sq ft)</div>
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
-                  <Star className="w-8 h-8 text-yellow-300 mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-white">4.7</div>
-                  <div className="text-blue-200 text-sm">Community Rating</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center hover:bg-white/20 hover:scale-105 transition-all duration-300 shadow-lg">
                   <Bed className="w-8 h-8 text-cyan-300 mx-auto mb-3" />
@@ -223,7 +213,7 @@ export default function CanterraPage() {
                       <div className="grid grid-cols-2 gap-3">
                         <div className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
-                          <span className="text-gray-700">Multi-generational families</span>
+                          <span className="text-gray-700">Multi-generational households</span>
                         </div>
                         <div className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
@@ -231,7 +221,7 @@ export default function CanterraPage() {
                         </div>
                         <div className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
-                          <span className="text-gray-700">Adult children</span>
+                          <span className="text-gray-700">Adult children living at home</span>
                         </div>
                         <div className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
@@ -259,7 +249,7 @@ export default function CanterraPage() {
                     
                     <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                       With homes from 1,829-2,787 sq ft, they hit that sweet spot - bigger than 
-                      entry-level but not luxury pricing. Mid-range families could get space AND a big lot.
+                      entry-level but not luxury pricing. Mid-range buyers could get space AND a big lot.
                     </p>
                     
                     <div className="bg-white rounded-xl p-6 shadow-sm">
@@ -331,7 +321,7 @@ export default function CanterraPage() {
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Canterra's unique combination of oversized lots, dual master suites, and flexible 
-                square footage makes it the perfect choice for families seeking space and versatility.
+                square footage makes it the perfect choice for buyers seeking space and versatility.
               </p>
             </div>
             

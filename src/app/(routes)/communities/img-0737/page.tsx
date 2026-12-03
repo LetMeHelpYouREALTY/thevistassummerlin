@@ -264,52 +264,7 @@ export default function BarringtonCommunityPage() {
                 </div>
               </div>
 
-              {/* Neighborhood Scores */}
-              <div className="bg-white rounded-3xl p-8 shadow-lg">
-                <h3 className="text-2xl font-bold mb-6 flex items-center">
-                  <Building className="mr-3 text-purple-600" /> 
-                  Neighborhood Scores
-                </h3>
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <Footprints className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Walk Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-16 h-2 bg-green-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">85</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <TrainFront className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Transit Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-12 h-2 bg-yellow-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">65</span>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <Bike className="w-5 h-5 text-gray-600" />
-                      <span className="text-gray-700">Bike Score</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <div className="w-20 h-2 bg-gray-200 rounded-full">
-                        <div className="w-14 h-2 bg-blue-500 rounded-full"></div>
-                      </div>
-                      <span className="font-bold text-gray-900">78</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </aside>
+</aside>
           </div>
         </div>
       </section>
@@ -342,7 +297,7 @@ export default function BarringtonCommunityPage() {
               <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
                 <School className="w-8 h-8 text-green-600" />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Nearby Public Schools</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Public Schools</h3>
               <p className="text-gray-600">
                 Served by Givens Elementary, Rogich Middle School, and Palo Verde High School - 
                 all recognized for academic excellence and comprehensive programs.

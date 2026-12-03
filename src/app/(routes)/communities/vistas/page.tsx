@@ -88,8 +88,8 @@ const CommunityHero = () => (
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
             <Building className="w-8 h-8 text-blue-300 mx-auto mb-3" />
-            <div className="text-2xl font-bold text-white">500+</div>
-            <div className="text-blue-200 text-sm">Homes</div>
+            <div className="text-2xl font-bold text-white">28</div>
+            <div className="text-blue-200 text-sm">Subcommunities</div>
           </div>
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
             <Award className="w-8 h-8 text-blue-300 mx-auto mb-3" />
@@ -414,7 +414,7 @@ const RealEstateSection = () => (
               <div className="space-y-3">
                 <div className="flex justify-between">
                   <span>Average Home Price:</span>
-                  <span className="font-semibold">$800K - $1.2M</span>
+                  <span className="font-semibold">Ask Dr. Duffy for current pricing</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Home Sizes:</span>
@@ -452,7 +452,7 @@ const RealEstateSection = () => (
               <div className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-green-400 mt-1" />
                 <div>
-                  <h4 className="font-semibold">Nearby Public Schools</h4>
+                  <h4 className="font-semibold">Public Schools</h4>
                   <p className="text-blue-200 text-sm">Excellent Clark County School District</p>
                 </div>
               </div>

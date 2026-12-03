@@ -526,7 +526,7 @@ export default function PortofinoCommunityPage() {
               </h3>
               
               <p className="mb-6">
-                Families in Portofino benefit from access to public schools within the Clark County School District, 
+                Portofino residents are served by public schools in the Clark County School District, 
                 including Ernest May Elementary, Sig Rogich Middle School, and Palo Verde High School. The community's 
                 parks and abundance of recreational facilities make it a strong choice for 
                 children to grow and thrive. Portofino's location provides convenient access to Summerlin's cultural 

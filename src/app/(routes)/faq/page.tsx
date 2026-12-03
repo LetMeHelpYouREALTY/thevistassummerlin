@@ -111,7 +111,7 @@ export default function FAQPage() {
         },
         {
           question: 'What schools serve The Vistas Summerlin?',
-          answer: 'The Vistas Summerlin is served by public schools in the Clark County School District, including top-rated elementary, middle, and high schools. The community\'s location in Summerlin provides access to some of Las Vegas\'s best educational opportunities.'
+          answer: 'The Vistas Summerlin is served by public schools in the Clark County School District, including elementary, middle, and high schools. Assignments depend on the address, so confirm with the district. The community\'s location in Summerlin provides access to some of Las Vegas\'s best educational opportunities.'
         }
       ]
     },

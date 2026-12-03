@@ -131,7 +131,7 @@ export function FAQSchema() {
         "name": "What schools serve The Vistas Summerlin?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Vistas Summerlin is served by Palo Verde High School, Sig Rogich Middle School, and several top-rated elementary schools including Ernest May Elementary."
+          "text": "The Vistas Summerlin is served by Clark County School District public schools. School assignments are set by address, so check the current assignment for any specific home with the district."
         }
       },
       {
