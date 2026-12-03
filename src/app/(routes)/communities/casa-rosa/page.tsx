@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Casa Rosa Community - Spanish-Inspired Elegance in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Casa Rosa Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Casa Rosa, a Spanish-inspired elegant community in The Vistas Summerlin featuring luxury homes with private patios and landscaped gardens. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Casa Rosa The Vistas Summerlin',

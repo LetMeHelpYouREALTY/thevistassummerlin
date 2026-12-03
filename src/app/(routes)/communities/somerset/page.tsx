@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Somerset Community - Traditional Luxury in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Somerset Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Somerset, a traditional luxury community in The Vistas Summerlin featuring elegant homes with formal gardens and community amenities. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Somerset The Vistas Summerlin',

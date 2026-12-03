@@ -10,7 +10,7 @@ import { RealEstateListingSchema, CommunitySchema, BreadcrumbSchema } from '@/co
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Santaluz Community - Luxury Homes in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Santaluz Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Santaluz, a premium community in The Vistas Summerlin featuring luxury homes with mountain views, resort-style amenities, and golf course access.',
   keywords: [
     'Santaluz The Vistas Summerlin',

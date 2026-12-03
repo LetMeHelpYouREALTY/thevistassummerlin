@@ -10,7 +10,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Ashton Park Community - Luxury Homes in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Ashton Park Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Ashton Park, a premier community in The Vistas Summerlin featuring luxury homes with modern amenities and beautiful landscaping. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Ashton Park The Vistas Summerlin',

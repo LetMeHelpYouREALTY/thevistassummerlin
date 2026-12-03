@@ -93,8 +93,8 @@ const CommunityHero = () => (
           </div>
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
             <Award className="w-8 h-8 text-blue-300 mx-auto mb-3" />
-            <div className="text-2xl font-bold text-white">25+</div>
-            <div className="text-blue-200 text-sm">Years</div>
+            <div className="text-2xl font-bold text-white">2007</div>
+            <div className="text-blue-200 text-sm">Business established</div>
           </div>
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
             <MapPin className="w-8 h-8 text-blue-300 mx-auto mb-3" />
@@ -165,12 +165,11 @@ const SEOContentSection = () => (
           </h3>
           
           <p className="mb-6">
-            The Vistas Summerlin offers luxury homes ranging from $800,000 to over 
-            $2.5 million, with properties featuring 2,500 to 4,500 square feet of 
-            living space. Each home in The Vistas provides exceptional value with 
-            features like mountain views, golf course access, and proximity to 
-            world-class amenities. The community's elevation provides many homes 
-            with breathtaking views of the Las Vegas Strip and surrounding mountains.
+            The Vistas Summerlin is a Summerlin West village of 28 subcommunities, each with its
+            own home styles, lot sizes, and pricing. Many homes sit at elevation, with views of the
+            Las Vegas Strip and surrounding mountains. Dr. Jan Duffy tracks pricing across every
+            subcommunity and shows sellers the closest recent sales, so you see current numbers
+            for your street instead of a village-wide average.
           </p>
           
           <h3 className="text-2xl font-bold text-slate-900 mb-4 mt-8">
@@ -415,18 +414,6 @@ const RealEstateSection = () => (
                 <div className="flex justify-between">
                   <span>Average Home Price:</span>
                   <span className="font-semibold">Ask Dr. Duffy for current pricing</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Home Sizes:</span>
-                  <span className="font-semibold">2,500 - 4,500 sq ft</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Year Built:</span>
-                  <span className="font-semibold">1990s - 2000s</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Lot Sizes:</span>
-                  <span className="font-semibold">0.25 - 0.5 acres</span>
                 </div>
               </div>
             </div>

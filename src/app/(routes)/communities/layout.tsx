@@ -4,7 +4,7 @@ import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   alternates: { canonical: `${getSiteUrl()}/communities` },
-  title: 'The Vistas Summerlin Communities | Neighborhood Guide & Homes for Sale',
+  title: { absolute: 'Vistas Summerlin Communities | Neighborhood Guide' },
   description:
     'Explore The Vistas Summerlin neighborhood guide with community-by-community home styles, amenities, and links to active homes for sale in Las Vegas.',
   keywords: [

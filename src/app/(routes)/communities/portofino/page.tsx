@@ -44,7 +44,7 @@ import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   alternates: { canonical: `${getSiteUrl()}/communities/portofino` },
-  title: 'Portofino Las Vegas Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
+  title: { absolute: 'Portofino Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Portofino in The Vistas Summerlin. 213 coastal-inspired homes with Mediterranean charm, resort-style amenities, and waterfront living concepts. Expert realtor Dr. Jan Duffy helps you find your dream home.',
   keywords: [
     'Portofino Summerlin homes',

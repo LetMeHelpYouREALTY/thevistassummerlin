@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Summerlin Market Report | The Vistas Summerlin Real Estate Analysis',
+  title: { absolute: 'Summerlin Market Reports | Dr. Jan Duffy' },
   description: 'Get the latest market reports for The Vistas Summerlin. Comprehensive real estate market analysis, trends, and insights from expert realtor Dr. Jan Duffy.',
   keywords: [
     'The Vistas Summerlin market reports',

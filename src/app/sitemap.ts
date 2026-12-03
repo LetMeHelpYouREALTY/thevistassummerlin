@@ -13,10 +13,6 @@ const EXTRA_COMMUNITY_SLUGS = [
   'ashton-park',
   'santaluz',
   'vistas',
-  'red-rock',
-  'summerlin-west',
-  'macdonald-highlands',
-  'southern-highlands',
   // img-0737/0738/0739 are legacy photo-named URLs that 308 to real community
   // pages (see next.config), so they stay out of the sitemap.
 ] as const

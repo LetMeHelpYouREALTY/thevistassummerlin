@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Miraleste Community - Elevated Living in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Miraleste Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Miraleste, an elevated living community in The Vistas Summerlin featuring luxury homes with modern design and golf course access. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Miraleste The Vistas Summerlin',

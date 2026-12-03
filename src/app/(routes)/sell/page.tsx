@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Sell Your Home in The Vistas Summerlin, Las Vegas 89138 | Dr. Jan Duffy',
+  title: { absolute: 'Sell Your Home in The Vistas Summerlin | Dr. Jan Duffy' },
   description: 'Get a seller-first plan for The Vistas Summerlin with address-level comps, prep checklist, and listing strategy from Dr. Jan Duffy.',
   keywords: [
     'sell home The Vistas Summerlin',

@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Talega Community - Contemporary Luxury in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Talega Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Talega, a contemporary luxury community in The Vistas Summerlin featuring elegant homes with modern design and premium amenities. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Talega The Vistas Summerlin',

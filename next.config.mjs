@@ -52,6 +52,26 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/communities/red-rock',
+        destination: '/communities',
+        permanent: true,
+      },
+      {
+        source: '/communities/macdonald-highlands',
+        destination: '/communities',
+        permanent: true,
+      },
+      {
+        source: '/communities/southern-highlands',
+        destination: '/communities',
+        permanent: true,
+      },
+      {
+        source: '/communities/summerlin-west',
+        destination: '/communities/vistas',
+        permanent: true,
+      },
+      {
         source: '/communities/canyon-ridge',
         destination: '/communities',
         permanent: true,

@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'The Vistas Summerlin Blog - Real Estate Insights & Market Updates',
+  title: { absolute: 'Vistas Summerlin Blog: Real Estate Insights & Updates' },
   description: 'Stay informed with expert analysis, market updates, and helpful guides for The Vistas Summerlin real estate market from Dr. Jan Duffy.',
   openGraph: {
     title: 'The Vistas Summerlin Blog - Real Estate Insights',

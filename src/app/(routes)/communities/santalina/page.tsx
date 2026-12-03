@@ -37,7 +37,7 @@ import { RealScoutWidget } from '@/components/RealScoutWidget';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Santalina Community - The Vistas Summerlin | Mediterranean-Inspired Living',
+  title: { absolute: 'Santalina Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Santalina in The Vistas Summerlin. Mediterranean-inspired homes with warm colors, outdoor living spaces, and community gardens. Expert realtor Dr. Jan Duffy helps you find your dream home.',
   keywords: [
     'Santalina Summerlin homes',

@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Summerfield Community - Summer Living in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Summerfield Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Summerfield, a summer living community in The Vistas Summerlin featuring luxury homes with family amenities and community events. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Summerfield The Vistas Summerlin',

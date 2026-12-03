@@ -7,39 +7,33 @@ import { MapPin, Home, Users, Star, ArrowRight, CheckCircle, Mountain, TreePine,
 
 const featuredCommunities = [
   {
-    id: 'santaluz',
-    name: 'Santaluz',
-    description: 'Luxury homes with mountain views and resort-style amenities',
-    priceRange: '$800K - $2.5M',
+    id: 'barrington',
+    name: 'Barrington',
+    description: 'Single-family homes with mountain views in The Vistas Summerlin',
     image: '/subcommunities/IMG_0737.JPG',
-    features: ['Mountain Views', 'Resort Pool', 'Golf Course', 'Hiking Trails'],
     icon: Mountain,
     gradient: 'from-blue-500 to-purple-600',
-    badge: 'Premium',
+    badge: 'Vistas subcommunity',
     color: 'blue',
   },
   {
-    id: 'red-rock',
-    name: 'Red Rock Canyon',
-    description: 'Stunning homes with panoramic views of the iconic Red Rock Canyon',
-    priceRange: '$650K - $1.8M',
-    image: '/subcommunities/red-rock-canyon.jpg',
-    features: ['Canyon Views', 'Private Patios', 'Modern Design', 'Community Center'],
-    icon: Mountain,
+    id: 'kingwood',
+    name: 'Kingwood',
+    description: 'Homes with resort-style community amenities in The Vistas Summerlin',
+    image: '/subcommunities/IMG_0738.JPG',
+    icon: TreePine,
     gradient: 'from-green-500 to-teal-600',
-    badge: 'Exclusive',
+    badge: 'Vistas subcommunity',
     color: 'green',
   },
   {
-    id: 'summerlin-west',
-    name: 'Summerlin West',
-    description: 'Community with parks and shopping nearby',
-    priceRange: '$525K - $1.2M',
-    image: '/subcommunities/summerlin-west.jpg',
-    features: ['Parks & Playgrounds', 'Shopping Center', 'Walking Trails'],
-    icon: TreePine,
+    id: 'santalina',
+    name: 'Santalina',
+    description: 'Mediterranean-inspired architecture with private courtyards in The Vistas Summerlin',
+    image: '/subcommunities/IMG_0739.JPG',
+    icon: Home,
     gradient: 'from-purple-500 to-pink-600',
-    badge: 'Family',
+    badge: 'Vistas subcommunity',
     color: 'purple',
   }
 ];
@@ -104,7 +98,7 @@ export default function FeaturedCommunities() {
                 <div className="absolute top-6 left-6 z-20">
                   <div className={`bg-${community.color}-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 flex items-center space-x-1`}>
                     <span>{community.badge}</span>
-                    <Zap className="w-3 h-3 animate-pulse" />
+                    
                   </div>
                 </div>
 
@@ -113,7 +107,7 @@ export default function FeaturedCommunities() {
                   <div className="relative h-80 overflow-hidden">
                     <Image
                       src={community.image}
-                      alt={community.name}
+                      alt={`${community.name} homes in The Vistas Summerlin, Las Vegas`}
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-110"
                     />
@@ -131,11 +125,6 @@ export default function FeaturedCommunities() {
                       <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-blue-200 transition-colors">
                         {community.name}
                       </h3>
-                      <div className="flex items-center justify-between">
-                        <span className="text-sm font-semibold text-white bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
-                          {community.priceRange}
-                        </span>
-                      </div>
                     </div>
                   </div>
                   
@@ -144,22 +133,6 @@ export default function FeaturedCommunities() {
                     <p className="text-lg text-gray-700 mb-6 leading-relaxed group-hover:text-gray-800 transition-colors">
                       {community.description}
                     </p>
-                    
-                    {/* Enhanced Features */}
-                    <div className="mb-8">
-                      <h4 className="text-lg font-semibold text-gray-900 mb-4 flex items-center space-x-2">
-                        <span>Community Features:</span>
-                        <Heart className="w-4 h-4 text-red-500 animate-pulse" />
-                      </h4>
-                      <div className="grid grid-cols-2 gap-3">
-                        {community.features.map((feature, featureIndex) => (
-                          <div key={featureIndex} className="flex items-center text-gray-700 group-hover:text-gray-800 transition-colors">
-                            <CheckCircle className="w-4 h-4 text-green-500 mr-2 flex-shrink-0 group-hover:scale-110 transition-transform" />
-                            <span className="text-sm">{feature}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
                     
                     {/* Enhanced CTA Buttons */}
                     <div className="flex gap-3">

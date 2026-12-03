@@ -14,7 +14,7 @@ const siteUrl = getSiteUrl();
 const propertyPath = '/properties/11773-golden-moments-avenue';
 
 export const metadata: Metadata = {
-  title: "11773 Golden Moments Avenue | The Vistas Summerlin Home for Sale",
+  title: { absolute: "11773 Golden Moments Ave | Vistas Summerlin Home for Sale" },
   description: "View listing details for 11773 Golden Moments Avenue in The Vistas Summerlin, including beds, baths, square footage, map, and showing options.",
   keywords: [
     "11773 Golden Moments Avenue",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Golden Moments Avenue Las Vegas"
   ],
   openGraph: {
-    title: "11773 Golden Moments Avenue | The Vistas Summerlin Home for Sale",
+    title: { absolute: "11773 Golden Moments Ave | Vistas Summerlin Home for Sale" },
     description: "Explore this The Vistas Summerlin property with photos, map, and showing details.",
     url: `${siteUrl}${propertyPath}`,
          images: [

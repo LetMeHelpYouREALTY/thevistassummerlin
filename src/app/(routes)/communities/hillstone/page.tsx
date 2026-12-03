@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Hillstone Community - Mountain View Homes in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Hillstone Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Hillstone, a mountain view community in The Vistas Summerlin featuring luxury homes with stone architecture and hiking access. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Hillstone The Vistas Summerlin',

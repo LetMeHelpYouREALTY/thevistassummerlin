@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Estancia Community - Ranch-Style Luxury in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Estancia Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Estancia, a ranch-style luxury community in The Vistas Summerlin featuring spacious homes with open spaces and horse trails. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Estancia The Vistas Summerlin',

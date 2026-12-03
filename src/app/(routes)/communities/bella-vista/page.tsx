@@ -10,7 +10,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Bella Vista Community - Luxury Homes in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Bella Vista Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Bella Vista, a beautiful community in The Vistas Summerlin featuring elegant homes with mountain views and landscaped gardens. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Bella Vista The Vistas Summerlin',

@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Solano Community - Contemporary Design in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Solano Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Solano, a contemporary design community in The Vistas Summerlin featuring luxury homes with modern amenities and community events. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'Solano The Vistas Summerlin',

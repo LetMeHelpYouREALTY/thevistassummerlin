@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'Canterra Community - Oversized Lots & Dual Master Suites in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'Canterra Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Canterra in The Vistas Summerlin featuring oversized lots up to 11,761 sq ft, dual master suite floor plans, and flexible square footage from 1,829-2,787 sq ft. Perfect for multi-generational living.',
   keywords: [
     'Canterra The Vistas Summerlin',

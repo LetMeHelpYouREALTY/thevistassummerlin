@@ -282,7 +282,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   return {
-    title: `${community.name} - The Vistas Summerlin | Luxury Homes & Community Guide`,
+    title: { absolute: `${community.name} Homes | The Vistas Summerlin, Las Vegas` },
     description: `Discover ${community.name} in The Vistas Summerlin. ${community.description} Expert realtor Jan Duffy helps you find your dream home.`,
     keywords: [
       `${community.name} Summerlin homes`,

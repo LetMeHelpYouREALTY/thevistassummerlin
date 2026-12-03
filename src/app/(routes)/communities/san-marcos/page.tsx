@@ -9,7 +9,7 @@ import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
-  title: 'San Marcos Community - Spanish Colonial Charm in The Vistas Summerlin | Dr. Jan Duffy',
+  title: { absolute: 'San Marcos Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover San Marcos, a Spanish colonial charm community in The Vistas Summerlin featuring luxury homes with private courtyards and community amenities. Expert real estate guidance from Dr. Jan Duffy.',
   keywords: [
     'San Marcos The Vistas Summerlin',
