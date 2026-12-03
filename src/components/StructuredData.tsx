@@ -9,8 +9,9 @@ export function RealEstateExpertSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "name": "The Vistas Summerlin",
+    "name": "The Vistas Summerlin | Homes by Dr Jan Duffy",
     "alternateName": "Homes by Dr. Jan Duffy",
+    "foundingDate": "2007-09-15",
     "description": "Dr. Jan Duffy is the real estate agent for The Vistas Summerlin in Summerlin West, Las Vegas. She tracks pricing across all 28 Vistas subcommunities and shows sellers recent nearby closings. Office: 11312 Parkside Way, Las Vegas, NV 89138. Open daily 8:00 AM to 8:00 PM. Call or text (702) 500-0607.",
     "url": siteUrl,
     "telephone": "+1-702-500-0607",
@@ -245,7 +246,8 @@ export function OrganizationSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "The Vistas Summerlin | Homes by Dr. Jan Duffy",
+    "name": "The Vistas Summerlin | Homes by Dr Jan Duffy",
+    "foundingDate": "2007-09-15",
     "description": "Premier real estate services specializing in The Vistas Summerlin luxury community.",
     "url": siteUrl,
     "logo": `${siteUrl}/images/dr-jan-duffy.png`,

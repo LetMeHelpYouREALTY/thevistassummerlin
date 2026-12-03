@@ -1,0 +1,19 @@
+id,tier,target,category,url,contact_or_method,asset_offered,status,date_contacted,follow_up_date,link_url,link_type,notes
+1,1,Google Business Profile,Owned profile,https://business.google.com,Dashboard,Website + description,live,2026-12-03,,https://www.thevistassummerlin.com/,profile,Verified data pasted 2026-12-03
+2,1,Bing Places for Business,Citation,https://www.bingplaces.com,Dashboard,NAP + website,todo,,,,citation,Use exact GBP name and NAP
+3,1,Apple Business Connect,Citation,https://businessconnect.apple.com,Dashboard,NAP + website,todo,,,,citation,
+4,1,Facebook business page,Social profile,https://www.facebook.com/VistasSummerlin,Dashboard,Website link in About,verify,,,,profile,Confirm website field matches
+5,1,Berkshire Hathaway HomeServices Nevada Properties agent profile,Brokerage profile,,Broker admin,Website + bio link,todo,,,,profile,Ask brokerage to link to /about and /press
+6,1,GLVAR member profile,Association profile,,Member portal,Website link,todo,,,,profile,Confirm link fields are allowed
+7,1,Nevada REALTORS member profile,Association profile,,Member portal,Website link,todo,,,,profile,
+8,1,Realtor.com agent profile,Agent profile,,Dashboard,Website link,todo,,,,profile,Match NAP exactly
+9,1,Zillow agent profile,Agent profile,,Dashboard,Website link,todo,,,,profile,Match NAP exactly
+10,1,Homes.com agent profile,Agent profile,,Dashboard,Website link,todo,,,,profile,
+11,2,Summerlin-area community or civic organizations,Local organization,,Email,/communities + /faq,todo,,,,resource,Offer a sourced Vistas resource page link
+12,2,Local chamber of commerce member directory,Local organization,,Application,NAP + website,todo,,,,directory,Paid membership: confirm cost first
+13,2,Veteran-owned business directories,Directory,,Application,NAP + website,todo,,,,directory,Matches GBP veteran-owned attribute
+14,2,Local news and neighborhood newsletters,Media,,Email,/press + /market-reports,todo,,,,editorial,Pitch dated local market insight
+15,2,"Journalist-source platforms (Qwoted, Featured, Source of Sources)",Media,,Platform,/press,todo,,,,editorial,Respond only with verifiable facts
+16,2,Local podcasts and community blogs,Media,,Email,/press,todo,,,,editorial,
+17,3,"Relocation, moving, and home services businesses in Las Vegas",Partner,,Email,Co-written moving or prep checklist,todo,,,,resource,"Reciprocal links must be editorial, not paid"
+18,3,Local lenders and title or escrow partners,Partner,,Email,Co-branded buyer guide page,todo,,,,resource,Check RESPA and referral-fee rules before any co-marketing

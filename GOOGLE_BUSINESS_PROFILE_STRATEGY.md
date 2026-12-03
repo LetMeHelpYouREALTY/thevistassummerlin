@@ -3,18 +3,23 @@
 
 ### 🎯 **Priority Actions (Do These First)**
 
-#### 1. **Claim/Create Your Google Business Profile**
-- **Business Name**: "Dr. Jan Duffy - The Vistas Summerlin Real Estate"
-- **Category**: Real Estate Agent
-- **Address**: Use your actual office address (not The Vistas community address)
-- **Phone**: +1-702-500-0607 (must match your website and the GBP listing)
-- **Website**: https://www.thevistassummerlin.com
-- **Hours**: Monday-Saturday 9:00 AM - 6:00 PM
+#### 1. **Live Google Business Profile (verified 2026-12-03, from the GBP dashboard)**
+- **Business Name**: "The Vistas Summerlin | Homes by Dr Jan Duffy"
+- **Categories**: Real estate agent (primary), Real estate agency
+- **Address**: 11312 Parkside Way, Las Vegas, NV 89138
+- **Service area**: Summerlin West, Las Vegas, NV, USA
+- **Phone**: (702) 500-0607 (chat: sms:+17025000607)
+- **Website**: https://www.thevistassummerlin.com/
+- **Opening date**: September 15, 2007
+- **Hours**: Daily 8:00 AM - 8:00 PM; special hours closed Veterans Day, Thanksgiving, Black Friday
+- **Attributes**: Identifies as veteran-owned
+- **Social profile on GBP**: https://www.facebook.com/VistasSummerlin
 
 #### 2. **Complete Profile Information**
 ```
-Business Description:
-"Premier real estate specialist with 15+ years of expertise in The Vistas Summerlin luxury homes. Over $2.1B in sales volume. Specializing in luxury home sales, market analysis, and investment properties in Summerlin's most prestigious community."
+Business Description (live):
+"The Vistas is a Summerlin village of 28 subcommunities. Dr. Jan Duffy, REALTOR(R) with Berkshire Hathaway HomeServices Nevada Properties, tracks closed sales across all 28 so sellers see exactly where buyers are negotiating today. Buyers get side-by-side comparisons by lot size, square footage, HOA dues, and resale history, plus early notice on new listings. Sellers get a pricing plan built on recent Vistas closings and marketing aimed at Summerlin buyers. Book a consultation for a current value check or a private tour."
+```
 
 Services:
 - Home Buying Services
@@ -23,12 +28,6 @@ Services:
 - Market Analysis
 - Investment Consulting
 - Luxury Real Estate
-
-Attributes:
-- LGBTQ+ friendly
-- Women-owned business
-- Appointment required
-- Online appointments available
 ```
 
 #### 3. **Visual Content Strategy**

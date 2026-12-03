@@ -29,7 +29,8 @@ const footerLinks = {
     { name: 'Recently sold (The Vistas)', href: '/sold' },
     { name: 'Investment properties (Las Vegas)', href: '/investment' },
     { name: 'Featured Canterra listing', href: '/properties/11773-golden-moments-avenue' },
-    { name: 'About this site', href: '/about' }
+    { name: 'About this site', href: '/about' },
+    { name: 'Press & expert source', href: '/press' }
   ],
 };
 

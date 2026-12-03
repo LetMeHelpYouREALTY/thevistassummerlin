@@ -39,6 +39,7 @@ const staticRoutes = [
   { path: '/market-analysis' },
   { path: '/investment' },
   { path: '/sold' },
+  { path: '/press' },
   { path: '/privacy' },
   { path: '/terms' },
 ]
