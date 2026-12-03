@@ -1,8 +1,10 @@
 import { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/terms` },
   title: 'Terms of Service - The Vistas Summerlin | Homes by Dr. Jan Duffy',
   description: 'Terms of Service for The Vistas Summerlin real estate website. Dr. Jan Duffy\'s terms and conditions for real estate services.',
   robots: {

@@ -43,6 +43,7 @@ import Image from 'next/image';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/communities/portofino` },
   title: 'Portofino Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
   description: 'Discover Portofino in The Vistas Summerlin. 213 coastal-inspired homes with Mediterranean charm, resort-style amenities, and waterfront living concepts. Expert realtor Jan Duffy helps you find your dream home.',
   keywords: [

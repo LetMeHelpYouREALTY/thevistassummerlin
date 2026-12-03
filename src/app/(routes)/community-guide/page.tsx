@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/community-guide` },
   title: 'The Vistas Summerlin Community Guide - Complete Neighborhood Information',
   description: 'Complete guide to The Vistas Summerlin community. Discover amenities, schools, lifestyle, and everything you need to know about living in this prestigious Las Vegas community.',
   openGraph: {

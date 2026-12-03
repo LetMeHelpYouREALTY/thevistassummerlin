@@ -1,8 +1,10 @@
 import { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/privacy` },
   title: 'Privacy Policy - The Vistas Summerlin | Homes by Dr. Jan Duffy',
   description: 'Privacy Policy for The Vistas Summerlin real estate website. How Dr. Jan Duffy protects your personal information.',
   robots: {

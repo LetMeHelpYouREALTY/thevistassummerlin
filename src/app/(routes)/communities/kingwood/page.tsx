@@ -42,6 +42,7 @@ import Image from 'next/image';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/communities/kingwood` },
   title: 'Kingwood Community - The Vistas Summerlin | 322 Luxury Homes',
   description: 'Discover Kingwood in The Vistas Summerlin. The largest community with 322 luxury homes, royal-inspired architecture, and premium amenities. Expert realtor Jan Duffy helps you find your dream home.',
   keywords: [

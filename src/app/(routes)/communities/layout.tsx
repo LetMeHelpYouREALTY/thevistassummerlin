@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  alternates: { canonical: `${getSiteUrl()}/communities` },
   title: 'The Vistas Summerlin Communities | Neighborhood Guide & Homes for Sale',
   description:
     'Explore The Vistas Summerlin neighborhood guide with community-by-community home styles, amenities, and links to active homes for sale in Las Vegas.',
