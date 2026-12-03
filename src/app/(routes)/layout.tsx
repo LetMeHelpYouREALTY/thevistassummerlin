@@ -4,12 +4,6 @@ import { getSiteUrl } from '@/lib/site-url';
 
 const siteUrl = getSiteUrl();
 
-// Vercel CLI on Windows can fail prebuilt packaging ("Unable to find lambda for route") for
-// static App Router pages when file-tracing fallbacks list many routes. Forcing this segment
-// to request-time rendering ensures each route has a server bundle. `/` stays static via `app/page.tsx`.
-// See: https://github.com/vercel/next.js/issues/82155
-export const dynamic = 'force-dynamic';
-
 export const metadata: Metadata = {
   title: "The Vistas Summerlin Homes | Dr. Jan Duffy",
   description: "Discover homes in The Vistas Summerlin, Las Vegas 89138. Dr. Jan Duffy offers buyer and seller guidance with subcommunity-level market insight.",

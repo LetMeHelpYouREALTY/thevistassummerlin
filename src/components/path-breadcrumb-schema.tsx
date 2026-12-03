@@ -1,4 +1,6 @@
-import { headers } from 'next/headers';
+'use client';
+
+import { usePathname } from 'next/navigation';
 import { BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
@@ -36,8 +38,8 @@ function labelForSegment(segment: string): string {
  * Auto BreadcrumbList for (routes) inner pages. Community detail pages emit their own
  * BreadcrumbSchema with richer labels — skip those to avoid duplicate JSON-LD.
  */
-export async function PathBreadcrumbSchema() {
-  const pathname = (await headers()).get('x-pathname') ?? '';
+export function PathBreadcrumbSchema() {
+  const pathname = usePathname() ?? '';
   if (!pathname || pathname === '/') return null;
 
   const pagesWithCustomBreadcrumbs = new Set(['/faq', '/testimonials']);
