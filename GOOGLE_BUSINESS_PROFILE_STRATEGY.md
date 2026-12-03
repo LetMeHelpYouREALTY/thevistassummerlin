@@ -7,7 +7,7 @@
 - **Business Name**: "Dr. Jan Duffy - The Vistas Summerlin Real Estate"
 - **Category**: Real Estate Agent
 - **Address**: Use your actual office address (not The Vistas community address)
-- **Phone**: +1-702-555-1234 (ensure this matches your website)
+- **Phone**: +1-702-500-0607 (must match your website and the GBP listing)
 - **Website**: https://www.thevistassummerlin.com
 - **Hours**: Monday-Saturday 9:00 AM - 6:00 PM
 
