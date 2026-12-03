@@ -40,6 +40,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'Santalina Community - The Vistas Summerlin | Mediterranean-Inspired Living',
   description: 'Discover Santalina in The Vistas Summerlin. Mediterranean-inspired homes with warm colors, outdoor living spaces, and community gardens. Expert realtor Jan Duffy helps you find your dream home.',
@@ -81,7 +82,8 @@ export default function SantalinaCommunityPage() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-orange-600 to-red-600 text-white py-20">
+      <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
         <div className="absolute inset-0 bg-black/20" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Link href="/communities" className="inline-flex items-center text-orange-100 hover:text-white transition-colors mb-8">

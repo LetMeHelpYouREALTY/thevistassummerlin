@@ -22,6 +22,7 @@ import { HomeSearch } from '@/components/HomeSearch';
 import { VistasRealScoutOfficeListings } from '@/components/VistasRealScoutOfficeListings';
 import Navigation from '@/components/sections/navigation';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 const propertyTypes = [
   {
     id: 'sfr',
@@ -80,16 +81,10 @@ export default function SearchPage() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
       <Navigation />
       {/* V0 Hero Section */}
-      <section className="relative py-24 bg-gradient-to-br from-slate-900 via-indigo-900 to-purple-900 text-white overflow-hidden">
-        {/* Advanced V0 Background Elements */}
-        <div className="absolute inset-0">
-          <div className="absolute top-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute bottom-20 left-20 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-pink-500/10 rounded-full blur-2xl animate-pulse delay-500"></div>
-          
-          {/* Grid pattern overlay */}
-          <div className="absolute inset-0 opacity-5 bg-grid-pattern"></div>
-        </div>
+      <section className="relative py-24 bg-ink-950 text-white overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-search.jpg" position="center" priority />
+
+        
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">

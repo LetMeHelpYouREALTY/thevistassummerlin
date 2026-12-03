@@ -200,7 +200,7 @@ export default function TestimonialsPage() {
                       </div>
                       <div className="text-right">
                         <div className="text-xs text-blue-600 font-medium">{testimonial.service}</div>
-                        <div className="text-xs text-gray-500">{testimonial.community}</div>
+                        <div className="text-xs text-gray-600">{testimonial.community}</div>
                       </div>
                     </div>
                   </div>

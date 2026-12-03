@@ -31,9 +31,11 @@ import Footer from '@/components/sections/footer';
 import { BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 // Enhanced Community Hero Section
 const CommunityHero = ({ community }: { community: CommunityData }) => (
-  <section className="relative bg-gradient-to-br from-blue-900 to-blue-700 text-white py-20">
+  <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
     <div className="absolute inset-0 bg-black/20" />
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <Link href="/communities" className="inline-flex items-center text-blue-100 hover:text-white transition-colors mb-8">

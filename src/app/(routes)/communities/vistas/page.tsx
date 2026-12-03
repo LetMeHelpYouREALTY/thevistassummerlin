@@ -43,25 +43,12 @@ import { RealScoutWidget } from "@/components/RealScoutWidget";
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 // V0 Community Hero Section
 const CommunityHero = () => (
-  <section className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-cyan-900 text-white py-32 overflow-hidden">
-    {/* V0 Background Elements */}
-    <div className="absolute inset-0">
-      {/* Animated floating circles */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute top-40 right-20 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-      <div className="absolute bottom-20 left-1/3 w-80 h-80 bg-teal-500/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
-      
-      {/* Geometric patterns */}
-      <div className="absolute top-0 left-0 w-full h-full opacity-10">
-        <div className="absolute top-20 left-20 w-2 h-2 bg-white rounded-full"></div>
-        <div className="absolute top-40 left-40 w-1 h-1 bg-white rounded-full"></div>
-        <div className="absolute top-60 left-60 w-3 h-3 bg-white rounded-full"></div>
-        <div className="absolute top-80 left-80 w-2 h-2 bg-white rounded-full"></div>
-        <div className="absolute top-100 left-100 w-1 h-1 bg-white rounded-full"></div>
-      </div>
-    </div>
+  <section className="relative bg-ink-950 text-white py-32 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+    
 
     <div className="container mx-auto px-4 relative z-10">
       <div className="max-w-4xl mx-auto text-center">

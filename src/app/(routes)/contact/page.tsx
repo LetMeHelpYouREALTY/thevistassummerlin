@@ -10,6 +10,7 @@ import { ContactForm } from '@/components/forms/ContactForm';
 import { VisitPlanner } from '@/components/maps/VisitPlanner';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'Contact Dr. Jan Duffy - The Vistas Summerlin Real Estate Expert',
   description: 'Contact Dr. Jan Duffy for personalized real estate services in The Vistas Summerlin. Flexible scheduling, expert guidance, and local market knowledge.',
@@ -38,17 +39,10 @@ export default function Contact() {
       <Navigation />
       <main className="flex-grow">
         {/* V0 Hero Section with Advanced Background */}
-        <section className="relative py-32 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white overflow-hidden">
-          {/* V0 Background Elements */}
-          <div className="absolute inset-0">
-            {/* Animated floating circles */}
-            <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute top-40 right-20 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-            <div className="absolute bottom-20 left-1/3 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
-            
-            {/* Grid pattern overlay */}
-            <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.1)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
-          </div>
+        <section className="relative py-32 bg-ink-950 text-white overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-contact.jpg" position="center" priority />
+
+          
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             {/* V0 Badge */}

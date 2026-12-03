@@ -36,6 +36,7 @@ import Link from 'next/link';
 import { RealScoutWidget } from '@/components/RealScoutWidget';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: { absolute: 'Santalina Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Santalina in The Vistas Summerlin. Mediterranean-inspired homes with warm colors, outdoor living spaces, and community gardens. Expert realtor Dr. Jan Duffy helps you find your dream home.',
@@ -79,11 +80,9 @@ export default function SantalinaCommunityPage() {
       <Navigation />
 
       {/* V0 Hero Section */}
-      <section className="relative bg-gradient-to-br from-orange-600 to-red-700 text-white py-24 sm:py-32 lg:py-40 overflow-hidden">
-        <div className="absolute inset-0">
-          <div className="absolute top-0 left-0 w-full h-full bg-cover bg-center opacity-20" style={{ backgroundImage: "url('/images/hero-pattern.png')" }}></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-orange-800/70 to-red-900/70"></div>
-        </div>
+      <section className="relative bg-ink-950 text-white py-24 sm:py-32 lg:py-40 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+        
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
             Santalina: Mediterranean-Inspired Living in <span className="block text-orange-200">The Vistas Summerlin</span>

@@ -42,6 +42,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   alternates: { canonical: `${getSiteUrl()}/communities/portofino` },
   title: { absolute: 'Portofino Homes | The Vistas Summerlin, Las Vegas' },
@@ -85,7 +86,8 @@ export default function PortofinoCommunityPage() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-600 to-teal-600 text-white py-20">
+      <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
         <div className="absolute inset-0 bg-black/20" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Link href="/communities" className="inline-flex items-center text-blue-100 hover:text-white transition-colors mb-8">

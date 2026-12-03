@@ -36,6 +36,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'Barrington Community - The Vistas Summerlin | Luxury Homes & Lifestyle',
   description: 'Discover Barrington in The Vistas Summerlin. Elegant homes with sophisticated architecture, premium amenities, and suburban living. Expert realtor Jan Duffy helps you find your dream home.',
@@ -76,7 +77,8 @@ export default function BarringtonCommunityPage() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 to-blue-700 text-white py-20">
+      <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
         <div className="absolute inset-0 bg-black/20" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Link href="/communities" className="inline-flex items-center text-blue-100 hover:text-white transition-colors mb-8">

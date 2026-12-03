@@ -13,6 +13,7 @@ import LocalSEOShowcase from '@/components/sections/local-seo-showcase';
 import { PostHeroOfficeListings } from '@/components/sections/post-hero-office-listings';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 // Metadata moved to layout or parent component since this is a client component
 
 export default function AboutPage() {
@@ -24,20 +25,10 @@ export default function AboutPage() {
       <Navigation />
       <main className="flex-grow">
         {/* Enhanced Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white relative overflow-hidden">
-          {/* Advanced Background Elements */}
-          <div className="absolute inset-0">
-            <div className="absolute top-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute bottom-20 left-20 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-indigo-500/10 rounded-full blur-2xl animate-pulse delay-500"></div>
-            
-            {/* Additional floating elements */}
-            <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-500/10 rounded-full blur-xl animate-pulse delay-700"></div>
-            <div className="absolute bottom-1/3 right-1/3 w-24 h-24 bg-pink-500/10 rounded-full blur-lg animate-pulse delay-300"></div>
-            
-            {/* Grid pattern overlay */}
-            <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.3)_1px,transparent_0)] bg-[length:50px_50px]"></div>
-          </div>
+        <section className="py-20 bg-ink-950 text-white relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-about.jpg" position="center" priority />
+
+          
 
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -64,7 +55,7 @@ export default function AboutPage() {
                 <div className="flex flex-col sm:flex-row gap-4">
                   <a 
                     href={`tel:${phoneNumber}`}
-                    className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-2xl font-semibold hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-lg hover:shadow-xl flex items-center justify-center space-x-2 hover:scale-105"
+                    className="btn-primary inline-flex items-center justify-center gap-2"
                   >
                     <Phone className="w-5 h-5" />
                     <span>Call Dr. Jan</span>

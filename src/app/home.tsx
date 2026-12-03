@@ -225,7 +225,7 @@ export default function Home() {
         <section className="bg-ivory">
           <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
             <div className="mx-auto mb-14 max-w-3xl text-center">
-              <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-600">Start Here</p>
+              <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-700">Start Here</p>
               <h2 className="mb-5 font-primary text-4xl font-medium text-ink-900 lg:text-5xl">Explore by Intent</h2>
               <p className="text-lg leading-relaxed text-ink-700">
                 Use focused pages for deeper information on communities, active listings, valuation, and agent guidance.
@@ -252,7 +252,7 @@ export default function Home() {
                   <div className="p-7">
                     <h3 className="mb-3 font-primary text-2xl font-medium text-ink-900">{card.title}</h3>
                     <p className="mb-5 leading-relaxed text-ink-700">{card.body}</p>
-                    <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-gold-600 transition group-hover:gap-3">
+                    <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-gold-700 transition group-hover:gap-3">
                       {card.cta}
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </span>
@@ -280,7 +280,7 @@ export default function Home() {
           <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
             <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
               <div>
-                <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-600">Our Office</p>
+                <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-700">Our Office</p>
                 <h2 className="mb-5 font-primary text-4xl font-medium text-ink-900">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
                 <p className="mb-2 text-lg text-ink-700">{GBP_OFFICE_ADDRESS}</p>
                 <p className="mb-8 text-lg text-ink-700">Call, get directions, or read reviews on Google.</p>

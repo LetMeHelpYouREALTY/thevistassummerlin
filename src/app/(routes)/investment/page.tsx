@@ -5,6 +5,7 @@ import Footer from '@/components/sections/footer';
 import RealScoutAdvancedSearch from '@/components/RealScoutAdvancedSearch';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'Investment Opportunities - The Vistas Summerlin Real Estate',
   description: 'Discover lucrative investment opportunities in The Vistas Summerlin luxury real estate. Get ROI analysis, market performance data, and investment strategies from expert realtor Dr. Jan Duffy.',
@@ -157,8 +158,10 @@ export default function InvestmentPage() {
       <Navigation />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-primary-navy to-link-blue text-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-24 bg-ink-950 text-white relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-investment.jpg" position="center" priority />
+
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl lg:text-6xl font-primary font-medium mb-6">
                 Investment Opportunities

@@ -8,6 +8,7 @@ import { MapPin, Home, Users, Star, ArrowRight, CheckCircle, Mountain, TreePine,
 import { CommunitySchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: { absolute: 'Miraleste Homes | The Vistas Summerlin, Las Vegas' },
   description: 'Discover Miraleste, an elevated living community in The Vistas Summerlin featuring luxury homes with modern design and golf course access. Expert real estate guidance from Dr. Jan Duffy.',
@@ -49,13 +50,9 @@ export default function MiralestePage() {
       <Navigation />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative py-32 bg-gradient-to-br from-slate-900 via-slate-800 to-gray-800 text-white overflow-hidden">
-          {/* Background Elements */}
-          <div className="absolute inset-0">
-            <div className="absolute top-20 left-10 w-96 h-96 bg-slate-500/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute top-40 right-20 w-80 h-80 bg-gray-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-            <div className="absolute bottom-20 left-1/3 w-72 h-72 bg-slate-500/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
-          </div>
+        <section className="relative py-32 bg-ink-950 text-white overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+          
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">

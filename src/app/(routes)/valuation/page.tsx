@@ -6,6 +6,7 @@ import { CalendlyEmbed } from '@/components/CalendlyEmbed';
 import HomeEvaluationSection from '@/components/sections/home-evaluation-v0';
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 import {
   Calculator,
   Home,
@@ -53,11 +54,10 @@ export default function ValuationPage() {
       <Navigation />
 
       {/* V0 Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-600 to-purple-700 text-white py-24 sm:py-32 lg:py-40 overflow-hidden">
-        <div className="absolute inset-0">
-          <div className="absolute top-0 left-0 w-full h-full bg-cover bg-center opacity-20" style={{ backgroundImage: "url('/images/hero-pattern.png')" }}></div>
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-800/70 to-purple-900/70"></div>
-        </div>
+      <section className="relative bg-ink-950 text-white py-24 sm:py-32 lg:py-40 overflow-hidden">
+        <PhotoBackdrop src="/images/home/valuation-redrock-sunrise.jpg" position="center" priority />
+
+        
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
             Free Home Valuation for <span className="block text-blue-200">The Vistas Summerlin</span>
@@ -66,11 +66,11 @@ export default function ValuationPage() {
             Get your accurate, professional home valuation with Dr. Jan Duffy's expert market analysis. 
             Discover your home's true market value in today's competitive Las Vegas real estate market.
           </p>
-          <div className="flex justify-center space-x-4">
+          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <CalendlyButton utmCampaign="valuation-hero" />
             <Link
               href="/contact"
-              className="border-2 border-white text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white hover:text-blue-700 transition-colors shadow-lg"
+              className="btn-secondary"
             >
               Contact Dr. Jan Duffy
             </Link>

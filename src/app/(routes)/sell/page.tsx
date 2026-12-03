@@ -5,6 +5,7 @@ import { Home, DollarSign, TrendingUp, Users, Phone, Mail, Calendar, CheckCircle
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: { absolute: 'Sell Your Home in The Vistas Summerlin | Dr. Jan Duffy' },
   description: 'Get a seller-first plan for The Vistas Summerlin with address-level comps, prep checklist, and listing strategy from Dr. Jan Duffy.',
@@ -34,27 +35,29 @@ export default function SellPage() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-ink-950 via-ink-900 to-ink-800 text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-ink-950 text-white py-20 relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-sell.jpg" position="center" priority />
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl lg:text-6xl font-bold mb-6">
               Sell Your Home in
-              <span className="block text-green-200">The Vistas Summerlin</span>
+              <span className="block text-gold-400">The Vistas Summerlin</span>
             </h1>
-            <p className="text-xl lg:text-2xl text-green-100 max-w-3xl mx-auto mb-8">
+            <p className="text-xl lg:text-2xl text-ivory/90 max-w-3xl mx-auto mb-8">
               I price homes by subcommunity, not ZIP-code averages. Tell me your address and I will map your closest comps.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/valuation"
-                className="bg-white text-green-900 px-8 py-4 rounded-2xl font-semibold hover:bg-gray-100 transition-colors shadow-lg"
+                className="btn-primary"
               >
                 Get Free Home Valuation
               </Link>
               <a
                 href="tel:+17025000607"
-                className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-ink-900 transition-colors shadow-lg"
+                className="btn-secondary"
               >
                 Call Jan Duffy
               </a>
