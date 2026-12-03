@@ -81,7 +81,7 @@ export default function SantalinaCommunityPage() {
 
       {/* V0 Hero Section */}
       <section className="relative bg-ink-950 text-white py-24 sm:py-32 lg:py-40 overflow-hidden">
-        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+        <PhotoBackdrop src="/images/heroes/hero-community-mediterranean.jpg" position="center" />
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">

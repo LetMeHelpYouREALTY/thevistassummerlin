@@ -47,7 +47,7 @@ import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 // V0 Community Hero Section
 const CommunityHero = () => (
   <section className="relative bg-ink-950 text-white py-32 overflow-hidden">
-        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+        <PhotoBackdrop src="/images/heroes/hero-community-estate.jpg" position="center" />
     
 
     <div className="container mx-auto px-4 relative z-10">

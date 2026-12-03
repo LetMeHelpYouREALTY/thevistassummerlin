@@ -51,7 +51,7 @@ export default function SolanoPage() {
       <main className="flex-grow">
         {/* Hero Section */}
         <section className="relative py-32 bg-ink-950 text-white overflow-hidden">
-        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+        <PhotoBackdrop src="/images/heroes/hero-community-contemporary.jpg" position="center" />
           
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

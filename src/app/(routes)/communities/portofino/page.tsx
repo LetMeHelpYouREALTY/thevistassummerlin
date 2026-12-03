@@ -87,7 +87,7 @@ export default function PortofinoCommunityPage() {
       
       {/* Hero Section */}
       <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
-        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
+        <PhotoBackdrop src="/images/heroes/hero-community-mediterranean.jpg" position="center" />
         <div className="absolute inset-0 bg-black/20" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Link href="/communities" className="inline-flex items-center text-blue-100 hover:text-white transition-colors mb-8">

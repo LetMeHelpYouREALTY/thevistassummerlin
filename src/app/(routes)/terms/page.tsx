@@ -3,6 +3,7 @@ import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   alternates: { canonical: `${getSiteUrl()}/terms` },
   title: 'Terms of Service - The Vistas Summerlin | Homes by Dr. Jan Duffy',
@@ -20,8 +21,9 @@ export default function TermsPage() {
       
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-20 bg-ink-950 text-white relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-contact.jpg" position="center" />
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl lg:text-5xl font-bold mb-6">
                 Terms of Service

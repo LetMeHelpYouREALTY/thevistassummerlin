@@ -21,6 +21,7 @@ import {
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'Client Testimonials - The Vistas Summerlin | Dr. Jan Duffy',
   description: 'Read real client testimonials and reviews for Dr. Jan Duffy\'s real estate services in The Vistas Summerlin. See why clients choose her flexible scheduling and expert local knowledge.',
@@ -139,11 +140,9 @@ export default function TestimonialsPage() {
       <Navigation />
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white relative overflow-hidden">
-          <div className="absolute inset-0">
-            <div className="absolute top-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute bottom-20 left-20 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-          </div>
+        <section className="py-20 bg-ink-950 text-white relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-sell.jpg" position="center" />
+          
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">

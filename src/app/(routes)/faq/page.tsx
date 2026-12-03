@@ -22,6 +22,7 @@ import {
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
 
+import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
   title: 'The Vistas Summerlin FAQ | Buyer, Seller, and Community Questions',
   description: 'Get direct answers to common The Vistas Summerlin questions about communities, pricing, amenities, and buying or selling with Dr. Jan Duffy.',
@@ -164,11 +165,9 @@ export default function FAQPage() {
       <Navigation />
       <main className="flex-grow dark-luxury-bg text-[#F4F0E6]">
         {/* Hero Section */}
-        <section className="dark-luxury-bg text-white relative overflow-hidden">
-          <div className="absolute inset-0">
-            <div className="absolute top-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute bottom-20 left-20 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-          </div>
+        <section className="bg-ink-950 text-white relative overflow-hidden">
+        <PhotoBackdrop src="/images/heroes/hero-search.jpg" position="center" />
+          
 
           <div className="relative section-shell">
             <div className="text-center">
