@@ -134,7 +134,7 @@ export default function Hero() {
                     <div className="text-xs text-gray-600">Subcommunity Comps</div>
                   </div>
                   <div className="bg-green-50 rounded-xl p-3 hover:bg-green-100 transition-colors">
-                    <div className="text-lg font-bold text-green-600">Fast</div>
+                    <div className="text-lg font-bold text-green-700">Fast</div>
                     <div className="text-xs text-gray-600">Seller Follow-up</div>
                   </div>
                 </div>
