@@ -28,6 +28,13 @@ export async function GET() {
         'img_0738': 'Kingwood Community', 
         'img_0739': 'Santalina Community'
       };
+
+      // img-07xx photo URLs 308 to these community pages, so reference the destinations directly
+      const pageSlugMap: Record<string, string> = {
+        'img_0737': 'barrington',
+        'img_0738': 'kingwood',
+        'img_0739': 'santalina'
+      };
       
       communityName = nameMap[slug] || 'Luxury Home in The Vistas Summerlin';
       
@@ -35,7 +42,7 @@ export async function GET() {
         url: `${baseUrl}/subcommunities/${file}`,
         caption: `${communityName} - Luxury homes in The Vistas Summerlin, Las Vegas`,
         title: `${communityName} - The Vistas Summerlin Real Estate`,
-        pageUrl: `${baseUrl}/communities/${slug.replace('img_', 'img-')}`
+        pageUrl: `${baseUrl}/communities/${pageSlugMap[slug] ?? slug.replace('img_', 'img-')}`
       };
     });
 
