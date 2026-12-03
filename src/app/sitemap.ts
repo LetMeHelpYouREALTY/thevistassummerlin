@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getNeighborhoodSlugs } from '@/constants/neighborhoods'
+import { VISTAS_GUIDES, guidePath } from '@/constants/vistas-guides'
 import { getSiteUrl } from '@/lib/site-url'
 
 const baseUrl = getSiteUrl()
@@ -55,5 +56,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${baseUrl}/communities/${slug}`,
   }))
 
-  return [...staticEntries, ...communityEntries]
+  const guideEntries: MetadataRoute.Sitemap = VISTAS_GUIDES.map((guide) => ({
+    url: `${baseUrl}${guidePath(guide)}`,
+  }))
+
+  return [...staticEntries, ...communityEntries, ...guideEntries]
 }

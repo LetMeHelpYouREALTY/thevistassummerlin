@@ -21,6 +21,9 @@ const nextConfig = {
   async redirects() {
     return [
       // Other page redirects (middleware handles www/HTTP redirects)
+      { source: '/communities/casa-blanca', destination: '/communities', permanent: true },
+      { source: '/communities/villa-rosa', destination: '/communities', permanent: true },
+      { source: '/communities/monterosa', destination: '/communities/monterossa', permanent: true },
       {
         source: '/market',
         destination: '/market-reports',

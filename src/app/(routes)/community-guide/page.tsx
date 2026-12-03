@@ -5,6 +5,7 @@ import { VoiceSearchFAQ, AnswerEngineOptimization } from '@/components/VoiceSear
 import { MapPin, Home, Users, Star, Award, TrendingUp, Shield, TreePine, Mountain, ShoppingBag, UtensilsCrossed, Zap, Sparkles, Heart, ArrowRight, CheckCircle } from 'lucide-react';
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
+import { VISTAS_GUIDES, guidePath } from '@/constants/vistas-guides';
 
 import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 export const metadata: Metadata = {
@@ -202,6 +203,28 @@ export default function CommunityGuidePage() {
                 </p>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className="py-16 bg-white">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold text-gray-900 mb-3">Local guides for The Vistas and Summerlin</h2>
+            <p className="text-gray-700 mb-8">
+              Source-checked guides on schools, parks, HOA and SID fees, builders, recreation, getting around, buying, renting, and zip codes.
+            </p>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {VISTAS_GUIDES.map((guide) => (
+                <li key={guidePath(guide)}>
+                  <Link
+                    href={guidePath(guide)}
+                    className="flex items-center justify-between rounded-lg border border-gray-200 px-4 py-3 text-gray-900 hover:border-gray-400"
+                  >
+                    <span>{guide.h1}</span>
+                    <ArrowRight className="h-4 w-4 shrink-0" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

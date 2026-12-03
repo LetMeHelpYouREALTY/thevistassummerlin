@@ -1,6 +1,7 @@
 // Community mapping for navigation and routing
 export const COMMUNITY_MAPPING = {
   // The Vistas Summerlin Subcommunities (26 confirmed)
+  "Altessa": "altessa",
   "Ashton Park": "ashton-park",
   "Barrington": "barrington", // Updated to use proper URL
   "Bella Vista": "bella-vista",
@@ -13,6 +14,7 @@ export const COMMUNITY_MAPPING = {
   "Hillstone": "hillstone",
   "Kingwood": "kingwood", // Updated to use proper URL
   "Miraleste": "miraleste",
+  "Miramonte": "miramonte",
   "Monterossa": "monterossa",
   "Palmilla": "palmilla",
   "Paradiso": "paradiso",

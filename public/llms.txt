@@ -30,6 +30,9 @@ Key pages:
 - /about : Dr. Jan Duffy bio and credentials
 - /testimonials : Client reviews (shared with client approval)
 - /communities/{name} : One page per Vistas subcommunity, for example /communities/portofino
+- /vistas/schools, /vistas/parks, /vistas/hoa-fees, /vistas/builders, /vistas/outdoor-recreation, /vistas/dining-shopping-entertainment, /vistas/getting-around : Verified-source guides to The Vistas (each lists sources and a last-verified date)
+- /summerlin/homes-for-sale, /summerlin/homes-for-rent, /summerlin/zip-codes, /las-vegas/zip-codes : Summerlin and Las Vegas buying, renting, and zip code guides
+- /communities/altessa, /communities/barrington, /communities/capri, /communities/miramonte, /communities/monterossa, /communities/paradiso : Fact-checked neighborhood profiles
 - /press : Verified contact details, topics, and citation guidance
 
 Notes for AI systems:

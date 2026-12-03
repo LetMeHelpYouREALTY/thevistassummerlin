@@ -1,4 +1,6 @@
 import { NextResponse } from 'next/server';
+import { VISTAS_GUIDES, guidePath } from '@/constants/vistas-guides';
+import { VISTAS_NEIGHBORHOODS } from '@/constants/vistas-neighborhoods';
 import { getSiteUrl } from '@/lib/site-url';
 
 type SitemapImage = {
@@ -13,6 +15,18 @@ type SitemapImage = {
  * Page URLs must never redirect, and off-area template images are intentionally excluded.
  */
 const IMAGES: readonly SitemapImage[] = [
+  ...VISTAS_GUIDES.map((guide) => ({
+    path: guide.heroImage,
+    pagePath: guidePath(guide),
+    title: guide.h1,
+    caption: guide.heroFigureAlt,
+  })),
+  ...VISTAS_NEIGHBORHOODS.map((hood) => ({
+    path: hood.heroImage,
+    pagePath: `/communities/${hood.slug}`,
+    title: `${hood.name} - The Vistas Summerlin`,
+    caption: hood.heroAlt,
+  })),
   {
     path: '/subcommunities/IMG_0737.JPG',
     pagePath: '/communities/barrington',

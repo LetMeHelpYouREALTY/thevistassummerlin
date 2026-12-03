@@ -1,394 +1,218 @@
-import { getCommunityBySlug, getAllCommunitySlugs, CommunityData } from "@/lib/community-utils";
-import { notFound } from "next/navigation";
-import Image from "next/image";
-import Link from "next/link";
-import { Metadata } from "next";
-import { 
-  BarChart, 
-  Users, 
-  MapPin, 
-  Building, 
-  Shield, 
-  Footprints, 
-  TrainFront, 
-  Bike, 
-  GraduationCap,
-  ArrowLeft,
-  Star,
-  Home,
-  Calendar,
-  DollarSign,
-  Phone,
-  Mail,
-  ExternalLink,
-  ChevronRight,
-  Heart,
-  Share2
-} from 'lucide-react';
-import { RealScoutWidget } from "@/components/RealScoutWidget";
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { ArrowRight, Phone } from 'lucide-react';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { BreadcrumbSchema } from '@/components/StructuredData';
-import { getSiteUrl } from '@/lib/site-url';
-
 import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
-// Enhanced Community Hero Section
-const CommunityHero = ({ community }: { community: CommunityData }) => (
-  <section className="relative bg-ink-950 text-white py-20 overflow-hidden">
-        <PhotoBackdrop src="/images/heroes/hero-communities.jpg" position="center" />
-    <div className="absolute inset-0 bg-black/20" />
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <Link href="/communities" className="inline-flex items-center text-blue-100 hover:text-white transition-colors mb-8">
-        <ArrowLeft className="w-5 h-5 mr-2" /> Back to Communities
-      </Link>
+import { CalendlyButton } from '@/components/CalendlyButton';
+import { VistasRealScoutOfficeListings } from '@/components/VistasRealScoutOfficeListings';
+import { BreadcrumbSchema, CommunitySchema, FAQSchema } from '@/components/StructuredData';
+import {
+  VISTAS_NEIGHBORHOODS,
+  VISTAS_NEIGHBORHOOD_NOTE,
+  getVistasNeighborhood,
+} from '@/constants/vistas-neighborhoods';
+import { GBP_OFFICE_ADDRESS, gbpTelHref } from '@/lib/gbp';
+import { siteAbsoluteUrl } from '@/lib/site-url';
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div>
-          <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 text-blue-100 font-medium mb-6">
-            <Star className="w-5 h-5" />
-            <span>Premium Community</span>
-          </div>
-          
-          <h1 className="text-5xl lg:text-6xl font-bold leading-tight mb-6">
-            {community.name}
-          </h1>
-          <p className="text-blue-100 text-xl lg:text-2xl mb-8 leading-relaxed">
-            {community.description}
-          </p>
+const REALSCOUT_ONBOARDING = 'http://drjanduffy.realscout.com/onboarding';
 
-          {/* Key Stats */}
-          <div className="grid grid-cols-2 gap-6 mb-8">
-            <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6">
-              <div className="flex items-center space-x-3 mb-2">
-                <DollarSign className="w-6 h-6 text-blue-200" />
-                <span className="text-blue-100 font-medium">Price Range</span>
-              </div>
-              <div className="text-2xl font-bold">{community.stats?.priceRange || 'Contact for Pricing'}</div>
-            </div>
-            <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6">
-              <div className="flex items-center space-x-3 mb-2">
-                <Home className="w-6 h-6 text-blue-200" />
-                <span className="text-blue-100 font-medium">Available Homes</span>
-              </div>
-              <div className="text-2xl font-bold">{community.stats?.listings || '0'}</div>
-            </div>
-          </div>
+type PageProps = { params: Promise<{ slug: string }> };
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link
-              href="#properties"
-              className="bg-white text-blue-900 px-8 py-4 rounded-2xl font-semibold hover:bg-gray-100 transition-colors shadow-lg flex items-center justify-center space-x-2"
-            >
-              <span>View Properties</span>
-              <ChevronRight className="w-5 h-5" />
-            </Link>
-            <a
-              href="tel:+17025000607"
-              className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-blue-900 transition-colors shadow-lg flex items-center justify-center space-x-2"
-            >
-              <Phone className="w-5 h-5" />
-              <span>Call Jan Duffy</span>
-            </a>
-          </div>
-        </div>
+export function generateStaticParams() {
+  return VISTAS_NEIGHBORHOODS.map((n) => ({ slug: n.slug }));
+}
 
-        {/* Community Image */}
-        <div className="relative">
-          <div className="aspect-video rounded-3xl overflow-hidden shadow-2xl">
-            <Image
-              src={community.image || '/subcommunities/IMG_0737.JPG'}
-              alt={`Luxury homes in ${community.name} community, The Vistas Summerlin, Las Vegas - ${community.description}`}
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="absolute -bottom-6 -right-6 bg-white rounded-2xl p-6 shadow-xl">
-            <div className="flex items-center space-x-2 text-gray-600 mb-2">
-              <MapPin className="w-5 h-5" />
-              <span className="font-medium">Location</span>
-            </div>
-            <div className="text-lg font-bold text-gray-900">The Vistas Summerlin</div>
-            <div className="text-gray-600">Las Vegas, NV 89134</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-);
-
-// Enhanced Community Details Sidebar
-const CommunityDetailsSidebar = ({ community }: { community: CommunityData }) => (
-  <aside className="space-y-8">
-    {/* Contact Card */}
-    <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 shadow-lg">
-      <h3 className="text-2xl font-bold text-blue-800 mb-4">Contact Jan Duffy</h3>
-      <p className="text-blue-700 mb-6">
-        Your trusted real estate expert for {community.name}. Get personalized assistance today!
-      </p>
-      <div className="space-y-4">
-        <a
-          href="tel:+17025000607"
-          className="block w-full bg-blue-600 text-white text-center py-4 rounded-xl font-semibold hover:bg-blue-700 transition-colors shadow-md flex items-center justify-center space-x-2"
-        >
-          <Phone className="w-5 h-5" />
-          <span>Call Now</span>
-        </a>
-        <a
-          href="mailto:DrJanSells@TheVistasSummerlin.com"
-          className="block w-full border-2 border-blue-600 text-blue-600 text-center py-4 rounded-xl font-semibold hover:bg-blue-600 hover:text-white transition-colors shadow-md flex items-center justify-center space-x-2"
-        >
-          <Mail className="w-5 h-5" />
-          <span>Email Jan</span>
-        </a>
-      </div>
-    </div>
-
-    {/* Stats Card */}
-    <div className="bg-white rounded-3xl p-8 shadow-lg">
-      <h3 className="text-2xl font-bold mb-6 flex items-center">
-        <BarChart className="mr-3 text-blue-600" /> 
-        Market Stats
-      </h3>
-      <div className="space-y-4">
-        <div className="flex justify-between items-center py-3 border-b border-gray-100">
-          <span className="text-gray-600">Active Listings</span>
-          <span className="font-bold text-gray-900">{community.stats?.listings ?? '—'}</span>
-        </div>
-        <div className="flex justify-between items-center py-3 border-b border-gray-100">
-          <span className="text-gray-600">Price Range</span>
-          <span className="font-bold text-blue-600">{community.stats?.priceRange ?? '—'}</span>
-        </div>
-        <div className="flex justify-between items-center py-3 border-b border-gray-100">
-          <span className="text-gray-600">Sold Last Month</span>
-          <span className="font-bold text-green-600">{community.stats?.soldLastMonth ?? '—'}</span>
-        </div>
-        <div className="flex justify-between items-center py-3">
-          <span className="text-gray-600">Days on Market</span>
-          <span className="font-bold text-orange-600">{community.stats?.daysOnMarket ?? '—'}</span>
-        </div>
-      </div>
-    </div>
-    
-    {/* Amenities Card */}
-    <div className="bg-white rounded-3xl p-8 shadow-lg">
-      <h3 className="text-2xl font-bold mb-6 flex items-center">
-        <Users className="mr-3 text-green-600" /> 
-        Community Amenities
-      </h3>
-      <div className="grid grid-cols-1 gap-3">
-        {community.amenities?.map((amenity) => (
-          <div key={amenity} className="flex items-center space-x-3 p-3 bg-green-50 rounded-xl">
-            <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-            <span className="text-gray-700 font-medium">{amenity}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-
-{/* School Information */}
-    <div className="bg-white rounded-3xl p-8 shadow-lg">
-      <h3 className="text-2xl font-bold mb-6 flex items-center">
-        <GraduationCap className="mr-3 text-orange-600" /> 
-        Schools
-      </h3>
-      <div className="space-y-4">
-        <div className="p-4 bg-orange-50 rounded-xl">
-          <div className="font-semibold text-gray-900 mb-1">Elementary School</div>
-          <div className="text-gray-600">Givens Elementary School</div>
-          <div className="flex items-center space-x-1 mt-2">
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <span className="text-sm text-gray-600 ml-2">5.0/5</span>
-          </div>
-        </div>
-        <div className="p-4 bg-orange-50 rounded-xl">
-          <div className="font-semibold text-gray-900 mb-1">High School</div>
-          <div className="text-gray-600">Palo Verde High School</div>
-          <div className="flex items-center space-x-1 mt-2">
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-yellow-500 fill-current" />
-            <Star className="w-4 h-4 text-gray-300" />
-            <span className="text-sm text-gray-600 ml-2">4.2/5</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </aside>
-);
-
-// Community Features Section
-const CommunityFeatures = ({ community }: { community: CommunityData }) => (
-  <section className="py-16 bg-white">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold text-gray-900 mb-4">
-          What Makes {community.name} Special
-        </h2>
-        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-          Discover the unique features and amenities that make this community a perfect place to call home.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {community.features?.map((feature, index) => (
-          <div key={index} className="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-            <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
-              <Home className="w-8 h-8 text-blue-600" />
-            </div>
-            <h3 className="text-xl font-bold text-gray-900 mb-3">{feature}</h3>
-            <p className="text-gray-600">
-              Experience the luxury and convenience that {community.name} has to offer with this premium feature.
-            </p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-);
-
-// Properties Section
-const PropertiesSection = ({ community }: { community: CommunityData }) => (
-  <section id="properties" className="py-16 bg-gray-50">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold text-gray-900 mb-4">
-          Available Properties in {community.name}
-        </h2>
-        <p className="text-xl text-gray-600">
-          Discover your dream home in this community
-        </p>
-      </div>
-
-      <div className="bg-white rounded-3xl p-8 shadow-lg">
-        <RealScoutWidget />
-      </div>
-    </div>
-  </section>
-);
-
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const site = getSiteUrl();
-  const community = await getCommunityBySlug(slug);
-  
-  if (!community) {
-    return {
-      title: 'Community Not Found',
-    };
-  }
-
+  const hood = getVistasNeighborhood(slug);
+  if (!hood) return { title: 'Community not found', robots: { index: false, follow: false } };
+  const url = siteAbsoluteUrl(`/communities/${hood.slug}`);
+  const title = `${hood.name} Homes | The Vistas Summerlin, Las Vegas`;
+  const description = `${hood.name} in The Vistas, Summerlin West, Las Vegas 89138: ${hood.headline.toLowerCase()}, builder and build-year details, and what to confirm before you buy. Dr. Jan Duffy, REALTOR.`;
   return {
-    title: { absolute: `${community.name} Homes | The Vistas Summerlin, Las Vegas` },
-    description: `Discover ${community.name} in The Vistas Summerlin. ${community.description} Expert realtor Jan Duffy helps you find your dream home.`,
-    keywords: [
-      `${community.name} Summerlin homes`,
-      `${community.name} Las Vegas real estate`,
-      `The Vistas ${community.name}`,
-      `Summerlin ${community.name} community`,
-      `Jan Duffy ${community.name}`,
-      `luxury homes ${community.name}`,
-      `${community.name} real estate agent`
-    ],
+    title: { absolute: title },
+    description,
+    alternates: { canonical: url },
     openGraph: {
-      title: `${community.name} - The Vistas Summerlin Community`,
-      description: `${community.description} Expert guidance from Jan Duffy.`,
-      url: `${site}/communities/${slug}`,
-      images: [
-        {
-          url: community.image || '/subcommunities/IMG_0737.JPG',
-          width: 1200,
-          height: 630,
-          alt: `${community.name} community`,
-        },
-      ],
-      type: 'article',
+      title,
+      description,
+      url,
+      type: 'website',
+      images: [{ url: siteAbsoluteUrl(hood.heroImage), width: 1280, height: 720, alt: hood.heroAlt }],
     },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${community.name} - The Vistas Summerlin`,
-      description: `${community.description}`,
-      images: [community.image || '/subcommunities/IMG_0737.JPG'],
-    },
-    alternates: {
-      canonical: `${site}/communities/${slug}`,
-    },
+    twitter: { card: 'summary_large_image', title, description, images: [siteAbsoluteUrl(hood.heroImage)] },
   };
 }
 
-export default async function CommunityPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function CommunityPage({ params }: PageProps) {
   const { slug } = await params;
-  const site = getSiteUrl();
-  const community = await getCommunityBySlug(slug);
-  
-  if (!community) return notFound();
+  const hood = getVistasNeighborhood(slug);
+  if (!hood) notFound();
+
+  const url = siteAbsoluteUrl(`/communities/${hood.slug}`);
+  const facts: Array<[string, string]> = [
+    ['Builder', hood.builder ?? 'Not confirmed in public sources'],
+    ['Years built', hood.yearsBuilt],
+    ['Number of homes', hood.homeCount],
+    ['Home type', hood.homeType],
+    ['Access', hood.access],
+    ['Home sizes', hood.sizes],
+    ['Stories', hood.stories],
+    ['Architecture', hood.styleNote],
+  ];
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Navigation />
-      
-      <CommunityHero community={community} />
-      
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-            {/* Main Content */}
-            <div className="lg:col-span-2">
-              <div className="prose prose-lg max-w-none">
-                <h2 className="text-3xl font-bold text-gray-900 mb-6">About {community.name}</h2>
-                <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                  {community.description} Located in the prestigious Vistas Summerlin community, 
-                  {community.name} offers residents an unparalleled living experience with access to 
-                  world-class amenities, nearby public schools, and stunning natural beauty.
-                </p>
-                
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Community Highlights</h3>
-                <ul className="list-disc list-inside text-lg text-gray-700 space-y-2 mb-8">
-                  <li>Prime location in The Vistas Summerlin master-planned community</li>
-                  <li>Access to championship golf courses and resort-style amenities</li>
-                  <li>Nearby public schools including Palo Verde High School</li>
-                  <li>Minutes from Downtown Summerlin shopping and dining</li>
-                  <li>Easy access to Red Rock Canyon and outdoor recreation</li>
-                </ul>
-
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Investment Potential</h3>
-                <p className="text-lg text-gray-700 leading-relaxed">
-                  Properties in {community.name} have shown consistent appreciation and strong rental demand. 
-                  The community's location, amenities, and school district make it an excellent choice for 
-                  both primary residences and investment properties.
-                </p>
-              </div>
-            </div>
-
-            {/* Sidebar */}
-            <CommunityDetailsSidebar community={community} />
-          </div>
-        </div>
-      </section>
-
-      <CommunityFeatures community={community} />
-      <PropertiesSection community={community} />
-
-      <Footer />
-      <BreadcrumbSchema 
-        items={[
-          { name: "Home", url: site },
-          { name: "Communities", url: `${site}/communities` },
-          { name: community.name, url: `${site}/communities/${community.slug}` }
-        ]} 
+    <>
+      <CommunitySchema
+        communityName={hood.name}
+        description={`${hood.name} is a ${hood.access.toLowerCase()} neighborhood in The Vistas, Summerlin West, Las Vegas, Nevada 89138.`}
       />
-    </div>
-  );
-}
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: siteAbsoluteUrl('/') },
+          { name: 'Communities', url: siteAbsoluteUrl('/communities') },
+          { name: hood.name, url },
+        ]}
+      />
+      <FAQSchema items={hood.faqs} />
+      <Navigation />
+      <main className="flex-grow">
+        <section className="relative overflow-hidden bg-ink-950 py-24 text-white">
+          <PhotoBackdrop src={hood.heroImage} priority />
+          <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav aria-label="Breadcrumb" className="mb-6 text-sm text-ink-200">
+              <Link href="/" className="hover:underline">
+                Home
+              </Link>
+              <span aria-hidden> / </span>
+              <Link href="/communities" className="hover:underline">
+                Communities
+              </Link>
+            </nav>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-gold-300">The Vistas, Summerlin West</p>
+            <h1 className="font-heading text-4xl sm:text-5xl leading-tight mb-6">
+              {hood.name}: {hood.headline}
+            </h1>
+            <p className="text-lg sm:text-xl leading-relaxed text-ink-100 max-w-3xl">
+              {hood.overview[0]}
+            </p>
+          </div>
+        </section>
 
-export async function generateStaticParams() {
-  const slugs = await getAllCommunitySlugs();
-  return slugs.map((slug) => ({
-    slug: slug,
-  }));
+        <section className="py-12 bg-white text-ink-800">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-heading text-3xl text-ink-900 mb-6">{hood.name} at a glance</h2>
+            <dl className="grid gap-px overflow-hidden rounded-lg border border-ink-200 bg-ink-200 sm:grid-cols-2">
+              {facts.map(([label, value]) => (
+                <div key={label} className="bg-white p-4">
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-ink-600">{label}</dt>
+                  <dd className="mt-1 text-ink-900">{value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-4 text-sm text-ink-600">{VISTAS_NEIGHBORHOOD_NOTE}</p>
+            <figure className="my-10 overflow-hidden rounded-xl border border-ink-100">
+              <Image
+                src={hood.heroImage}
+                alt={hood.heroAlt}
+                width={1280}
+                height={720}
+                sizes="(min-width: 1024px) 896px, 100vw"
+                quality={75}
+                className="h-auto w-full"
+              />
+              <figcaption className="bg-ink-50 px-4 py-2 text-xs text-ink-600">
+                AI-generated illustration for atmosphere only. It does not depict a specific home or property.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section className="py-12 bg-white text-ink-800 border-t border-ink-100">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-heading text-3xl text-ink-900 mb-6">About {hood.name}</h2>
+            {hood.overview.map((p) => (
+              <p key={p.slice(0, 48)} className="text-lg leading-relaxed mb-4">
+                {p}
+              </p>
+            ))}
+            <h3 className="text-xl font-semibold text-ink-900 mt-8 mb-3">What to confirm before you buy in {hood.name}</h3>
+            <ul className="list-disc pl-6 space-y-2 leading-relaxed">
+              {hood.whatToCheck.map((c) => (
+                <li key={c}>{c}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="py-12 bg-ink-50 text-ink-800 border-t border-ink-100">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-heading text-3xl text-ink-900 mb-6">Homes for sale near {hood.name}</h2>
+            <p className="mb-6 leading-relaxed">
+              Live listings from Dr. Jan Duffy&apos;s office through RealScout. Availability changes daily; ask for a custom search for {hood.name}.
+            </p>
+            <div className="rounded-xl border border-ink-100 bg-white p-4 shadow-sm">
+              <VistasRealScoutOfficeListings sort-order="STATUS_AND_SIGNIFICANT_CHANGE" listing-status="For Sale" property-types="SFR,LAL" />
+            </div>
+          </div>
+        </section>
+
+        <section className="py-12 bg-white text-ink-800 border-t border-ink-100">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-heading text-3xl text-ink-900 mb-6">{hood.name} frequently asked questions</h2>
+            <div className="space-y-6">
+              {hood.faqs.map((f) => (
+                <div key={f.question}>
+                  <h3 className="text-lg font-semibold text-ink-900 mb-1">{f.question}</h3>
+                  <p className="leading-relaxed">{f.answer}</p>
+                </div>
+              ))}
+            </div>
+            <h2 className="font-heading text-2xl text-ink-900 mt-12 mb-4">Nearby guides</h2>
+            <ul className="space-y-2">
+              {hood.nearby.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="inline-flex items-center gap-2 text-ink-900 underline decoration-gold-500 underline-offset-4 hover:text-gold-700">
+                    {l.label}
+                    <ArrowRight className="h-4 w-4" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="relative overflow-hidden bg-ink-950 py-16 text-white">
+          <div className="relative z-10 max-w-3xl mx-auto px-4 text-center">
+            <h2 className="font-heading text-3xl mb-4">Talk with Dr. Jan about {hood.name}</h2>
+            <p className="text-lg text-ink-100 mb-8">
+              Get a custom {hood.name} search, current comparable sales, and the HOA details that matter before you make an offer.
+            </p>
+            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <a href={REALSCOUT_ONBOARDING} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                Start a Home Search
+              </a>
+              <CalendlyButton
+                utmCampaign={`community-${hood.slug}`}
+                label="Schedule time with Dr. Jan"
+                className="btn-secondary"
+                showIcons={false}
+              />
+              <a href={gbpTelHref()} className="inline-flex items-center gap-2 text-gold-300 underline underline-offset-4">
+                <Phone className="h-4 w-4" aria-hidden />
+                Call
+              </a>
+            </div>
+            <p className="mt-8 text-sm text-ink-200">
+              Dr. Jan Duffy, REALTOR S.0197614.LLC, Berkshire Hathaway HomeServices Nevada Properties. {GBP_OFFICE_ADDRESS}.
+            </p>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
 }

@@ -1,4 +1,5 @@
 export const neighborhoods = [
+  { name: "Altessa", slug: "altessa", description: "Gated condominium-style community on Park Vista Drive", priceRange: "Verify on MLS" },
   { name: "Barrington", slug: "barrington", description: "Luxury single-family homes with mountain views", priceRange: "$850K-$1.2M" },
   { name: "Kingwood", slug: "kingwood", description: "Elegant homes with resort-style amenities", priceRange: "$875K-$1.4M" },
   { name: "Santalina", slug: "santalina", description: "Mediterranean-inspired architecture with private courtyards", priceRange: "$900K-$1.5M" },
@@ -9,7 +10,7 @@ export const neighborhoods = [
   { name: "Miramonte", slug: "miramonte", description: "Custom estates with private pools and spas", priceRange: "$1.2M-$2.5M" },
   { name: "Somerset", slug: "somerset", description: "Traditional elegance with modern amenities", priceRange: "$825K-$1.3M" },
   { name: "Capri", slug: "capri", description: "Italian-inspired homes with outdoor living spaces", priceRange: "$850K-$1.4M" },
-  { name: "Monterosa", slug: "monterosa", description: "Mountain-view homes with premium landscaping", priceRange: "$900K-$1.6M" },
+  { name: "Monterossa", slug: "monterossa", description: "Mountain-view homes with premium landscaping", priceRange: "$900K-$1.6M" },
   { name: "Sonesta", slug: "sonesta", description: "Resort-style living with community amenities", priceRange: "$800K-$1.2M" },
   { name: "Cara Vella", slug: "cara-vella", description: "Luxury townhomes with rooftop terraces", priceRange: "$750K-$1.1M" },
   { name: "Palmilla", slug: "palmilla", description: "Mediterranean estates with private courtyards", priceRange: "$950K-$1.7M" },
@@ -24,9 +25,7 @@ export const neighborhoods = [
   { name: "Sage Hills", slug: "sage-hills", description: "Natural beauty with hiking trails nearby", priceRange: "$875K-$1.5M" },
   { name: "Vista Verde", slug: "vista-verde", description: "Green views with sustainable features", priceRange: "$800K-$1.3M" },
   { name: "Hillstone", slug: "hillstone", description: "Stone-accented homes with premium finishes", priceRange: "$900K-$1.6M" },
-  { name: "San Marcos", slug: "san-marcos", description: "Spanish mission-style with modern amenities", priceRange: "$850K-$1.4M" },
-  { name: "Casa Blanca", slug: "casa-blanca", description: "White-washed elegance with ocean-inspired design", priceRange: "$925K-$1.6M" },
-  { name: "Villa Rosa", slug: "villa-rosa", description: "Italian villa-inspired luxury estates", priceRange: "$1.1M-$2M" }
+  { name: "San Marcos", slug: "san-marcos", description: "Spanish mission-style with modern amenities", priceRange: "$850K-$1.4M" }
 ];
 
 // Helper function to get neighborhood by slug

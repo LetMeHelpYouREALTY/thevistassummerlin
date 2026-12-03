@@ -26,6 +26,8 @@ const SEGMENT_LABELS: Record<string, string> = {
   properties: 'Properties',
 };
 
+const GUIDE_SECTIONS = new Set(['vistas', 'summerlin', 'las-vegas']);
+
 function labelForSegment(segment: string): string {
   if (SEGMENT_LABELS[segment]) return SEGMENT_LABELS[segment];
   return segment
@@ -47,6 +49,7 @@ export function PathBreadcrumbSchema() {
 
   const segments = pathname.split('/').filter(Boolean);
   if (segments[0] === 'communities' && segments.length > 1) return null;
+  if (GUIDE_SECTIONS.has(segments[0])) return null;
 
   const siteUrl = getSiteUrl();
   const items: Array<{ name: string; url: string }> = [{ name: 'Home', url: siteUrl }];

@@ -18,7 +18,11 @@ const footerLinks = {
     { name: 'Search Summerlin & Vistas MLS', href: '/search' },
     { name: 'Sell your Vistas home', href: '/sell' },
     { name: 'Summerlin market reports', href: '/market-reports' },
-    { name: 'Vistas community guide', href: '/community-guide' }
+    { name: 'Vistas community guide', href: '/community-guide' },
+    { name: 'Vistas schools guide', href: '/vistas/schools' },
+    { name: 'Vistas HOA & SID fees', href: '/vistas/hoa-fees' },
+    { name: 'Homes for sale in Summerlin', href: '/summerlin/homes-for-sale' },
+    { name: 'Summerlin zip code map', href: '/summerlin/zip-codes' }
   ],
   resources: [
     { name: 'Las Vegas & Summerlin real estate FAQ', href: '/faq' },
