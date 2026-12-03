@@ -29,10 +29,10 @@ realscout-office-listings {
   --rs-listing-divider-color: rgb(101, 141, 172);
   width: 100%;
   --rs-ol-background-color: #ffffff;
-  --rs-ol-title-color: #0A2540;
+  --rs-ol-title-color: #0D1022;
   --rs-ol-subtitle-color: #666666;
   --rs-ol-primary-button-text-color: #ffffff;
-  --rs-ol-primary-button-color: #3A8DDE;
+  --rs-ol-primary-button-color: #D4A843;
   --rs-ol-widget-width: 100%;
   --rs-ol-border-radius: 8px;
   --rs-ol-box-shadow: 0 2px 8px rgba(0,0,0,0.08);
@@ -41,10 +41,10 @@ realscout-office-listings {
 /* Simple Search Widget Styles */
 realscout-simple-search {
   --rs-ss-background-color: #ffffff;
-  --rs-ss-title-color: #0A2540;
+  --rs-ss-title-color: #0D1022;
   --rs-ss-subtitle-color: #666666;
   --rs-ss-primary-button-text-color: #ffffff;
-  --rs-ss-primary-button-color: #3A8DDE;
+  --rs-ss-primary-button-color: #D4A843;
   --rs-ss-widget-width: 100%;
   --rs-ss-border-radius: 8px;
   --rs-ss-box-shadow: 0 2px 8px rgba(0,0,0,0.08);
@@ -53,9 +53,9 @@ realscout-simple-search {
 /* Hero Widget Styling */
 realscout-simple-search.realscout-hero-widget {
   --rs-ss-background-color: rgba(255, 255, 255, 0.95);
-  --rs-ss-title-color: #0A2540;
+  --rs-ss-title-color: #0D1022;
   --rs-ss-subtitle-color: #6B7280;
-  --rs-ss-primary-button-color: #D4AF37;
+  --rs-ss-primary-button-color: #D4A843;
   --rs-ss-primary-button-text-color: #FFFFFF;
   --rs-ss-primary-button-hover-color: #B8941F;
   --rs-ss-border-radius: 16px;
@@ -71,10 +71,10 @@ realscout-your-listings {
   --rs-listing-divider-color: rgb(101, 141, 172);
   width: 100%;
   --rs-yl-background-color: #ffffff;
-  --rs-yl-title-color: #0A2540;
+  --rs-yl-title-color: #0D1022;
   --rs-yl-subtitle-color: #666666;
   --rs-yl-primary-button-text-color: #ffffff;
-  --rs-yl-primary-button-color: #3A8DDE;
+  --rs-yl-primary-button-color: #D4A843;
   --rs-yl-border-radius: 8px;
   --rs-yl-box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }

@@ -154,11 +154,11 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="p-12 md:p-12 p-5 bg-[rgba(255,255,255,0.02)] text-[#f0eaff]">
+                <div className="p-12 md:p-12 p-5 bg-[rgba(255,255,255,0.02)] text-[#F4F0E6]">
                   <div className="space-y-6">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#f0eaff] mb-4">Property Snapshot</h3>
-                      <p className="text-lg text-[#9b8ecf] leading-relaxed">
+                      <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Property Snapshot</h3>
+                      <p className="text-lg text-[#B9B4A4] leading-relaxed">
                         This featured home offers a practical floor plan, modern finishes, and strong location appeal in Canterra.
                         Explore the full listing page for complete room-by-room details, expanded photos, and current status.
                       </p>
@@ -198,34 +198,34 @@ export default function Home() {
         <section className="relative overflow-hidden dark-luxury-bg">
           <div className="relative section-shell">
             <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold text-[#f0eaff] mb-6">
+              <h2 className="text-4xl lg:text-5xl font-bold text-[#F4F0E6] mb-6">
                 Explore by Intent
               </h2>
-              <p className="text-xl text-[#9b8ecf] max-w-3xl mx-auto">
+              <p className="text-xl text-[#B9B4A4] max-w-3xl mx-auto">
                 Use focused pages for deeper information on communities, active listings, valuation, and agent guidance.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
               <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4">Communities</h3>
-                <p className="text-[#9b8ecf] mb-6">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Communities</h3>
+                <p className="text-[#B9B4A4] mb-6">
                   Compare Vistas neighborhoods, amenities, and home styles.
                 </p>
                 <Link href="/communities" className="btn-secondary">Explore Communities</Link>
               </div>
 
               <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4">Property Search</h3>
-                <p className="text-[#9b8ecf] mb-6">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Property Search</h3>
+                <p className="text-[#B9B4A4] mb-6">
                   View active inventory and narrow by price, beds, baths, and location.
                 </p>
                 <Link href="/search" className="btn-secondary">View Listings</Link>
               </div>
 
               <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4">Agent & Strategy</h3>
-                <p className="text-[#9b8ecf] mb-6">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Agent & Strategy</h3>
+                <p className="text-[#B9B4A4] mb-6">
                   Learn Dr. Jan Duffy&apos;s market approach, process, and local expertise.
                 </p>
                 <Link href="/about" className="btn-secondary">Meet Dr. Jan Duffy</Link>
@@ -235,7 +235,7 @@ export default function Home() {
             <div className="text-center">
               <div className="property-glass-card rounded-3xl p-12 text-white shadow-2xl">
                 <h3 className="text-3xl font-bold mb-6">Start with the Right Next Step</h3>
-                <p className="text-xl text-[#9b8ecf] mb-8 max-w-2xl mx-auto">
+                <p className="text-xl text-[#B9B4A4] mb-8 max-w-2xl mx-auto">
                   Get buyer support, seller strategy, and neighborhood guidance tailored to The Vistas Summerlin.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-6 justify-center">
@@ -253,9 +253,9 @@ export default function Home() {
           <div className="section-shell">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
               <div>
-                <h2 className="text-4xl font-bold text-[#f0eaff] mb-4">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
-                <p className="text-lg text-[#9b8ecf] mb-2">{GBP_OFFICE_ADDRESS}</p>
-                <p className="text-lg text-[#9b8ecf] mb-8">Call, get directions, or read reviews on Google.</p>
+                <h2 className="text-4xl font-bold text-[#F4F0E6] mb-4">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
+                <p className="text-lg text-[#B9B4A4] mb-2">{GBP_OFFICE_ADDRESS}</p>
+                <p className="text-lg text-[#B9B4A4] mb-8">Call, get directions, or read reviews on Google.</p>
                 <div className="flex flex-wrap gap-4">
                   <a href={gbpTelHref()} className="btn-primary">Call (702) 500-0607</a>
                   <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">Get Directions</a>
@@ -279,8 +279,8 @@ export default function Home() {
         <section className="dark-luxury-bg">
           <div className="section-shell">
             <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-[#f0eaff] mb-4">Frequently Asked Questions</h2>
-              <p className="text-xl text-[#9b8ecf] max-w-3xl mx-auto">
+              <h2 className="text-4xl font-bold text-[#F4F0E6] mb-4">Frequently Asked Questions</h2>
+              <p className="text-xl text-[#B9B4A4] max-w-3xl mx-auto">
                 Quick answers below. For full guidance and expanded detail, visit the dedicated FAQ page.
               </p>
             </div>

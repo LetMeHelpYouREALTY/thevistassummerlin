@@ -1,3 +1,23 @@
+
+// Luxury palette: ink (deep navy-black), champagne gold, ivory neutrals.
+// Remaps Tailwind's rainbow families so every page shares one brand palette.
+const ink = {
+  50: '#F7F5F0', 100: '#EEEAE0', 200: '#DAD5C6', 300: '#B3B3BE', 400: '#7B7F95',
+  500: '#4A5070', 600: '#323859', 700: '#232846', 800: '#161A33', 900: '#0D1022', 950: '#07080F',
+};
+const gold = {
+  50: '#FBF7EC', 100: '#F5ECD0', 200: '#EBD9A3', 300: '#E0C474', 400: '#D4A843',
+  500: '#B98B2C', 600: '#96721E', 700: '#765A18', 800: '#574214', 900: '#3A2C0E', 950: '#241B08',
+};
+const sage = {
+  50: '#F3F6F4', 100: '#E4ECE7', 200: '#C8D8CF', 300: '#9FB8AA', 400: '#6F9482',
+  500: '#4C7766', 600: '#1F2640', 700: '#171C33', 800: '#101326', 900: '#0D1022', 950: '#07080F',
+};
+const burgundy = {
+  50: '#FAF3F3', 100: '#F3E2E3', 200: '#E6C2C5', 300: '#D49299', 400: '#BC5F6A',
+  500: '#9E3D4B', 600: '#82303C', 700: '#6A2630', 800: '#521E26', 900: '#3A151B', 950: '#210B0F',
+};
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
@@ -65,6 +85,12 @@ module.exports = {
     },
     extend: {
       colors: {
+        ink,
+        gold,
+        blue: ink, indigo: ink, violet: ink, purple: ink, fuchsia: ink, pink: ink, rose: ink,
+        sky: ink, cyan: sage, teal: sage, emerald: sage, green: sage, lime: sage,
+        yellow: gold, amber: gold, orange: gold,
+        red: burgundy,
         // New design system colors
         'primary-navy': 'var(--color-primary-navy)',
         'text-dark': 'var(--color-text-dark)',
@@ -105,6 +131,8 @@ module.exports = {
         'nav': ['var(--text-nav)', { lineHeight: '1.4' }],
       },
       fontWeight: {
+        bold: '600',
+        extrabold: '700',
         'light': 'var(--font-weight-light)',
         'regular': 'var(--font-weight-regular)',
         'medium': 'var(--font-weight-medium)',

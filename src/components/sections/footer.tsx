@@ -200,7 +200,7 @@ export default function Footer() {
         <div className="border-t border-white/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-blue-200 mb-4 md:mb-0">
-              <span className="text-[0.75rem] text-[#6b5f8a]">
+              <span className="text-[0.75rem] text-[#A39F90]">
                 © {new Date().getFullYear()} The Vistas Summerlin. Homes by Dr. Jan Duffy.
               </span>
             </div>

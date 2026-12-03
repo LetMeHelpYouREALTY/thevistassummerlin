@@ -34,7 +34,7 @@ export default function SellPage() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-green-600 to-green-800 text-white py-20">
+      <section className="bg-gradient-to-br from-ink-950 via-ink-900 to-ink-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-5xl lg:text-6xl font-bold mb-6">
@@ -54,7 +54,7 @@ export default function SellPage() {
               </Link>
               <a
                 href="tel:+17025000607"
-                className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-green-900 transition-colors shadow-lg"
+                className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-ink-900 transition-colors shadow-lg"
               >
                 Call Jan Duffy
               </a>
@@ -300,14 +300,14 @@ export default function SellPage() {
             </Link>
             <a
               href="tel:+17025000607"
-              className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-green-900 transition-colors shadow-lg"
+              className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-ink-900 transition-colors shadow-lg"
             >
               <Phone className="w-5 h-5 inline mr-2" />
               Call Jan Duffy
             </a>
             <a
               href="mailto:DrJanSells@TheVistasSummerlin.com"
-              className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-green-900 transition-colors shadow-lg"
+              className="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-ink-900 transition-colors shadow-lg"
             >
               <Mail className="w-5 h-5 inline mr-2" />
               Email Jan

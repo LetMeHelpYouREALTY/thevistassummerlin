@@ -129,8 +129,8 @@ export default function RootLayout({
       <head>
         {/* Fonts: Playfair + DM Sans via next/font/google (self-hosted); do not add Google Fonts links or @import — avoids duplicate network + render blocking */}
         {/* Theme color for supported browsers (Chrome, Safari, Edge) */}
-        <meta name="theme-color" content="#2C3E50" media="(prefers-color-scheme: light)" />
-        <meta name="theme-color" content="#1a252f" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content="#0D1022" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#07080F" media="(prefers-color-scheme: dark)" />
         
         {/* Additional SEO Meta Tags */}
         <meta name="geo.region" content="US-NV" />

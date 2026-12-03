@@ -130,7 +130,7 @@ export default function GoldenMomentsProperty() {
   return (
     <>
       <PropertySchema />
-      <div className="min-h-screen dark-luxury-bg text-[#f0eaff]">
+      <div className="min-h-screen dark-luxury-bg text-[#F4F0E6]">
         <Navigation />
         
         {/* Breadcrumb */}
@@ -141,7 +141,7 @@ export default function GoldenMomentsProperty() {
               <span className="text-gray-400">/</span>
               <Link href="/search" className="text-[#D4A843] hover:text-[#c49a35] transition-colors">Search Properties</Link>
               <span className="text-gray-400">/</span>
-              <span className="text-[#f0eaff] font-medium">11773 Golden Moments Avenue</span>
+              <span className="text-[#F4F0E6] font-medium">11773 Golden Moments Avenue</span>
             </nav>
           </div>
         </div>
@@ -162,10 +162,10 @@ export default function GoldenMomentsProperty() {
               {/* Property Info */}
               <div className="order-1 lg:order-2 space-y-6">
                 <div>
-                  <h1 className="text-4xl lg:text-5xl font-bold text-[#f0eaff] mb-4">
+                  <h1 className="text-4xl lg:text-5xl font-bold text-[#F4F0E6] mb-4">
                     11773 Golden Moments Avenue
                   </h1>
-                  <div className="flex items-center space-x-2 text-[#9b8ecf] mb-6">
+                  <div className="flex items-center space-x-2 text-[#B9B4A4] mb-6">
                     <MapPin className="w-5 h-5" />
                     <span>Canterra At The Vistas, Summerlin, Las Vegas, NV 89138</span>
                   </div>
@@ -174,35 +174,35 @@ export default function GoldenMomentsProperty() {
                 {/* Price & Key Stats */}
                 <div className="property-glass-card rounded-2xl p-8 text-white">
                   <div className="gold-price mb-2">$738,700</div>
-                  <div className="text-xl text-[#9b8ecf] mb-6">$303 per sqft</div>
+                  <div className="text-xl text-[#B9B4A4] mb-6">$303 per sqft</div>
                   
                   <div className="grid grid-cols-2 gap-4">
                     <div className="flex items-center space-x-3">
                       <Bed className="w-6 h-6 gold-icon" />
                       <div>
                         <div className="text-2xl font-bold">4</div>
-                        <div className="text-[#9b8ecf]">Bedrooms</div>
+                        <div className="text-[#B9B4A4]">Bedrooms</div>
                       </div>
                     </div>
                     <div className="flex items-center space-x-3">
                       <Bath className="w-6 h-6 gold-icon" />
                       <div>
                         <div className="text-2xl font-bold">3</div>
-                        <div className="text-[#9b8ecf]">Bathrooms</div>
+                        <div className="text-[#B9B4A4]">Bathrooms</div>
                       </div>
                     </div>
                     <div className="flex items-center space-x-3">
                       <Square className="w-6 h-6 gold-icon" />
                       <div>
                         <div className="text-2xl font-bold">2,436</div>
-                        <div className="text-[#9b8ecf]">Sq Ft</div>
+                        <div className="text-[#B9B4A4]">Sq Ft</div>
                       </div>
                     </div>
                     <div className="flex items-center space-x-3">
                       <Car className="w-6 h-6 gold-icon" />
                       <div>
                         <div className="text-2xl font-bold">2</div>
-                        <div className="text-[#9b8ecf]">Garage</div>
+                        <div className="text-[#B9B4A4]">Garage</div>
                       </div>
                     </div>
                   </div>
@@ -247,11 +247,11 @@ export default function GoldenMomentsProperty() {
         <section className="dark-luxury-bg">
           <div className="section-shell">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-4xl lg:text-5xl font-bold text-[#f0eaff] mb-8 text-center">
+              <h2 className="text-4xl lg:text-5xl font-bold text-[#F4F0E6] mb-8 text-center">
                 11773 Golden Moments Avenue: Luxury Living in The Vistas Summerlin
               </h2>
               
-              <div className="prose prose-lg max-w-none text-[#9b8ecf] leading-relaxed">
+              <div className="prose prose-lg max-w-none text-[#B9B4A4] leading-relaxed">
                 <p className="text-xl mb-6">
                   Welcome to 11773 Golden Moments Avenue, a stunning luxury home in The Vistas Summerlin 
                   that represents the pinnacle of Las Vegas real estate. This move-in ready property 
@@ -259,7 +259,7 @@ export default function GoldenMomentsProperty() {
                   and huge landscaped yard perfect for entertaining.
                 </p>
                 
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4 mt-8">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4 mt-8">
                   Prime Location in The Vistas Summerlin Community
                 </h3>
                 
@@ -271,7 +271,7 @@ export default function GoldenMomentsProperty() {
                   to nearby public schools including Palo Verde High School.
                 </p>
                 
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4 mt-8">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4 mt-8">
                   Luxury Home Features and Amenities
                 </h3>
                 
@@ -283,7 +283,7 @@ export default function GoldenMomentsProperty() {
                   ample space for outdoor entertaining and relaxation.
                 </p>
                 
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4 mt-8">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4 mt-8">
                   Investment Potential in The Vistas Summerlin
                 </h3>
                 
@@ -295,7 +295,7 @@ export default function GoldenMomentsProperty() {
                   community amenities creates a solid foundation for long-term value growth.
                 </p>
                 
-                <h3 className="text-2xl font-bold text-[#f0eaff] mb-4 mt-8">
+                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4 mt-8">
                   Contact Dr. Jan Duffy for Your Private Tour
                 </h3>
                 
@@ -320,8 +320,8 @@ export default function GoldenMomentsProperty() {
                 
                 {/* Description */}
                 <div className="property-glass-card rounded-2xl p-8 shadow-sm">
-                  <h2 className="text-3xl font-bold mb-6 text-[#f0eaff]">About This Home</h2>
-                  <div className="prose prose-lg max-w-none text-[#9b8ecf] space-y-4">
+                  <h2 className="text-3xl font-bold mb-6 text-[#F4F0E6]">About This Home</h2>
+                  <div className="prose prose-lg max-w-none text-[#B9B4A4] space-y-4">
                     <p>
                       Discover jackpot value in The Vistas, Summerlin! This move-in ready 4-bedroom, 3-bath home 
                       is available now in the highly sought-after Vistas village. Enjoy flexible living with two 
@@ -342,7 +342,7 @@ export default function GoldenMomentsProperty() {
                       parks, and scenic trails. You'll also be just moments from Downtown Summerlin's premier 
                       shopping and dining.
                     </p>
-                    <p className="font-semibold text-[#f0eaff]">
+                    <p className="font-semibold text-[#F4F0E6]">
                       Don't miss this opportunity to own a home in one of Las Vegas's most desirable neighborhoods. 
                       Schedule your private tour today!
                     </p>
@@ -351,15 +351,15 @@ export default function GoldenMomentsProperty() {
 
                 {/* Key Features */}
                 <div className="property-glass-card rounded-2xl p-8 shadow-sm">
-                  <h2 className="text-3xl font-bold mb-6 text-[#f0eaff]">Key Features</h2>
+                  <h2 className="text-3xl font-bold mb-6 text-[#F4F0E6]">Key Features</h2>
                   <div className="grid md:grid-cols-2 gap-6 feature-diamond-list">
                     <div className="flex items-start space-x-4">
                       <div className="bg-[rgba(212,168,67,0.15)] rounded-lg p-3">
                         <Home className="w-6 h-6 gold-icon" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-[#f0eaff] mb-1">Two Primary Suites</h3>
-                        <p className="text-[#9b8ecf]">Flexible living with dual master bedrooms</p>
+                        <h3 className="font-semibold text-[#F4F0E6] mb-1">Two Primary Suites</h3>
+                        <p className="text-[#B9B4A4]">Flexible living with dual master bedrooms</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
@@ -367,8 +367,8 @@ export default function GoldenMomentsProperty() {
                         <Square className="w-6 h-6 gold-icon" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-[#f0eaff] mb-1">Modern Chef's Kitchen</h3>
-                        <p className="text-[#9b8ecf]">Updated with island and premium appliances</p>
+                        <h3 className="font-semibold text-[#F4F0E6] mb-1">Modern Chef's Kitchen</h3>
+                        <p className="text-[#B9B4A4]">Updated with island and premium appliances</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
@@ -376,8 +376,8 @@ export default function GoldenMomentsProperty() {
                         <TreePine className="w-6 h-6 gold-icon" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-[#f0eaff] mb-1">Huge Landscaped Yard</h3>
-                        <p className="text-[#9b8ecf]">Perfect for outdoor entertaining</p>
+                        <h3 className="font-semibold text-[#F4F0E6] mb-1">Huge Landscaped Yard</h3>
+                        <p className="text-[#B9B4A4]">Perfect for outdoor entertaining</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
@@ -385,8 +385,8 @@ export default function GoldenMomentsProperty() {
                         <Car className="w-6 h-6 gold-icon" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-[#f0eaff] mb-1">2-Car Garage</h3>
-                        <p className="text-[#9b8ecf]">Attached garage with storage</p>
+                        <h3 className="font-semibold text-[#F4F0E6] mb-1">2-Car Garage</h3>
+                        <p className="text-[#B9B4A4]">Attached garage with storage</p>
                       </div>
                     </div>
                   </div>
@@ -398,8 +398,8 @@ export default function GoldenMomentsProperty() {
                 
                 {/* Contact Card */}
                 <div className="property-glass-card rounded-2xl p-8 shadow-sm">
-                  <h3 className="text-2xl font-bold mb-4 text-[#f0eaff]">Contact Dr. Jan Duffy</h3>
-                  <p className="text-[#9b8ecf] mb-6">
+                  <h3 className="text-2xl font-bold mb-4 text-[#F4F0E6]">Contact Dr. Jan Duffy</h3>
+                  <p className="text-[#B9B4A4] mb-6">
                     Your trusted real estate expert for The Vistas Summerlin
                   </p>
                   <div className="space-y-4">
@@ -431,11 +431,11 @@ export default function GoldenMomentsProperty() {
 
                 {/* Property Facts */}
                 <div className="property-glass-card rounded-2xl p-8 shadow-sm">
-                  <h3 className="text-2xl font-bold mb-6 text-[#f0eaff]">Property Facts</h3>
+                  <h3 className="text-2xl font-bold mb-6 text-[#F4F0E6]">Property Facts</h3>
                   <div className="space-y-4">
                     <div className="flex justify-between items-center py-2 border-b border-gray-100">
-                      <span className="text-[#9b8ecf]">MLS Number:</span>
-                      <span className="font-semibold text-[#f0eaff]">2722090</span>
+                      <span className="text-[#B9B4A4]">MLS Number:</span>
+                      <span className="font-semibold text-[#F4F0E6]">2722090</span>
                     </div>
                     <div className="flex justify-between items-center py-2 border-b border-gray-100">
                       <span className="text-gray-600">List Date:</span>
@@ -462,11 +462,11 @@ export default function GoldenMomentsProperty() {
 
                 {/* School Information */}
                 <div className="property-glass-card rounded-2xl p-8 shadow-sm">
-                  <h3 className="text-2xl font-bold mb-6 text-[#f0eaff]">Schools</h3>
+                  <h3 className="text-2xl font-bold mb-6 text-[#F4F0E6]">Schools</h3>
                   <div className="space-y-4">
                     <div className="py-2">
-                      <div className="text-[#9b8ecf] text-sm">Elementary</div>
-                      <div className="font-semibold text-[#f0eaff]">Linda Rankin Givens</div>
+                      <div className="text-[#B9B4A4] text-sm">Elementary</div>
+                      <div className="font-semibold text-[#F4F0E6]">Linda Rankin Givens</div>
                     </div>
                     <div className="py-2">
                       <div className="text-gray-600 text-sm">Middle</div>
@@ -485,7 +485,7 @@ export default function GoldenMomentsProperty() {
 
         <section className="dark-luxury-bg">
           <div className="section-shell">
-            <h2 className="text-3xl text-[#f0eaff] mb-4">Explore The Neighborhood</h2>
+            <h2 className="text-3xl text-[#F4F0E6] mb-4">Explore The Neighborhood</h2>
             <div className="rounded-xl overflow-hidden border border-[rgba(212,168,67,0.4)] min-h-[280px] md:min-h-[400px]">
               <iframe
                 title="11773 Golden Moments Avenue Map"

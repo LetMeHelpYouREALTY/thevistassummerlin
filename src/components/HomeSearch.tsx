@@ -11,8 +11,8 @@ export function HomeSearch({ title = 'Vistas Home Search' }: HomeSearchProps) {
       className="property-glass-card rounded-2xl border border-[rgba(212,168,67,0.25)] overflow-hidden"
     >
       <div className="px-6 pt-6 pb-3">
-        <h2 className="text-2xl font-semibold text-[#f0eaff]">{title}</h2>
-        <p className="text-sm text-[#9b8ecf] mt-2">
+        <h2 className="text-2xl font-semibold text-[#F4F0E6]">{title}</h2>
+        <p className="text-sm text-[#B9B4A4] mt-2">
           Live MLS inventory by Dr. Jan Duffy. Updated in real time.
         </p>
       </div>

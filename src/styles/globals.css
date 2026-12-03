@@ -13,27 +13,28 @@
 */
 
 :root {
-  --color-bg-deep: #08051a;
-  --color-bg-mid: #0f0a1e;
+  --color-bg-deep: #07080F;
+  --color-bg-mid: #0C0E1A;
   --color-bg-card: rgba(255, 255, 255, 0.06);
   --color-gold: #D4A843;
   --color-gold-soft: rgba(212, 168, 67, 0.15);
-  --color-purple-mid: #9b8ecf;
-  --color-text-light: #f0eaff;
-  --color-text-muted: #9b8ecf;
+  --color-purple-mid: #B9B4A4;
+  --color-ivory: #F4F0E6;
+  --color-text-muted: #B9B4A4;
 
   /* === Luxury Color Palette === */
-  --color-primary-navy: #0A2540;      /* Deep Navy - Primary Brand */
-  --color-secondary-gold: #D4AF37;    /* Warm Gold - Luxury Accent */
-  --color-accent-blue: #3A8DDE;       /* Bright Blue - Trust & Technology */
+  --color-primary-navy: #0D1022;      /* Ink - Primary Brand */
+  --color-link-blue: #8A6A1F;         /* Antique gold - links and primary actions on light */
+  --color-secondary-gold: #D4A843;    /* Warm Gold - Luxury Accent */
+  --color-accent-blue: #D4A843;       /* Champagne gold accent */
   --color-white: #FFFFFF;             /* Pure White */
-  --color-off-white: #FAFBFC;         /* Soft Off-White */
-  --color-light-gray: #F8F9FA;        /* Light Gray Background */
-  --color-medium-gray: #E5E7EB;       /* Medium Gray Borders */
+  --color-off-white: #FAF8F3;         /* Soft Off-White */
+  --color-light-gray: #F5F2EA;        /* Light Gray Background */
+  --color-medium-gray: #E4DFD2;       /* Medium Gray Borders */
   --color-dark-gray: #374151;         /* Dark Gray Text */
   --color-text-dark: #1F2937;         /* Primary Text */
-  --color-text-light: #6B7280;        /* Secondary Text */
-  --color-success-green: #16B286;     /* Success Green */
+  --color-text-light: #565D6B;        /* Secondary Text */
+  --color-success-green: #2F6B4F;     /* Success Green */
   --color-error-red: #DC2626;         /* Error Red */
   --color-warning-amber: #F59E0B;     /* Warning Amber */
 
@@ -287,7 +288,7 @@
     font-weight: var(--font-weight-regular);
     line-height: 1.6;
     color: inherit;
-    background: linear-gradient(135deg, var(--color-bg-mid) 0%, #1a0a3a 100%);
+    background: linear-gradient(160deg, var(--color-bg-deep) 0%, #101326 100%);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -297,7 +298,7 @@
     font-family: var(--font-primary);
     font-weight: var(--font-weight-semibold);
     line-height: 1.2;
-    color: var(--color-text-light);
+    color: var(--heading-color, var(--color-text-dark));
     margin-bottom: var(--space-md);
   }
 
@@ -514,7 +515,7 @@
   }
 
   .dark-luxury-bg {
-    background: linear-gradient(135deg, var(--color-bg-mid) 0%, #1a0a3a 100%);
+    background: linear-gradient(160deg, var(--color-bg-deep) 0%, #101326 100%);
   }
 
   .glass-card {
@@ -587,7 +588,7 @@
   .faq-question-text {
     font-family: var(--font-secondary);
     font-size: 1rem;
-    color: #e8e0f0;
+    color: #E9E4D6;
     font-weight: 500;
   }
 
@@ -608,7 +609,7 @@
   }
 
   .valuation-section-bg {
-    background: linear-gradient(135deg, #1a0a3a 0%, #0f0a1e 100%);
+    background: linear-gradient(135deg, #101326 0%, #07080F 100%);
   }
 
   .valuation-widget-card {
@@ -638,21 +639,69 @@
 
 /*
  * Calendly badge widget — fixed position is injected by Calendly.
- * Anchor upper-right just below the GBP strip (“header / above main nav” area on desktop).
+ * Anchored bottom-left so it never covers the header or the call/text chat card on the right.
  */
 .calendly-badge-widget {
   position: fixed !important;
-  top: 3.5rem !important;
-  bottom: auto !important;
-  right: 0.75rem !important;
-  left: auto !important;
+  top: auto !important;
+  bottom: 1.25rem !important;
+  right: auto !important;
+  left: 1rem !important;
   z-index: 100 !important;
 }
 
 @media (max-width: 640px) {
   .calendly-badge-widget {
-    top: auto !important;
     bottom: 1rem !important;
-    right: 0.5rem !important;
+    left: 0.5rem !important;
   }
+}
+
+/*
+ * Surface-aware default text colour.
+ * Many headings carry no colour class and used to inherit the grey body colour
+ * on dark heroes. Dark surfaces now default to ivory, light surfaces to ink.
+ * Explicit text-* utilities on an element still win because this lives in the base layer.
+ */
+@layer base {
+  :is(
+    [class*="bg-black"],
+    [class*="bg-slate-9"], [class*="bg-gray-9"], [class*="bg-gray-8"], [class*="bg-zinc-9"], [class*="bg-neutral-9"],
+    [class*="bg-primary-navy"], [class*="bg-deep"], .dark-luxury-bg,
+    [class*="bg-blue-7"], [class*="bg-blue-8"], [class*="bg-blue-9"],
+    [class*="bg-indigo-7"], [class*="bg-indigo-8"], [class*="bg-indigo-9"],
+    [class*="bg-purple-7"], [class*="bg-purple-8"], [class*="bg-purple-9"],
+    [class*="bg-green-6"], [class*="bg-green-7"], [class*="bg-green-8"], [class*="bg-green-9"],
+    [class*="bg-emerald-6"], [class*="bg-emerald-7"], [class*="bg-emerald-8"], [class*="bg-emerald-9"],
+    [class*="from-blue-6"], [class*="from-blue-7"], [class*="from-blue-8"], [class*="from-blue-9"],
+    [class*="from-indigo-6"], [class*="from-indigo-7"], [class*="from-indigo-8"], [class*="from-indigo-9"],
+    [class*="from-purple-6"], [class*="from-purple-7"], [class*="from-purple-8"], [class*="from-purple-9"],
+    [class*="from-green-6"], [class*="from-green-7"], [class*="from-green-8"], [class*="from-green-9"],
+    [class*="from-emerald-6"], [class*="from-emerald-7"], [class*="from-emerald-8"], [class*="from-emerald-9"],
+    [class*="from-slate-8"], [class*="from-slate-9"], [class*="from-gray-8"], [class*="from-gray-9"],
+    [class*="via-blue-9"], [class*="via-indigo-9"], [class*="via-purple-9"], [class*="via-slate-9"],
+    [class*="to-blue-8"], [class*="to-blue-9"], [class*="to-indigo-8"], [class*="to-indigo-9"],
+    [class*="to-purple-8"], [class*="to-purple-9"], [class*="to-slate-9"], [class*="to-gray-9"],
+    [class*="to-emerald-7"], [class*="to-emerald-8"], [class*="to-emerald-9"]
+  ) {
+    color: var(--color-ivory);
+    --heading-color: var(--color-ivory);
+  }
+
+  :is(
+    .bg-white, [class*="bg-white "], [class*="bg-gray-50"], [class*="bg-gray-100"], [class*="bg-slate-50"], [class*="bg-slate-100"],
+    [class*="bg-blue-50"], [class*="bg-blue-100"], [class*="bg-green-50"], [class*="bg-purple-50"], [class*="bg-orange-50"],
+    [class*="bg-yellow-50"], [class*="bg-stone-50"], [class*="bg-off-white"], [class*="bg-light-gray"]
+  ):not([class*="from-blue-9"]):not([class*="bg-white/"]) {
+    color: var(--color-text-dark);
+    --heading-color: var(--color-text-dark);
+  }
+}
+
+/* Gradient-clipped headings: render in champagne gold regardless of the legacy from-/to- hues. */
+.bg-clip-text[class*="from-"],
+.bg-clip-text[class*="via-"] {
+  --tw-gradient-from: #E8CE8A !important;
+  --tw-gradient-to: #D4A843 !important;
+  --tw-gradient-stops: #E8CE8A, #D4A843 !important;
 }

@@ -53,14 +53,14 @@ const soldRows = [
 
 export default function SoldPage() {
   return (
-    <div className="min-h-screen dark-luxury-bg text-[#f0eaff]">
+    <div className="min-h-screen dark-luxury-bg text-[#F4F0E6]">
       <Navigation />
       <main>
         <section className="section-shell">
           <h1 className="text-4xl lg:text-5xl font-bold mb-4">
             Recently Sold in The Vistas Summerlin
           </h1>
-          <p className="text-[#9b8ecf] max-w-3xl">
+          <p className="text-[#B9B4A4] max-w-3xl">
             Sellers ask me one question first: what actually closed nearby? Here is a 90-day
             snapshot by subcommunity. Last updated {new Date().toLocaleDateString()}.
           </p>
@@ -68,7 +68,7 @@ export default function SoldPage() {
 
         <section className="section-shell pt-0">
           <div className="property-glass-card rounded-2xl overflow-hidden">
-            <div className="grid grid-cols-12 gap-4 px-6 py-4 border-b border-[rgba(255,255,255,0.12)] text-sm text-[#9b8ecf]">
+            <div className="grid grid-cols-12 gap-4 px-6 py-4 border-b border-[rgba(255,255,255,0.12)] text-sm text-[#B9B4A4]">
               <div className="col-span-4">Address</div>
               <div className="col-span-2">Subcommunity</div>
               <div className="col-span-2">Sold Price</div>
@@ -80,11 +80,11 @@ export default function SoldPage() {
                 key={`${row.address}-${row.soldDate}`}
                 className="grid grid-cols-12 gap-4 px-6 py-4 border-b last:border-b-0 border-[rgba(255,255,255,0.08)] text-sm"
               >
-                <div className="col-span-4 text-[#f0eaff]">{row.address}</div>
-                <div className="col-span-2 text-[#9b8ecf]">{row.subcommunity}</div>
+                <div className="col-span-4 text-[#F4F0E6]">{row.address}</div>
+                <div className="col-span-2 text-[#B9B4A4]">{row.subcommunity}</div>
                 <div className="col-span-2 text-[#D4A843] font-semibold">{row.soldPrice}</div>
-                <div className="col-span-2 text-[#9b8ecf]">{row.soldDate}</div>
-                <div className="col-span-2 text-[#9b8ecf]">{row.details}</div>
+                <div className="col-span-2 text-[#B9B4A4]">{row.soldDate}</div>
+                <div className="col-span-2 text-[#B9B4A4]">{row.details}</div>
               </div>
             ))}
           </div>
@@ -93,7 +93,7 @@ export default function SoldPage() {
         <section className="section-shell pt-0">
           <div className="property-glass-card rounded-2xl p-8">
             <h2 className="text-2xl font-semibold mb-4">Get Your Vistas Pricing Strategy</h2>
-            <p className="text-[#9b8ecf] mb-6">
+            <p className="text-[#B9B4A4] mb-6">
               If you are selling, I will map your home against the closest comps by model,
               condition, and lot position.
             </p>

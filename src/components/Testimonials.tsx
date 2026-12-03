@@ -90,8 +90,8 @@ export default function Testimonials() {
                       blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjZjdmOWZjIi8+PC9zdmc+"
                     />
                     <figcaption>
-                      <p className="text-lg font-bold text-primary" style={{color: '#0A2540'}}>{testimonials[current].name}</p>
-                      <p className="text-accent" style={{color: '#3A8DDE'}}>{testimonials[current].role}</p>
+                      <p className="text-lg font-bold text-primary" style={{color: '#0D1022'}}>{testimonials[current].name}</p>
+                      <p className="text-accent" style={{color: '#D4A843'}}>{testimonials[current].role}</p>
                     </figcaption>
                   </div>
                   <blockquote className="text-foreground/80 leading-relaxed" aria-label="Testimonial statement">
@@ -114,7 +114,7 @@ export default function Testimonials() {
               className="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-white"
               style={{zIndex:2}}
             >
-              <svg width="24" height="24" fill="none" stroke="#0A2540" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+              <svg width="24" height="24" fill="none" stroke="#0D1022" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
             </button>
             <button
               aria-label="Next testimonial"
@@ -122,7 +122,7 @@ export default function Testimonials() {
               className="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 rounded-full p-2 shadow hover:bg-white"
               style={{zIndex:2}}
             >
-              <svg width="24" height="24" fill="none" stroke="#0A2540" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+              <svg width="24" height="24" fill="none" stroke="#0D1022" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
             </button>
             {/* Dots */}
             <div className="flex justify-center mt-4 gap-2">
@@ -132,7 +132,7 @@ export default function Testimonials() {
                   aria-label={`Go to testimonial ${i+1}`}
                   className={`w-2.5 h-2.5 rounded-full ${i === current ? 'bg-accent' : 'bg-gray-300'}`}
                   onClick={() => setCurrent(i)}
-                  style={{outline: i === current ? '2px solid #0A2540' : 'none'}}
+                  style={{outline: i === current ? '2px solid #0D1022' : 'none'}}
                 />
               ))}
             </div>
@@ -169,8 +169,8 @@ export default function Testimonials() {
                     blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjZjdmOWZjIi8+PC9zdmc+"
                   />
                   <figcaption>
-                    <p className="text-lg font-bold text-primary" style={{color: '#0A2540'}}>{testimonial.name}</p>
-                    <p className="text-accent" style={{color: '#3A8DDE'}}>{testimonial.role}</p>
+                    <p className="text-lg font-bold text-primary" style={{color: '#0D1022'}}>{testimonial.name}</p>
+                    <p className="text-accent" style={{color: '#D4A843'}}>{testimonial.role}</p>
                   </figcaption>
                 </div>
                 <blockquote className="text-foreground/80 leading-relaxed" aria-label="Testimonial statement">

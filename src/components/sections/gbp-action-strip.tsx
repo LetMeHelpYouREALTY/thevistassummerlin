@@ -13,12 +13,12 @@ export function GbpActionStrip() {
   return (
     <nav
       aria-label="Contact and Google Business location"
-      className="relative z-40 w-full border-b border-white/10 bg-[#0c1118] text-zinc-100"
+      className="relative z-40 w-full border-b border-gold-400/20 bg-ink-950 text-ivory"
     >
       <div className="mx-auto flex max-w-7xl items-center justify-center gap-1 px-2 py-2 sm:gap-4 sm:px-4">
         <a
           href={tel}
-          className="inline-flex min-h-[44px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium text-white transition hover:bg-white/10 sm:flex-initial sm:text-sm"
+          className="inline-flex min-h-[44px] sm:min-h-[36px] min-w-0 flex-1 items-center justify-center gap-1 rounded-md px-1 sm:px-2 py-1.5 text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.06em] sm:tracking-[0.14em] text-[#F4F0E6] transition hover:text-gold-300 sm:flex-initial"
         >
           <Phone className="h-4 w-4 shrink-0" aria-hidden />
           <span>Call</span>
@@ -26,7 +26,7 @@ export function GbpActionStrip() {
         <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
         <a
           href={sms}
-          className="inline-flex min-h-[44px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium text-white transition hover:bg-white/10 sm:flex-initial sm:text-sm"
+          className="inline-flex min-h-[44px] sm:min-h-[36px] min-w-0 flex-1 items-center justify-center gap-1 rounded-md px-1 sm:px-2 py-1.5 text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.06em] sm:tracking-[0.14em] text-[#F4F0E6] transition hover:text-gold-300 sm:flex-initial"
         >
           <MessageSquare className="h-4 w-4 shrink-0" aria-hidden />
           <span>Text</span>
@@ -36,7 +36,7 @@ export function GbpActionStrip() {
           href={directions}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[44px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium text-white transition hover:bg-white/10 sm:flex-initial sm:text-sm"
+          className="inline-flex min-h-[44px] sm:min-h-[36px] min-w-0 flex-1 items-center justify-center gap-1 rounded-md px-1 sm:px-2 py-1.5 text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.06em] sm:tracking-[0.14em] text-[#F4F0E6] transition hover:text-gold-300 sm:flex-initial"
         >
           <MapPin className="h-4 w-4 shrink-0" aria-hidden />
           <span>Directions</span>
@@ -46,7 +46,7 @@ export function GbpActionStrip() {
           href={reviews}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-[44px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium text-white transition hover:bg-white/10 sm:flex-initial sm:text-sm"
+          className="inline-flex min-h-[44px] sm:min-h-[36px] min-w-0 flex-1 items-center justify-center gap-1 rounded-md px-1 sm:px-2 py-1.5 text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.06em] sm:tracking-[0.14em] text-[#F4F0E6] transition hover:text-gold-300 sm:flex-initial"
         >
           <Star
             className="h-4 w-4 shrink-0"

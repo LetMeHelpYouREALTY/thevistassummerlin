@@ -48,7 +48,7 @@ export const REALSCOUT_CONFIG = {
     homeValue: {
       styles: {
         '--rs-hvw-background-color': '#ffffff',
-        '--rs-hvw-title-color': '#2C3E50',
+        '--rs-hvw-title-color': '#0D1022',
         '--rs-hvw-subtitle-color': '#666666',
         '--rs-hvw-primary-button-text-color': '#ffffff',
         '--rs-hvw-primary-button-color': '#007BFF',
@@ -76,7 +76,7 @@ export const REALSCOUT_CONFIG = {
 export const DESIGN_SYSTEM = {
   colors: {
     primary: {
-      navy: '#2C3E50',
+      navy: '#0D1022',
       blue: '#007BFF',
       green: '#28A745',
     },

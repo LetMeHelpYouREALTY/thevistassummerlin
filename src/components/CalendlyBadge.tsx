@@ -15,8 +15,8 @@ export function CalendlyBadge({
   url,
   utmCampaign = 'site-badge',
   text = 'Schedule time with me',
-  color = '#0069ff',
-  textColor = '#ffffff',
+  color = '#D4A843',
+  textColor = '#0D1022',
 }: CalendlyBadgeProps) {
   const resolvedUrl = useMemo(
     () =>

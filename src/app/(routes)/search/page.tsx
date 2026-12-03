@@ -180,10 +180,10 @@ export default function SearchPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="property-glass-card rounded-3xl p-8 border border-[rgba(212,168,67,0.3)]">
             <div className="text-center mb-6">
-              <h2 className="text-3xl font-bold text-[#f0eaff] mb-3">
+              <h2 className="text-3xl font-bold text-[#F4F0E6] mb-3">
                 Selling in The Vistas Summerlin?
               </h2>
-              <p className="text-[#9b8ecf]">
+              <p className="text-[#B9B4A4]">
                 Check your value first, then compare with active MLS listings on this page.
               </p>
             </div>

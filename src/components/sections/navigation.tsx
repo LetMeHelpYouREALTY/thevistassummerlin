@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { CalendlyButton } from '@/components/CalendlyButton';
 import { SiteLogo } from '@/components/SiteLogo';
 import { getAvailableCommunities, getCommunitySlug } from '@/lib/community-mapping';
 
@@ -18,13 +17,13 @@ export default function Navigation() {
   const [showPropertiesDropdown, setShowPropertiesDropdown] = useState(false);
 
   return (
-    <header className="bg-white shadow-lg sticky top-0 z-50 border-b border-gray-100">
+    <header className="sticky top-0 z-50 border-b border-gold-400/30 bg-[#FBF9F4]/95 shadow-sm backdrop-blur">
       {/* Top Bar */}
-      <div className="bg-primary-navy text-white py-2">
+      <div className="hidden bg-ink-900 py-1.5 text-white md:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center text-sm">
+          <div className="flex items-center justify-between text-xs tracking-wide">
             <div className="flex items-center space-x-6">
-              <span className="font-primary font-medium">
+              <span className="font-secondary font-medium text-gold-300">
                 Dr. Jan Duffy · The Vistas Summerlin, Las Vegas NV
               </span>
             </div>
@@ -41,7 +40,6 @@ export default function Navigation() {
           </svg>
           DrJanSells@TheVistasSummerlin.com
         </a>
-              <CalendlyButton variant="link" utmCampaign="nav-header" />
             </div>
           </div>
         </div>
@@ -50,23 +48,17 @@ export default function Navigation() {
       {/* Main Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex min-h-20 items-center justify-between gap-4 py-2">
-          <div className="shrink-0">
+          <div className="shrink-0 pr-4">
             <SiteLogo />
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden xl:flex min-w-0 flex-1 items-center justify-end gap-0.5" id="main-navigation" aria-label="Primary">
-            <Link 
-              href="/" 
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
-            >
-              Home
-            </Link>
             
             {/* Communities Dropdown */}
             <div className="relative">
               <button
-                className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 flex items-center px-2 py-2 rounded-md hover:bg-gray-50 group"
+                className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 flex items-center px-2 py-2 group"
                 onClick={() => setShowCommunitiesDropdown(!showCommunitiesDropdown)}
                 onBlur={(e) => {
                   // Use requestIdleCallback for better performance
@@ -85,7 +77,7 @@ export default function Navigation() {
                 </svg>
               </button>
               {showCommunitiesDropdown && (
-                <div className="absolute left-0 mt-2 w-96 bg-white border border-gray-200 rounded-lg shadow-xl max-h-96 overflow-y-auto z-50">
+                <div className="absolute left-0 mt-2 w-96 bg-[#FBF9F4] border border-gold-400/30 rounded-sm shadow-2xl max-h-96 overflow-y-auto z-50">
                   <div className="p-6">
                     <div className="mb-4">
                       <h3 className="text-lg font-primary font-semibold text-gray-900 mb-2">Vistas neighborhoods</h3>
@@ -95,7 +87,7 @@ export default function Navigation() {
                     </div>
                     <Link
                       href="/communities"
-                      className="block w-full text-center bg-link-blue text-white px-4 py-3 text-sm font-primary font-medium rounded-md hover:bg-primary-navy transition-colors duration-200 mb-4"
+                      className="block w-full text-center bg-ink-900 text-gold-300 px-4 py-3 text-xs font-secondary font-semibold uppercase tracking-[0.12em] rounded-sm hover:bg-gold-400 hover:text-ink-900 transition-colors duration-200 mb-4"
                       onClick={() => setShowCommunitiesDropdown(false)}
                     >
                       View All Communities
@@ -105,7 +97,7 @@ export default function Navigation() {
                         <Link
                           key={name}
                           href={`/communities/${toKebabCase(name)}`}
-                          className="block px-3 py-2 text-sm font-primary text-gray-700 hover:bg-link-blue hover:text-white rounded transition-colors duration-200"
+                          className="block px-3 py-2 text-sm font-primary text-gray-700 hover:bg-ink-900 hover:text-gold-300 rounded transition-colors duration-200"
                           onClick={() => setShowCommunitiesDropdown(false)}
                         >
                           {name}
@@ -120,7 +112,7 @@ export default function Navigation() {
             {/* Properties Dropdown */}
             <div className="relative">
               <button
-                className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 flex items-center px-2 py-2 rounded-md hover:bg-gray-50 group"
+                className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 flex items-center px-2 py-2 group"
                 onClick={() => setShowPropertiesDropdown(!showPropertiesDropdown)}
                 onBlur={(e) => {
                   // Use requestIdleCallback for better performance
@@ -139,39 +131,39 @@ export default function Navigation() {
                 </svg>
               </button>
               {showPropertiesDropdown && (
-                <div className="absolute left-0 mt-2 w-64 bg-white border border-gray-200 rounded-lg shadow-xl z-50">
+                <div className="absolute left-0 mt-2 w-64 bg-[#FBF9F4] border border-gold-400/30 rounded-sm shadow-2xl z-50">
                   <div className="p-4">
                     <Link
                       href="/search"
-                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-link-blue hover:text-white rounded-md transition-colors duration-200 mb-2"
+                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-ink-900 hover:text-gold-300 rounded-md transition-colors duration-200 mb-2"
                       onClick={() => setShowPropertiesDropdown(false)}
                     >
                       Search Summerlin homes (MLS)
                     </Link>
                     <Link
                       href="/valuation"
-                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-link-blue hover:text-white rounded-md transition-colors duration-200 mb-2"
+                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-ink-900 hover:text-gold-300 rounded-md transition-colors duration-200 mb-2"
                       onClick={() => setShowPropertiesDropdown(false)}
                     >
                       What&apos;s my home worth?
                     </Link>
                     <Link
                       href="/sell"
-                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-link-blue hover:text-white rounded-md transition-colors duration-200 mb-2"
+                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-ink-900 hover:text-gold-300 rounded-md transition-colors duration-200 mb-2"
                       onClick={() => setShowPropertiesDropdown(false)}
                     >
                       Sell your Vistas home
                     </Link>
                     <Link
                       href="/properties/11773-golden-moments-avenue"
-                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-link-blue hover:text-white rounded-md transition-colors duration-200 mb-2"
+                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-ink-900 hover:text-gold-300 rounded-md transition-colors duration-200 mb-2"
                       onClick={() => setShowPropertiesDropdown(false)}
                     >
                       Featured Canterra listing
                     </Link>
                     <Link
                       href="/market-reports"
-                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-link-blue hover:text-white rounded-md transition-colors duration-200"
+                      className="block px-4 py-3 text-sm font-primary font-medium text-gray-900 hover:bg-ink-900 hover:text-gold-300 rounded-md transition-colors duration-200"
                       onClick={() => setShowPropertiesDropdown(false)}
                     >
                       Market reports
@@ -183,7 +175,7 @@ export default function Navigation() {
 
             <Link
               href="/valuation"
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
+              className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 px-2 py-2"
               title="Free home value estimate for The Vistas Summerlin"
             >
               Home value
@@ -191,28 +183,28 @@ export default function Navigation() {
 
             <Link 
               href="/blog" 
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
+              className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 px-2 py-2"
             >
               Blog
             </Link>
 
             <Link
               href="/faq"
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
+              className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 px-2 py-2"
             >
               FAQ
             </Link>
             
             <Link 
               href="/about" 
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
+              className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 px-2 py-2"
             >
               About
             </Link>
             
             <Link 
               href="/contact" 
-              className="whitespace-nowrap text-sm font-primary font-medium text-gray-800 hover:text-link-blue transition-colors duration-200 px-2 py-2 rounded-md hover:bg-gray-50"
+              className="whitespace-nowrap text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:text-link-blue transition-colors duration-200 px-2 py-2"
             >
               Contact
             </Link>
@@ -223,7 +215,7 @@ export default function Navigation() {
             {/* Search Button */}
             <Link
               href="/search"
-              className="flex items-center px-4 py-2 text-sm font-primary font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors duration-200"
+              className="flex items-center border border-ink-900/20 px-3 py-2 text-[12px] font-secondary font-medium uppercase tracking-[0.1em] text-ink-900 hover:border-gold-500 hover:text-link-blue rounded-sm transition-colors duration-200"
               title="Search MLS listings in The Vistas and Summerlin"
             >
               <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
@@ -231,18 +223,11 @@ export default function Navigation() {
               </svg>
               Search homes
             </Link>
-            
-            <Link
-              href="/contact"
-              className="text-sm font-primary font-medium text-link-blue hover:text-primary-navy transition-colors"
-            >
-              Get in touch
-            </Link>
 
             {/* Primary CTA */}
             <Link 
               href="/search" 
-              className="bg-link-blue text-white px-6 py-3 rounded-lg text-sm font-primary font-semibold hover:bg-primary-navy transition-all duration-200 shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+              className="bg-ink-900 text-gold-300 px-5 py-3 rounded-sm text-[12px] font-secondary font-semibold uppercase tracking-[0.12em] hover:bg-gold-400 hover:text-ink-900 transition-colors duration-200"
               title="Browse active Vistas and Summerlin listings"
             >
               See listings
@@ -355,7 +340,7 @@ export default function Navigation() {
               <div className="pt-4 border-t border-gray-200 mt-4">
                 <Link 
                   href="/search" 
-                  className="block w-full text-center bg-link-blue text-white px-6 py-3 rounded-lg text-base font-primary font-semibold hover:bg-primary-navy transition-colors duration-200 shadow-md"
+                  className="block w-full text-center bg-ink-900 text-gold-300 px-6 py-3 rounded-sm text-sm font-secondary font-semibold uppercase tracking-[0.12em] hover:bg-gold-400 hover:text-ink-900 transition-colors duration-200"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   See MLS listings

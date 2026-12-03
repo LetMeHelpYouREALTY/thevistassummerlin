@@ -65,7 +65,7 @@ export default function DesignSystemDemo() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             <div className="bg-primary-navy text-white p-4 rounded-default">
               <h4 className="font-medium mb-2">Primary Navy</h4>
-              <p className="text-sm">#2C3E50</p>
+              <p className="text-sm">#0D1022</p>
             </div>
             <div className="bg-link-blue text-white p-4 rounded-default">
               <h4 className="font-medium mb-2">Link Blue</h4>

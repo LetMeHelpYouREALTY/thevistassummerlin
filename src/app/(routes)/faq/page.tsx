@@ -162,7 +162,7 @@ export default function FAQPage() {
       ]} />
 
       <Navigation />
-      <main className="flex-grow dark-luxury-bg text-[#f0eaff]">
+      <main className="flex-grow dark-luxury-bg text-[#F4F0E6]">
         {/* Hero Section */}
         <section className="dark-luxury-bg text-white relative overflow-hidden">
           <div className="absolute inset-0">
@@ -188,7 +188,7 @@ export default function FAQPage() {
           <div className="section-shell">
             {faqs.map((category, categoryIndex) => (
               <div key={categoryIndex} className="mb-16">
-                <h2 className="text-3xl lg:text-4xl font-bold text-[#f0eaff] mb-8 text-center">
+                <h2 className="text-3xl lg:text-4xl font-bold text-[#F4F0E6] mb-8 text-center">
                   {category.category}
                 </h2>
                 
@@ -220,10 +220,10 @@ export default function FAQPage() {
         <section className="dark-luxury-bg">
           <div className="section-shell">
             <div className="property-glass-card rounded-3xl p-12 text-center">
-              <h2 className="text-3xl lg:text-4xl font-bold text-[#f0eaff] mb-6">
+              <h2 className="text-3xl lg:text-4xl font-bold text-[#F4F0E6] mb-6">
                 Still Have Questions?
               </h2>
-              <p className="text-xl text-[#9b8ecf] mb-8 max-w-3xl mx-auto">
+              <p className="text-xl text-[#B9B4A4] mb-8 max-w-3xl mx-auto">
                 Dr. Jan Duffy is here to help with any questions about The Vistas Summerlin, 
                 Canterra community, or the home buying/selling process. Contact her today!
               </p>
@@ -232,22 +232,22 @@ export default function FAQPage() {
                 <div className="flex items-center justify-center space-x-3">
                   <Phone className="w-6 h-6 gold-icon" />
                   <div>
-                    <p className="font-semibold text-[#f0eaff]">(702) 500-0607</p>
-                    <p className="text-sm text-[#9b8ecf]">Call Dr. Jan Duffy</p>
+                    <p className="font-semibold text-[#F4F0E6]">(702) 500-0607</p>
+                    <p className="text-sm text-[#B9B4A4]">Call Dr. Jan Duffy</p>
                   </div>
                 </div>
                 <div className="flex items-center justify-center space-x-3">
                   <Mail className="w-6 h-6 gold-icon" />
                   <div>
-                    <p className="font-semibold text-[#f0eaff]">DrJanSells@TheVistasSummerlin.com</p>
-                    <p className="text-sm text-[#9b8ecf]">Email Dr. Jan Duffy</p>
+                    <p className="font-semibold text-[#F4F0E6]">DrJanSells@TheVistasSummerlin.com</p>
+                    <p className="text-sm text-[#B9B4A4]">Email Dr. Jan Duffy</p>
                   </div>
                 </div>
                 <div className="flex items-center justify-center space-x-3">
                   <Clock className="w-6 h-6 gold-icon" />
                   <div>
-                    <p className="font-semibold text-[#f0eaff]">Flexible Hours</p>
-                    <p className="text-sm text-[#9b8ecf]">6AM - 9PM Daily</p>
+                    <p className="font-semibold text-[#F4F0E6]">Flexible Hours</p>
+                    <p className="text-sm text-[#B9B4A4]">6AM - 9PM Daily</p>
                   </div>
                 </div>
               </div>

@@ -19,7 +19,7 @@ export default function Header() {
           {/* Placeholder SVG logo */}
           <svg width="40" height="32" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M2 28L20 4L38 28" stroke="white" strokeWidth="3" strokeLinejoin="round"/>
-            <path d="M8 28L20 12L32 28" stroke="#E94F37" strokeWidth="2" strokeLinejoin="round"/>
+            <path d="M8 28L20 12L32 28" stroke="#D4A843" strokeWidth="2" strokeLinejoin="round"/>
           </svg>
           <span className="text-xl font-bold tracking-wide">SUMMERLIN</span>
         </Link>

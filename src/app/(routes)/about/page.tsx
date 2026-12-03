@@ -83,9 +83,13 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
                   <div className="text-center">
-                    <div className="w-32 h-32 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6 hover:scale-110 transition-transform duration-300">
-                      <span className="text-4xl font-bold text-white">JD</span>
-                    </div>
+                    <Image
+                      src="/images/dr-jan-duffy.png"
+                      alt="Dr. Jan Duffy, REALTOR, The Vistas Summerlin, Las Vegas"
+                      width={128}
+                      height={128}
+                      className="mx-auto mb-6 h-32 w-32 rounded-full object-cover ring-2 ring-gold-400"
+                    />
                     <h3 className="text-2xl font-bold text-white mb-2">Dr. Jan Duffy</h3>
                     <p className="text-blue-200 mb-6">The Vistas Summerlin | Homes by Dr. Jan Duffy</p>
                     

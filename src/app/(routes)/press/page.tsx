@@ -96,7 +96,7 @@ export default function PressPage() {
         ]}
       />
       <Navigation />
-      <main className="flex-grow dark-luxury-bg text-[#f0eaff]">
+      <main className="flex-grow dark-luxury-bg text-[#F4F0E6]">
         <section className="px-4 py-16 md:py-24">
           <div className="mx-auto grid max-w-5xl gap-10 md:grid-cols-[240px_1fr] md:items-start">
             <Image
