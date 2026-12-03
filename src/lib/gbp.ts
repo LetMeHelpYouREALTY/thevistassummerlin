@@ -13,6 +13,11 @@ export function gbpTelHref() {
   return `tel:${TEL_E164.replace(/\D/g, "")}`;
 }
 
+/** Chat contact listed on the GBP (sms:+17025000607). */
+export function gbpSmsHref() {
+  return `sms:${TEL_E164}`;
+}
+
 export function getGbpMapEmbedUrl(): string {
   const key = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
   const placeId = process.env.NEXT_PUBLIC_GBP_PLACE_ID;

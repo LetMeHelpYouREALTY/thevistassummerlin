@@ -42,7 +42,7 @@ const citationFacts = [
   { label: 'Brokerage', value: 'Berkshire Hathaway HomeServices Nevada Properties' },
   { label: 'Nevada license', value: 'S.0197614.LLC' },
   { label: 'Office', value: GBP_OFFICE_ADDRESS },
-  { label: 'Phone', value: '(702) 500-0607' },
+  { label: 'Phone and text', value: '(702) 500-0607' },
   { label: 'Email', value: 'DrJanSells@TheVistasSummerlin.com' },
   { label: 'Website', value: siteUrl },
 ];

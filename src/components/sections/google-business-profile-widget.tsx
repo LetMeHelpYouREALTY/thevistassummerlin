@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { MapPin, Phone, Clock, Star, MessageCircle, Users, Award, TrendingUp } from 'lucide-react';
-import { gbpTelHref, getGbpMapEmbedUrl, getGbpLinks } from '@/lib/gbp';
+import { gbpSmsHref, gbpTelHref, getGbpMapEmbedUrl, getGbpLinks } from '@/lib/gbp';
 import { CalendlyButton } from '@/components/CalendlyButton';
 export default function GoogleBusinessProfileWidget() {
   const reviews = [
@@ -112,6 +112,14 @@ export default function GoogleBusinessProfileWidget() {
               >
                 <Phone className="w-5 h-5" />
                 <span>Call Now</span>
+              </a>
+
+              <a
+                href={gbpSmsHref()}
+                className="w-full bg-gradient-to-r from-slate-600 to-slate-700 text-white px-6 py-3 rounded-2xl font-semibold hover:from-slate-700 hover:to-slate-800 transition-all duration-300 shadow-lg flex items-center justify-center space-x-2"
+              >
+                <MessageCircle className="w-5 h-5" />
+                <span>Text Dr. Duffy</span>
               </a>
               
               <a

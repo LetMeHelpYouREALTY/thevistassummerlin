@@ -1,5 +1,5 @@
-import { MapPin, Phone, Star } from "lucide-react";
-import { gbpTelHref, getGbpLinks } from "@/lib/gbp";
+import { MapPin, MessageSquare, Phone, Star } from "lucide-react";
+import { gbpSmsHref, gbpTelHref, getGbpLinks } from "@/lib/gbp";
 
 /**
  * Shared Call / Directions / (Reviews or view on Maps) bar for all pages.
@@ -8,6 +8,7 @@ import { gbpTelHref, getGbpLinks } from "@/lib/gbp";
 export function GbpActionStrip() {
   const { directions, reviews, reviewsLabel, reviewsGated } = getGbpLinks();
   const tel = gbpTelHref();
+  const sms = gbpSmsHref();
 
   return (
     <nav
@@ -21,6 +22,14 @@ export function GbpActionStrip() {
         >
           <Phone className="h-4 w-4 shrink-0" aria-hidden />
           <span>Call</span>
+        </a>
+        <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
+        <a
+          href={sms}
+          className="inline-flex min-h-[44px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium text-white transition hover:bg-white/10 sm:flex-initial sm:text-sm"
+        >
+          <MessageSquare className="h-4 w-4 shrink-0" aria-hidden />
+          <span>Text</span>
         </a>
         <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
         <a

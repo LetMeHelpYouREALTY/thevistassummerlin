@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     default: "The Vistas Summerlin Homes | Dr. Jan Duffy",
     template: "%s | The Vistas Summerlin"
   },
-  description: "Homes and neighborhoods in The Vistas Summerlin, Las Vegas. Dr. Jan Duffy, REALTOR, guides buyers and sellers across this master-planned Summerlin community.",
+  description: "Homes for sale in The Vistas Summerlin, Las Vegas: 28 subcommunities, one local REALTOR. Dr. Jan Duffy tracks closed sales so sellers and buyers see where deals are happening today.",
   keywords: [
     "The Vistas Summerlin",
     "Vistas Summerlin homes for sale",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "The Vistas Summerlin | Homes by Dr. Jan Duffy - Las Vegas Expert",
-    description: "The Vistas Summerlin offers luxury homes starting at $800K. Expert realtor Dr. Jan Duffy specializing in The Vistas community with flexible scheduling that works around YOUR lifestyle.",
+    description: "The Vistas is a Summerlin village of 28 subcommunities. Dr. Jan Duffy, REALTOR with Berkshire Hathaway HomeServices Nevada Properties, tracks closed sales across all 28 for buyers and sellers.",
     url: siteUrl,
     siteName: "The Vistas Summerlin | Homes by Dr. Jan Duffy",
     images: [
@@ -111,7 +111,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "The Vistas Summerlin | Homes by Dr. Jan Duffy - Las Vegas Expert",
-    description: "The Vistas Summerlin offers luxury homes starting at $800K. Expert realtor Dr. Jan Duffy specializing in The Vistas community with flexible scheduling that works around YOUR lifestyle.",
+    description: "The Vistas is a Summerlin village of 28 subcommunities. Dr. Jan Duffy, REALTOR with Berkshire Hathaway HomeServices Nevada Properties, tracks closed sales across all 28 for buyers and sellers.",
     images: ["/subcommunities/IMG_0737.JPG"],
   },
   ...(googleSiteVerification
