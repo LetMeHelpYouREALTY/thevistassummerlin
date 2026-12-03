@@ -1,0 +1,10 @@
+---
+description: GBP widget data overrides any other rule for business information (phone, address, hours, service area, map, directions, reviews)
+alwaysApply: true
+---
+
+- **GBP is the source of truth** for business information on this site: phone, address, hours, service area, map embed, Directions, and Reviews links.
+- Business-information values come from `src/lib/gbp.ts` (`GBP_OFFICE_ADDRESS`, `gbpTelHref()`, `getGbpLinks()`, `getGbpMapEmbedUrl()`) and the GBP widget (`src/components/sections/google-business-profile-widget.tsx`).
+- If any other rule, skill, note, or doc conflicts with the GBP data on those fields, the GBP data wins. Update the conflicting text to match GBP.
+- Current phone: `(702) 500-0607` / `+17025000607`. Do not add any other phone number to the site.
+- Compliance rules (Fair Housing, MLS/IDX disclaimers and attribution) are not business information and are not overridden by this rule.
