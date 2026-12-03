@@ -279,7 +279,7 @@ export default function Home() {
         </section>
       </main>
       <Footer />
-      <FloatingActionButton href="tel:+17025000607">
+      <FloatingActionButton href="tel:+17025000607" ariaLabel="Call Dr. Jan Duffy">
         <Phone className="w-6 h-6" />
       </FloatingActionButton>
       <ScrollToTop />

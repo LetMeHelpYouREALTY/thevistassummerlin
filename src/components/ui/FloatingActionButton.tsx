@@ -6,6 +6,7 @@ interface FloatingActionButtonProps {
   children: ReactNode;
   onClick?: () => void;
   href?: string;
+  ariaLabel?: string;
   className?: string;
   position?: 'bottom-right' | 'bottom-left' | 'top-right' | 'top-left';
   variant?: 'primary' | 'secondary' | 'accent';
@@ -15,6 +16,7 @@ export default function FloatingActionButton({
   children,
   onClick,
   href,
+  ariaLabel,
   className = '',
   position = 'bottom-right',
   variant = 'primary',
@@ -48,14 +50,14 @@ export default function FloatingActionButton({
 
   if (href) {
     return (
-      <a href={href} className="block">
+      <a href={href} aria-label={ariaLabel} className="block">
         {content}
       </a>
     );
   }
 
   return (
-    <button onClick={onClick} className="block">
+    <button onClick={onClick} aria-label={ariaLabel} className="block">
       {content}
     </button>
   );
