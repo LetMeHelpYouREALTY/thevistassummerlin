@@ -44,8 +44,8 @@ import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   alternates: { canonical: `${getSiteUrl()}/communities/portofino` },
-  title: 'Portofino Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
-  description: 'Discover Portofino in The Vistas Summerlin. 213 coastal-inspired homes with Mediterranean charm, resort-style amenities, and waterfront living concepts. Expert realtor Jan Duffy helps you find your dream home.',
+  title: 'Portofino Las Vegas Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
+  description: 'Discover Portofino in The Vistas Summerlin. 213 coastal-inspired homes with Mediterranean charm, resort-style amenities, and waterfront living concepts. Expert realtor Dr. Jan Duffy helps you find your dream home.',
   keywords: [
     'Portofino Summerlin homes',
     'Portofino Las Vegas real estate',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     'Mediterranean homes Las Vegas'
   ],
   openGraph: {
-    title: 'Portofino Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
+    title: 'Portofino Las Vegas Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
     description: '213 coastal-inspired homes featuring Mediterranean charm and resort-style amenities.',
     url: `${getSiteUrl()}/communities/portofino`,
     images: [
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Portofino Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
+    title: 'Portofino Las Vegas Community - The Vistas Summerlin | 213 Coastal-Inspired Homes',
     description: '213 coastal-inspired homes featuring Mediterranean charm and resort-style amenities.',
     images: ['/subcommunities/IMG_0737.JPG'],
   },
