@@ -98,6 +98,7 @@ module.exports = {
         'link-blue': 'var(--color-link-blue)',
         'success-green': 'var(--color-success-green)',
         'light-gray': 'var(--color-light-gray)',
+        ivory: '#F4F0E6',
         
         // Existing colors
         primary: 'var(--primary)',

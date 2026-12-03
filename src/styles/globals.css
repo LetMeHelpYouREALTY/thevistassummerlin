@@ -691,7 +691,7 @@
   :is(
     .bg-white, [class*="bg-white "], [class*="bg-gray-50"], [class*="bg-gray-100"], [class*="bg-slate-50"], [class*="bg-slate-100"],
     [class*="bg-blue-50"], [class*="bg-blue-100"], [class*="bg-green-50"], [class*="bg-purple-50"], [class*="bg-orange-50"],
-    [class*="bg-yellow-50"], [class*="bg-stone-50"], [class*="bg-off-white"], [class*="bg-light-gray"]
+    [class*="bg-yellow-50"], [class*="bg-stone-50"], [class*="bg-off-white"], [class*="bg-light-gray"], .bg-ivory
   ):not([class*="from-blue-9"]):not([class*="bg-white/"]) {
     color: var(--color-text-dark);
     --heading-color: var(--color-text-dark);
@@ -704,4 +704,32 @@
   --tw-gradient-from: #E8CE8A !important;
   --tw-gradient-to: #D4A843 !important;
   --tw-gradient-stops: #E8CE8A, #D4A843 !important;
+}
+
+.btn-outline-ink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #0D1022;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #0D1022;
+  background: transparent;
+  border-radius: 2px;
+  transition: background-color 0.2s, color 0.2s;
+}
+.btn-outline-ink:hover {
+  background: #0D1022;
+  color: #D4A843;
+}
+
+realscout-home-value {
+  --rs-hvw-background-color: #ffffff;
+  --rs-hvw-title-color: #0D1022;
+  --rs-hvw-subtitle-color: #565D6B;
+  --rs-hvw-primary-button-color: #0D1022;
+  --rs-hvw-primary-button-text-color: #D4A843;
+  --rs-hvw-secondary-button-color: #ffffff;
+  --rs-hvw-secondary-button-text-color: #0D1022;
 }

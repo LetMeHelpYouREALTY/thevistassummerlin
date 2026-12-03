@@ -203,6 +203,9 @@ export default function Footer() {
               <span className="text-[0.75rem] text-[#A39F90]">
                 © {new Date().getFullYear()} The Vistas Summerlin. Homes by Dr. Jan Duffy.
               </span>
+              <p className="mt-1 text-[0.7rem] text-[#A39F90]">
+                Select photos are AI-generated illustrations and do not depict specific listings.
+              </p>
             </div>
             
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">

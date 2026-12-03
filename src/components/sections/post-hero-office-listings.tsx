@@ -65,7 +65,7 @@ export function PostHeroOfficeListings({
       className={[
         isDark
           ? "py-20 bg-gradient-to-br from-slate-900 via-indigo-900 to-purple-900 text-white relative overflow-hidden"
-          : "py-16 sm:py-20 bg-gradient-to-br from-slate-50 via-blue-50/30 to-slate-100 text-slate-900 border-y border-slate-200/80",
+          : "py-16 sm:py-20 bg-ivory text-ink-900 border-y border-gold-400/20",
         className,
       ]
         .filter(Boolean)

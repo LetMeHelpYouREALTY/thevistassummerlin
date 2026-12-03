@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import OptimizedImage, { BLUR_DATA_URLS } from '@/components/OptimizedImage';
 import { realScoutImageUrls } from '@/lib/propertyImages';
 import Navigation from '@/components/sections/navigation';
@@ -28,6 +29,32 @@ export default function Home() {
       a: 'Use the dedicated communities and search pages for the most complete and current inventory.',
     },
   ];
+  const intentCards = [
+    {
+      href: '/communities',
+      title: 'Communities',
+      body: 'Compare Vistas neighborhoods, amenities, and home styles.',
+      cta: 'Explore Communities',
+      image: '/images/home/communities-aerial-dusk.jpg',
+      alt: 'Aerial view of a tree-lined Summerlin neighborhood at dusk with the Spring Mountains behind (illustration)',
+    },
+    {
+      href: '/search',
+      title: 'Property Search',
+      body: 'View active inventory and narrow by price, beds, baths, and location.',
+      cta: 'View Listings',
+      image: '/images/home/search-luxury-interior.jpg',
+      alt: 'Bright open living room with fireplace and desert views (illustration)',
+    },
+    {
+      href: '/about',
+      title: 'Agent & Strategy',
+      body: "Learn Dr. Jan Duffy's market approach, process, and local expertise.",
+      cta: 'Meet Dr. Jan Duffy',
+      image: '/images/home/strategy-backyard-twilight.jpg',
+      alt: 'Desert backyard with pool and outdoor kitchen at twilight (illustration)',
+    },
+  ] as const;
   const { directions: directionsUrl, reviews: reviewsUrl, reviewsLabel } = getGbpLinks();
 
   return (
@@ -195,53 +222,53 @@ export default function Home() {
         </section>
 
         {/* Market Navigation Hub */}
-        <section className="relative overflow-hidden dark-luxury-bg">
-          <div className="relative section-shell">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold text-[#F4F0E6] mb-6">
-                Explore by Intent
-              </h2>
-              <p className="text-xl text-[#B9B4A4] max-w-3xl mx-auto">
+        <section className="bg-ivory">
+          <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
+            <div className="mx-auto mb-14 max-w-3xl text-center">
+              <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-600">Start Here</p>
+              <h2 className="mb-5 font-primary text-4xl font-medium text-ink-900 lg:text-5xl">Explore by Intent</h2>
+              <p className="text-lg leading-relaxed text-ink-700">
                 Use focused pages for deeper information on communities, active listings, valuation, and agent guidance.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-              <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Communities</h3>
-                <p className="text-[#B9B4A4] mb-6">
-                  Compare Vistas neighborhoods, amenities, and home styles.
-                </p>
-                <Link href="/communities" className="btn-secondary">Explore Communities</Link>
-              </div>
-
-              <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Property Search</h3>
-                <p className="text-[#B9B4A4] mb-6">
-                  View active inventory and narrow by price, beds, baths, and location.
-                </p>
-                <Link href="/search" className="btn-secondary">View Listings</Link>
-              </div>
-
-              <div className="property-glass-card p-8">
-                <h3 className="text-2xl font-bold text-[#F4F0E6] mb-4">Agent & Strategy</h3>
-                <p className="text-[#B9B4A4] mb-6">
-                  Learn Dr. Jan Duffy&apos;s market approach, process, and local expertise.
-                </p>
-                <Link href="/about" className="btn-secondary">Meet Dr. Jan Duffy</Link>
-              </div>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+              {intentCards.map((card) => (
+                <Link
+                  key={card.href}
+                  href={card.href}
+                  className="group overflow-hidden rounded-sm border border-gold-400/25 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
+                >
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={card.image}
+                      alt={card.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover transition duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-ink-950/60 via-transparent to-transparent" aria-hidden />
+                  </div>
+                  <div className="p-7">
+                    <h3 className="mb-3 font-primary text-2xl font-medium text-ink-900">{card.title}</h3>
+                    <p className="mb-5 leading-relaxed text-ink-700">{card.body}</p>
+                    <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-gold-600 transition group-hover:gap-3">
+                      {card.cta}
+                      <ArrowRight className="h-4 w-4" aria-hidden />
+                    </span>
+                  </div>
+                </Link>
+              ))}
             </div>
 
-            <div className="text-center">
-              <div className="property-glass-card rounded-3xl p-12 text-white shadow-2xl">
-                <h3 className="text-3xl font-bold mb-6">Start with the Right Next Step</h3>
-                <p className="text-xl text-[#B9B4A4] mb-8 max-w-2xl mx-auto">
-                  Get buyer support, seller strategy, and neighborhood guidance tailored to The Vistas Summerlin.
-                </p>
-                <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                  <Link href="/contact" className="btn-primary text-lg">Contact Dr. Jan Duffy</Link>
-                  <Link href="/valuation" className="btn-secondary text-lg">Get Home Value</Link>
-                </div>
+            <div className="mt-14 rounded-sm bg-ink-900 px-6 py-12 text-center sm:px-12">
+              <h3 className="mb-4 font-primary text-3xl font-medium text-ivory">Start with the Right Next Step</h3>
+              <p className="mx-auto mb-8 max-w-2xl text-lg text-ivory/80">
+                Get buyer support, seller strategy, and neighborhood guidance tailored to The Vistas Summerlin.
+              </p>
+              <div className="flex flex-col justify-center gap-4 sm:flex-row">
+                <Link href="/contact" className="btn-primary text-lg">Contact Dr. Jan Duffy</Link>
+                <Link href="/valuation" className="btn-secondary text-lg">Get Home Value</Link>
               </div>
             </div>
           </div>
@@ -249,20 +276,21 @@ export default function Home() {
 
         <HomeEvaluationSection />
 
-        <section className="dark-luxury-bg">
-          <div className="section-shell">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <section className="bg-ivory">
+          <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
+            <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
               <div>
-                <h2 className="text-4xl font-bold text-[#F4F0E6] mb-4">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
-                <p className="text-lg text-[#B9B4A4] mb-2">{GBP_OFFICE_ADDRESS}</p>
-                <p className="text-lg text-[#B9B4A4] mb-8">Call, get directions, or read reviews on Google.</p>
+                <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-gold-600">Our Office</p>
+                <h2 className="mb-5 font-primary text-4xl font-medium text-ink-900">Visit Dr. Jan Duffy in The Vistas Summerlin</h2>
+                <p className="mb-2 text-lg text-ink-700">{GBP_OFFICE_ADDRESS}</p>
+                <p className="mb-8 text-lg text-ink-700">Call, get directions, or read reviews on Google.</p>
                 <div className="flex flex-wrap gap-4">
                   <a href={gbpTelHref()} className="btn-primary">Call (702) 500-0607</a>
-                  <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">Get Directions</a>
-                  <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">{reviewsLabel}</a>
+                  <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-ink">Get Directions</a>
+                  <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-ink">{reviewsLabel}</a>
                 </div>
               </div>
-              <div className="property-glass-card overflow-hidden">
+              <div className="overflow-hidden rounded-sm border border-gold-400/30 shadow-lg">
                 <iframe
                   title="Google Map - Dr. Jan Duffy office, The Vistas Summerlin"
                   src={getGbpMapEmbedUrl()}
