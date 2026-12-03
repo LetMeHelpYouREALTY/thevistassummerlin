@@ -136,8 +136,8 @@ export default function RootLayout({
         {/* Additional SEO Meta Tags */}
         <meta name="geo.region" content="US-NV" />
         <meta name="geo.placename" content="Las Vegas" />
-        <meta name="geo.position" content="36.1699;-115.1398" />
-        <meta name="ICBM" content="36.1699, -115.1398" />
+        <meta name="geo.position" content="36.1683;-115.3435" />
+        <meta name="ICBM" content="36.1683, -115.3435" />
         <meta name="language" content="en-US" />
         
         {/* RSS Feed for Google Discover Follow Feature */}

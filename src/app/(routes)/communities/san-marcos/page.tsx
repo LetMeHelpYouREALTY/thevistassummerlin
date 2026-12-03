@@ -38,8 +38,6 @@ export default function SanMarcosPage() {
       <CommunitySchema 
         communityName="San Marcos"
         description="Spanish colonial charm community in The Vistas Summerlin featuring luxury homes with private courtyards and community amenities."
-        priceRange="$650,000 - $1,500,000"
-        homeCount={20}
         amenities={['Spanish Colonial', 'Private Courtyards', 'Community Pool', 'Tennis Courts', 'Walking Paths', 'Community Center']}
       />
       <BreadcrumbSchema items={[

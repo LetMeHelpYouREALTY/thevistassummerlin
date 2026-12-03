@@ -38,8 +38,6 @@ export default function CaraVellaPage() {
       <CommunitySchema 
         communityName="Cara Vella"
         description="Mediterranean-inspired luxury community in The Vistas Summerlin featuring elegant homes with private courtyards and resort amenities."
-        priceRange="$700,000 - $1,800,000"
-        homeCount={18}
         amenities={['Mediterranean Architecture', 'Private Courtyards', 'Resort Amenities', 'Golf Course Access', 'Mountain Views', 'Community Center']}
       />
       <BreadcrumbSchema items={[

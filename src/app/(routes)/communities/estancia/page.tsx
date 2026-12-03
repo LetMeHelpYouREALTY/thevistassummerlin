@@ -38,8 +38,6 @@ export default function EstanciaPage() {
       <CommunitySchema 
         communityName="Estancia"
         description="Ranch-style luxury community in The Vistas Summerlin featuring spacious homes with open spaces and horse trails."
-        priceRange="$600,000 - $1,400,000"
-        homeCount={24}
         amenities={['Ranch Architecture', 'Open Spaces', 'Horse Trails', 'Community Pool', 'Tennis Courts', 'Community Center']}
       />
       <BreadcrumbSchema items={[

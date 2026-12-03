@@ -38,8 +38,6 @@ export default function CasaRosaPage() {
       <CommunitySchema 
         communityName="Casa Rosa"
         description="Spanish-inspired elegant community in The Vistas Summerlin featuring luxury homes with private patios and landscaped gardens."
-        priceRange="$650,000 - $1,600,000"
-        homeCount={20}
         amenities={['Spanish Architecture', 'Private Patios', 'Landscaped Gardens', 'Community Pool', 'Walking Paths', 'Community Center']}
       />
       <BreadcrumbSchema items={[

@@ -38,8 +38,6 @@ export default function TalaverdePage() {
       <CommunitySchema 
         communityName="Talaverde"
         description="Modern amenities community in The Vistas Summerlin featuring luxury homes with contemporary design and community facilities."
-        priceRange="$550,000 - $1,300,000"
-        homeCount={26}
         amenities={['Modern Amenities', 'Contemporary Design', 'Community Pool', 'Fitness Center', 'Walking Trails', 'Community Center']}
       />
       <BreadcrumbSchema items={[

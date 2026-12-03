@@ -155,7 +155,7 @@ export default function FAQPage() {
     <>
       {/* Structured Data */}
       <RealEstateExpertSchema />
-      <FAQSchema />
+      <FAQSchema items={faqs.flatMap((group) => group.questions)} />
       <BreadcrumbSchema items={[
         { name: 'Home', url: `${getSiteUrl()}` },
         { name: 'FAQ', url: `${getSiteUrl()}/faq` }

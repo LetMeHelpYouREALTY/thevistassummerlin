@@ -38,8 +38,6 @@ export default function MiralestePage() {
       <CommunitySchema 
         communityName="Miraleste"
         description="Elevated living community in The Vistas Summerlin featuring luxury homes with modern design and golf course access."
-        priceRange="$750,000 - $1,900,000"
-        homeCount={14}
         amenities={['Elevated Views', 'Modern Design', 'Private Terraces', 'Golf Course Access', 'Community Pool', 'Fitness Center']}
       />
       <BreadcrumbSchema items={[

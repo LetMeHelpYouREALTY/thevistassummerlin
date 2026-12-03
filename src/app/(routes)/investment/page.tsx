@@ -7,7 +7,7 @@ import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   title: 'Investment Opportunities - The Vistas Summerlin Real Estate',
-  description: 'Discover lucrative investment opportunities in The Vistas Summerlin luxury real estate. Get ROI analysis, market performance data, and investment strategies from expert realtor Dr. Jan Duffy. High-return properties from $800K-$2.5M+.',
+  description: 'Discover lucrative investment opportunities in The Vistas Summerlin luxury real estate. Get ROI analysis, market performance data, and investment strategies from expert realtor Dr. Jan Duffy.',
   keywords: [
     'The Vistas Summerlin investment properties',
     'luxury real estate investment Las Vegas',

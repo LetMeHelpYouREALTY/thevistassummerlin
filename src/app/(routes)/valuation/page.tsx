@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { FAQSchema } from '@/components/StructuredData';
 import { CalendlyButton } from '@/components/CalendlyButton';
 import { CalendlyEmbed } from '@/components/CalendlyEmbed';
 import HomeEvaluationSection from '@/components/sections/home-evaluation-v0';
@@ -343,7 +342,6 @@ export default function ValuationPage() {
       </section>
 
       <Footer />
-      <FAQSchema />
     </div>
   );
 }

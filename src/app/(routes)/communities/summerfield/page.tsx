@@ -38,8 +38,6 @@ export default function SummerfieldPage() {
       <CommunitySchema 
         communityName="Summerfield"
         description="Summer living community in The Vistas Summerlin featuring luxury homes with family amenities and community events."
-        priceRange="$500,000 - $1,200,000"
-        homeCount={28}
         amenities={['Summer Activities', 'Community Pool', 'Playground', 'Walking Trails', 'Community Events', 'Family Amenities']}
       />
       <BreadcrumbSchema items={[

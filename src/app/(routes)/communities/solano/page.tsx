@@ -38,8 +38,6 @@ export default function SolanoPage() {
       <CommunitySchema 
         communityName="Solano"
         description="Contemporary design community in The Vistas Summerlin featuring luxury homes with modern amenities and community events."
-        priceRange="$500,000 - $1,100,000"
-        homeCount={32}
         amenities={['Contemporary Design', 'Modern Amenities', 'Community Pool', 'Fitness Center', 'Walking Trails', 'Community Events']}
       />
       <BreadcrumbSchema items={[

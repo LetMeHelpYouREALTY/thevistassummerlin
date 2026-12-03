@@ -4,6 +4,9 @@
  */
 export const GBP_OFFICE_ADDRESS = "11312 Parkside Way, Las Vegas, NV 89138" as const;
 
+/** Office coordinates, geocoded from the GBP address (US Census Geocoder, 2026-12-03). */
+export const GBP_OFFICE_GEO = { latitude: 36.1683, longitude: -115.3435 } as const;
+
 const TEL_E164 = "+17025000607" as const;
 
 /**
@@ -26,6 +29,14 @@ export function getGbpMapEmbedUrl(): string {
     return `https://www.google.com/maps/embed/v1/place?key=${key}&q=place_id:${placeId}`;
   }
   return `https://www.google.com/maps?q=${q}&output=embed`;
+}
+
+/** Google Maps URL for the office (place-ID form when the env var is set). */
+export function gbpMapUrl(): string {
+  const placeId = process.env.NEXT_PUBLIC_GBP_PLACE_ID;
+  return placeId
+    ? `https://www.google.com/maps/place/?q=place_id:${placeId}`
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(GBP_OFFICE_ADDRESS)}`;
 }
 
 export function getGbpLinks(): {

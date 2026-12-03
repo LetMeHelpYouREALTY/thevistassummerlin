@@ -38,8 +38,6 @@ export default function PalmillaPage() {
       <CommunitySchema 
         communityName="Palmilla"
         description="Resort-style community in The Vistas Summerlin featuring luxury homes with palm landscaping and spa facilities."
-        priceRange="$650,000 - $1,500,000"
-        homeCount={26}
         amenities={['Resort Pool', 'Palm Landscaping', 'Tennis Courts', 'Spa Facilities', 'Community Events', 'Walking Paths']}
       />
       <BreadcrumbSchema items={[

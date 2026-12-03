@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { FAQSchema } from '@/components/StructuredData';
 import { Home, DollarSign, TrendingUp, Users, Phone, Mail, Calendar, CheckCircle } from 'lucide-react';
 import Link from 'next/link';
 import { getSiteUrl } from '@/lib/site-url';
@@ -318,7 +317,6 @@ export default function SellPage() {
       </section>
 
       <Footer />
-      <FAQSchema />
     </div>
   );
 }

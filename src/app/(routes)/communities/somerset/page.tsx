@@ -38,8 +38,6 @@ export default function SomersetPage() {
       <CommunitySchema 
         communityName="Somerset"
         description="Traditional luxury community in The Vistas Summerlin featuring elegant homes with formal gardens and community amenities."
-        priceRange="$600,000 - $1,400,000"
-        homeCount={24}
         amenities={['Traditional Architecture', 'Formal Gardens', 'Community Pool', 'Tennis Courts', 'Walking Paths', 'Community Center']}
       />
       <BreadcrumbSchema items={[

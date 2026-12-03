@@ -43,8 +43,6 @@ export default function CanterraPage() {
       <CommunitySchema 
         communityName="Canterra"
         description="Oversized lots up to 11,761 sq ft with dual master suite floor plans perfect for multi-generational living in The Vistas Summerlin."
-        priceRange="$550,000 - $1,300,000"
-        homeCount={22}
         amenities={['Oversized Lots', 'Dual Master Suites', 'Multi-Generational Living', 'Pool Installation Space', 'RV Parking', '360-Degree Design']}
       />
       <BreadcrumbSchema items={[

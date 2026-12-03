@@ -39,8 +39,6 @@ export default function AshtonParkPage() {
       <CommunitySchema 
         communityName="Ashton Park"
         description="Premier community in The Vistas Summerlin featuring luxury homes with modern amenities and beautiful landscaping."
-        priceRange="$500,000 - $1,200,000"
-        homeCount={25}
         amenities={['Modern Architecture', 'Landscaped Grounds', 'Community Pool', 'Walking Trails', 'Tennis Courts', 'Community Center']}
       />
       <BreadcrumbSchema items={[

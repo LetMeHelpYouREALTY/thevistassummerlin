@@ -28,7 +28,7 @@ import {
 import { RealScoutWidget } from "@/components/RealScoutWidget";
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
+import { BreadcrumbSchema } from '@/components/StructuredData';
 import { getSiteUrl } from '@/lib/site-url';
 
 // Enhanced Community Hero Section
@@ -380,7 +380,6 @@ export default async function CommunityPage({ params }: { params: Promise<{ slug
           { name: community.name, url: `${site}/communities/${community.slug}` }
         ]} 
       />
-      <FAQSchema />
     </div>
   );
 }

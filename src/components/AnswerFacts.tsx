@@ -1,29 +1,18 @@
 import { JsonLd } from "@/components/json-ld";
 import { BUSINESS_ANSWERS } from "@/lib/business-facts";
-import { getSiteUrl } from "@/lib/site-url";
 
 /**
  * Direct answers repeated on every page for SEO, generative engines, and answer engines.
- * The copy matches the JSON-LD FAQ so crawlers and assistants quote the same sentences.
+ * FAQPage markup lives only on /faq; here a speakable pointer marks the visible answers for voice assistants.
  */
 export function AnswerFacts() {
-  const siteUrl = getSiteUrl();
   const schema = {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": `${siteUrl}/#business-answers`,
+    "@type": "WebPage",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["#business-answers"],
     },
-    mainEntity: BUSINESS_ANSWERS.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.answer,
-      },
-    })),
   };
 
   return (

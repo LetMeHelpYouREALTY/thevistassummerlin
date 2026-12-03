@@ -38,8 +38,6 @@ export default function SageHillsPage() {
       <CommunitySchema 
         communityName="Sage Hills"
         description="Natural beauty community in The Vistas Summerlin featuring luxury homes with native landscaping and hiking trails."
-        priceRange="$550,000 - $1,200,000"
-        homeCount={30}
         amenities={['Natural Landscaping', 'Hiking Trails', 'Community Pool', 'Native Gardens', 'Walking Paths', 'Community Center']}
       />
       <BreadcrumbSchema items={[

@@ -63,8 +63,8 @@ function PropertySchema() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "36.1699",
-      "longitude": "-115.1398"
+      "latitude": "36.1722",
+      "longitude": "-115.3540"
     },
     "offers": {
       "@type": "Offer",

@@ -39,8 +39,6 @@ export default function BellaVistaPage() {
       <CommunitySchema 
         communityName="Bella Vista"
         description="Beautiful community in The Vistas Summerlin featuring elegant homes with mountain views and landscaped gardens."
-        priceRange="$600,000 - $1,500,000"
-        homeCount={30}
         amenities={['Mountain Views', 'Elegant Architecture', 'Private Patios', 'Landscaped Gardens', 'Community Pool', 'Walking Paths']}
       />
       <BreadcrumbSchema items={[

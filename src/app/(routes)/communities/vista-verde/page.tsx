@@ -38,8 +38,6 @@ export default function VistaVerdePage() {
       <CommunitySchema 
         communityName="Vista Verde"
         description="Green views community in The Vistas Summerlin featuring luxury homes with natural beauty and mountain views."
-        priceRange="$600,000 - $1,400,000"
-        homeCount={22}
         amenities={['Green Landscaping', 'Mountain Views', 'Community Gardens', 'Walking Trails', 'Community Pool', 'Natural Beauty']}
       />
       <BreadcrumbSchema items={[

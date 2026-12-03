@@ -38,8 +38,6 @@ export default function SonestaPage() {
       <CommunitySchema 
         communityName="Sonesta"
         description="Resort-style living community in The Vistas Summerlin featuring luxury homes with spa facilities and resort amenities."
-        priceRange="$700,000 - $1,600,000"
-        homeCount={18}
         amenities={['Resort Amenities', 'Spa Facilities', 'Community Pool', 'Tennis Courts', 'Fitness Center', 'Community Events']}
       />
       <BreadcrumbSchema items={[

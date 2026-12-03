@@ -2,7 +2,7 @@
 
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { FAQSchema, ArticleSchema } from '@/components/StructuredData';
+import { ArticleSchema } from '@/components/StructuredData';
 import { Star, Users, Award, TrendingUp, Heart, Phone, Mail, MapPin, ArrowRight, CheckCircle, Zap, Sparkles, Shield, Home, Crown, Mountain, Building } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -545,7 +545,6 @@ export default function AboutPage() {
         dateModified="2025-10-15T00:00:00Z"
         url={`${getSiteUrl()}/about`}
       />
-      <FAQSchema />
     </div>
   );
 }

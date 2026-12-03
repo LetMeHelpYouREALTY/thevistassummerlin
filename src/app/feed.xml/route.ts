@@ -16,7 +16,7 @@ export async function GET() {
     <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Luxury Homes in The Vistas Summerlin - $800K to $2.5M+</title>
+      <title>Homes in The Vistas Summerlin | Dr. Jan Duffy</title>
       <link>${baseUrl}/communities</link>
       <description>Discover over 28 distinct subcommunities in The Vistas Summerlin featuring luxury homes, world-class amenities, and access to TPC Summerlin golf course.</description>
       <pubDate>${currentDate}</pubDate>

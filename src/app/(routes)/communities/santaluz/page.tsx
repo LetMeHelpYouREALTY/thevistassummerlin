@@ -11,7 +11,7 @@ import { getSiteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   title: 'Santaluz Community - Luxury Homes in The Vistas Summerlin | Dr. Jan Duffy',
-  description: 'Discover Santaluz, a premium community in The Vistas Summerlin featuring luxury homes with mountain views, resort-style amenities, and golf course access. Homes from $800K-$2.5M.',
+  description: 'Discover Santaluz, a premium community in The Vistas Summerlin featuring luxury homes with mountain views, resort-style amenities, and golf course access.',
   keywords: [
     'Santaluz The Vistas Summerlin',
     'luxury homes Santaluz',
@@ -40,8 +40,6 @@ export default function SantaluzPage() {
       <CommunitySchema 
         communityName="Santaluz"
         description="Premium community in The Vistas Summerlin featuring luxury homes with mountain views, resort-style amenities, and golf course access."
-        priceRange="$800,000 - $2,500,000"
-        homeCount={12}
         amenities={['Mountain Views', 'Resort Pool', 'Golf Course', 'Hiking Trails', 'Community Center', 'Tennis Courts']}
       />
       <BreadcrumbSchema items={[

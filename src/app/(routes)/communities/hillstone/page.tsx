@@ -38,8 +38,6 @@ export default function HillstonePage() {
       <CommunitySchema 
         communityName="Hillstone"
         description="Mountain view community in The Vistas Summerlin featuring luxury homes with stone architecture and hiking access."
-        priceRange="$700,000 - $1,700,000"
-        homeCount={16}
         amenities={['Mountain Views', 'Stone Architecture', 'Private Patios', 'Hiking Access', 'Community Pool', 'Scenic Trails']}
       />
       <BreadcrumbSchema items={[

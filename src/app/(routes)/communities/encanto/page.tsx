@@ -38,8 +38,6 @@ export default function EncantoPage() {
       <CommunitySchema 
         communityName="Encanto"
         description="Charming community in The Vistas Summerlin featuring luxury homes with community gardens and amenities."
-        priceRange="$500,000 - $1,100,000"
-        homeCount={28}
         amenities={['Charming Architecture', 'Community Gardens', 'Pool Area', 'Playground', 'Walking Trails', 'Community Events']}
       />
       <BreadcrumbSchema items={[

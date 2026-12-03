@@ -1,6 +1,7 @@
 import React from 'react';
 import { JsonLd } from '@/components/json-ld';
 import { getSiteUrl } from '@/lib/site-url';
+import { GBP_OFFICE_GEO, gbpMapUrl } from '@/lib/gbp';
 
 const siteUrl = getSiteUrl();
 
@@ -26,9 +27,10 @@ export function RealEstateExpertSchema() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "36.1699",
-      "longitude": "-115.1398"
+      "latitude": GBP_OFFICE_GEO.latitude,
+      "longitude": GBP_OFFICE_GEO.longitude
     },
+    "hasMap": gbpMapUrl(),
     "areaServed": {
       "@type": "Place",
       "name": "Summerlin West, Las Vegas, NV, USA"
@@ -96,53 +98,20 @@ export function RealEstateExpertSchema() {
   return <JsonLd id="real-estate-expert-schema" data={schema} />;
 }
 
-// FAQ Schema for common questions
-export function FAQSchema() {
+// FAQPage markup must mirror visible on-page Q&A, so callers pass the same items they render.
+export function FAQSchema({ items }: { items: ReadonlyArray<{ question: string; answer: string }> }) {
+  if (items.length === 0) return null;
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is The Vistas Summerlin?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The Vistas Summerlin is a prestigious master-planned community in Las Vegas featuring luxury homes, world-class amenities, and access to TPC Summerlin golf course. It offers over 28 distinct subcommunities with homes ranging from $800K to over $2.5M."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Who is Dr. Jan Duffy?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Dr. Jan Duffy is a Las Vegas real estate expert specializing in The Vistas Summerlin with over 12 years of experience. She offers flexible scheduling that works around your lifestyle and provides personalized service for buyers, sellers, and investors."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What are the HOA fees in The Vistas Summerlin?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "HOA fees in The Vistas Summerlin typically range from $200 to $400 per month, depending on the specific subcommunity and amenities included."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What schools serve The Vistas Summerlin?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The Vistas Summerlin is served by Clark County School District public schools. School assignments are set by address, so check the current assignment for any specific home with the district."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What amenities are available in The Vistas Summerlin?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The Vistas Summerlin offers golf course access, community pools, tennis courts, walking trails, parks, and proximity to TPC Summerlin golf course."
-        }
+    "mainEntity": items.map((item) => ({
+      "@type": "Question",
+      "name": item.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.answer
       }
-    ]
+    }))
   };
 
   return <JsonLd id="faq-schema" data={schema} />;
@@ -175,11 +144,6 @@ export function RealEstateListingSchema() {
       "addressRegion": "NV",
       "postalCode": "89138",
       "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "36.1699",
-      "longitude": "-115.1398"
     },
     "amenityFeature": [
       {
@@ -276,17 +240,13 @@ export function OrganizationSchema() {
 }
 
 // Community Schema for individual community pages
-export function CommunitySchema({ 
-  communityName, 
-  description, 
-  priceRange, 
-  homeCount, 
-  amenities = [] 
+export function CommunitySchema({
+  communityName,
+  description,
+  amenities = []
 }: {
   communityName: string;
   description: string;
-  priceRange: string;
-  homeCount: number;
   amenities?: string[];
 }) {
   const schema = {
@@ -302,21 +262,14 @@ export function CommunitySchema({
       "postalCode": "89138",
       "addressCountry": "US"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "36.1699",
-      "longitude": "-115.1398"
-    },
-    "priceRange": priceRange,
-    "numberOfUnits": homeCount,
     "amenityFeature": amenities.map(amenity => ({
       "@type": "LocationFeatureSpecification",
       "name": amenity,
       "value": true
     })),
-    "isPartOf": {
+    "containedInPlace": {
       "@type": "Place",
-      "name": "The Vistas Summerlin"
+      "name": "The Vistas Summerlin, Summerlin West, Las Vegas, NV"
     }
   };
 
@@ -374,11 +327,6 @@ export function PropertySchema({
       "addressRegion": "NV",
       "postalCode": "89138",
       "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "36.1699",
-      "longitude": "-115.1398"
     },
     "numberOfRooms": bedrooms,
     "numberOfBathroomsTotal": bathrooms,

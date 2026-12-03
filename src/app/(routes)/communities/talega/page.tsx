@@ -38,8 +38,6 @@ export default function TalegaPage() {
       <CommunitySchema 
         communityName="Talega"
         description="Contemporary luxury community in The Vistas Summerlin featuring elegant homes with modern design and premium amenities."
-        priceRange="$650,000 - $1,500,000"
-        homeCount={20}
         amenities={['Luxury Amenities', 'Modern Design', 'Private Patios', 'Community Pool', 'Tennis Courts', 'Community Center']}
       />
       <BreadcrumbSchema items={[
