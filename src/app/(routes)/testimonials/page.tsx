@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
 import { 
-  RealEstateExpertSchema, 
   ReviewSchema, 
   BreadcrumbSchema 
 } from '@/components/StructuredData';
@@ -130,7 +129,6 @@ export default function TestimonialsPage() {
   return (
     <>
       {/* Structured Data */}
-      <RealEstateExpertSchema />
       <ReviewSchema />
       <BreadcrumbSchema items={[
         { name: 'Home', url: `${getSiteUrl()}` },

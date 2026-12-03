@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { BreadcrumbSchema } from '@/components/StructuredData';
 import { 
   BarChart, 
   Users, 
@@ -77,6 +78,13 @@ export const metadata: Metadata = {
 export default function SantalinaCommunityPage() {
   return (
     <div className="min-h-screen bg-gray-50">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: getSiteUrl() },
+          { name: 'Communities', url: `${getSiteUrl()}/communities` },
+          { name: 'Santalina', url: `${getSiteUrl()}/communities/santalina` },
+        ]}
+      />
       <Navigation />
 
       {/* V0 Hero Section */}

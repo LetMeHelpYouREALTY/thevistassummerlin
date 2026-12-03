@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { MapPin, Bed, Bath, Square, Calendar, Car, Home, TreePine, Phone, Mail, ExternalLink } from 'lucide-react';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { BreadcrumbSchema } from '@/components/StructuredData';
 import { PropertyImageGallery, goldenMomentsImages } from '@/components/PropertyImageGallery';
 import { getSiteUrl } from '@/lib/site-url';
 
@@ -61,34 +62,29 @@ function PropertySchema() {
       "postalCode": "89138",
       "addressCountry": "US"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "36.1722",
-      "longitude": "-115.3540"
-    },
     "offers": {
       "@type": "Offer",
-      "price": "738700",
+      "price": 738700,
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
       "validFrom": "2025-09-25"
     },
     "floorSize": {
       "@type": "QuantitativeValue",
-      "value": "2436",
+      "value": 2436,
       "unitCode": "SQF"
     },
-    "numberOfRooms": "4",
-    "numberOfBathroomsTotal": "3",
-    "numberOfBedrooms": "4",
-    "yearBuilt": "2003",
+    "numberOfRooms": 4,
+    "numberOfBathroomsTotal": 3,
+    "numberOfBedrooms": 4,
+    "yearBuilt": 2003,
     "propertyType": "Single Family Residence",
-    "mlsNumber": "2722090",
-    "listingAgent": {
-      "@type": "RealEstateAgent",
-      "name": "Dr. Jan Duffy",
-      "url": siteUrl
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "MLS",
+      "value": "2722090"
     },
+    "listingAgent": { "@id": `${siteUrl}/#dr-jan-duffy` },
     "amenityFeature": [
       {
         "@type": "LocationFeatureSpecification",
@@ -131,7 +127,13 @@ export default function GoldenMomentsProperty() {
     <>
       <PropertySchema />
       <div className="min-h-screen dark-luxury-bg text-[#F4F0E6]">
-        <Navigation />
+        <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: siteUrl },
+          { name: '11773 Golden Moments Avenue', url: `${siteUrl}/properties/11773-golden-moments-avenue` },
+        ]}
+      />
+      <Navigation />
         
         {/* Breadcrumb */}
         <div className="bg-[rgba(255,255,255,0.04)] border-b border-[rgba(255,255,255,0.08)]">

@@ -42,6 +42,8 @@ import {
 import { RealScoutWidget } from "@/components/RealScoutWidget";
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { BreadcrumbSchema } from '@/components/StructuredData';
+import { getSiteUrl } from '@/lib/site-url';
 
 import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
 // V0 Community Hero Section
@@ -504,6 +506,13 @@ const ContactSection = () => (
 export default function VistasCommunityPage() {
   return (
     <div className="min-h-screen bg-white">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: getSiteUrl() },
+          { name: 'Communities', url: `${getSiteUrl()}/communities` },
+          { name: 'The Vistas', url: `${getSiteUrl()}/communities/vistas` },
+        ]}
+      />
       <Navigation />
       
       <CommunityHero />

@@ -4,6 +4,8 @@ import { getSiteUrl } from '@/lib/site-url';
 import { GBP_OFFICE_GEO, gbpMapUrl } from '@/lib/gbp';
 
 const siteUrl = getSiteUrl();
+const AGENT_ID = `${siteUrl}/#dr-jan-duffy`;
+const ORGANIZATION_ID = `${siteUrl}/#organization`;
 
 // E-E-A-T Schema for Real Estate Expertise
 export function RealEstateExpertSchema() {
@@ -63,7 +65,6 @@ export function RealEstateExpertSchema() {
       "Real Estate Market Trends"
     ],
     "sameAs": [
-      siteUrl,
       "https://www.facebook.com/VistasSummerlin",
       "https://www.instagram.com/drjanduffy/",
       "https://www.linkedin.com/showcase/berkshire-hathaway-homeservices-summerlin/",
@@ -127,22 +128,12 @@ export function WebsiteSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
     "name": "The Vistas Summerlin | Homes by Dr. Jan Duffy",
     "description": "Premier real estate services for The Vistas Summerlin luxury community. Expert guidance from Dr. Jan Duffy.",
     "url": siteUrl,
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": `${siteUrl}/search?q={search_term_string}`
-      },
-      "query-input": "required name=search_term_string"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "The Vistas Summerlin | Homes by Dr. Jan Duffy",
-      "url": siteUrl
-    }
+    "inLanguage": "en-US",
+    "publisher": { "@id": ORGANIZATION_ID }
   };
 
   return <JsonLd id="website-schema" data={schema} />;
@@ -153,6 +144,7 @@ export function OrganizationSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORGANIZATION_ID,
     "name": "The Vistas Summerlin | Homes by Dr Jan Duffy",
     "foundingDate": "2007-09-15",
     "description": "Premier real estate services specializing in The Vistas Summerlin luxury community.",
@@ -174,8 +166,9 @@ export function OrganizationSchema() {
       "addressCountry": "US"
     },
     "sameAs": [
-      siteUrl,
-      "https://www.facebook.com/VistasSummerlin"
+      "https://www.facebook.com/VistasSummerlin",
+      "https://www.instagram.com/drjanduffy/",
+      "https://www.youtube.com/@DrDuffy"
     ]
   };
 
@@ -304,12 +297,7 @@ export function ServiceSchema() {
     "@type": "Service",
     "name": "The Vistas Summerlin Real Estate Services",
     "description": "Expert real estate services for The Vistas Summerlin luxury community including buying, selling, and investment consulting with flexible scheduling.",
-    "provider": {
-      "@type": "RealEstateAgent",
-      "name": "Dr. Jan Duffy",
-      "telephone": "+1-702-500-0607",
-      "email": "DrJanSells@TheVistasSummerlin.com"
-    },
+    "provider": { "@id": AGENT_ID },
     "areaServed": {
       "@type": "Place",
       "name": "Summerlin West, Las Vegas, NV, USA"
@@ -360,11 +348,7 @@ export function ArticleSchema({
       "name": author,
       "url": `${siteUrl}/about`
     },
-    "publisher": {
-      "@type": "Organization",
-      "name": "The Vistas Summerlin",
-      "url": siteUrl
-    },
+    "publisher": { "@id": ORGANIZATION_ID },
     "url": url,
     "mainEntityOfPage": {
       "@type": "WebPage",

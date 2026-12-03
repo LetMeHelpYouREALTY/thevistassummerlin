@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
+import { BreadcrumbSchema } from '@/components/StructuredData';
 import { VistasRealScoutOfficeListings } from '@/components/VistasRealScoutOfficeListings';
 import { 
   BarChart, 
@@ -83,6 +84,13 @@ export const metadata: Metadata = {
 export default function PortofinoCommunityPage() {
   return (
     <div className="min-h-screen bg-gray-50">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: getSiteUrl() },
+          { name: 'Communities', url: `${getSiteUrl()}/communities` },
+          { name: 'Portofino', url: `${getSiteUrl()}/communities/portofino` },
+        ]}
+      />
       <Navigation />
       
       {/* Hero Section */}

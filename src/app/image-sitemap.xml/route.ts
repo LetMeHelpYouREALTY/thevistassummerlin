@@ -1,110 +1,94 @@
 import { NextResponse } from 'next/server';
-import { promises as fs } from 'fs';
-import path from 'path';
 import { getSiteUrl } from '@/lib/site-url';
+
+type SitemapImage = {
+  path: string;
+  pagePath: string;
+  title: string;
+  caption: string;
+};
+
+/**
+ * Only images that appear on live, indexable, self-canonical pages from `sitemap.ts`.
+ * Page URLs must never redirect, and off-area template images are intentionally excluded.
+ */
+const IMAGES: readonly SitemapImage[] = [
+  {
+    path: '/subcommunities/IMG_0737.JPG',
+    pagePath: '/communities/barrington',
+    title: 'Barrington Community - The Vistas Summerlin',
+    caption: 'Barrington Community in The Vistas Summerlin, Las Vegas, NV',
+  },
+  {
+    path: '/subcommunities/IMG_0738.JPG',
+    pagePath: '/communities/kingwood',
+    title: 'Kingwood Community - The Vistas Summerlin',
+    caption: 'Kingwood Community in The Vistas Summerlin, Las Vegas, NV',
+  },
+  {
+    path: '/subcommunities/IMG_0739.JPG',
+    pagePath: '/communities/santalina',
+    title: 'Santalina Community - The Vistas Summerlin',
+    caption: 'Santalina Community in The Vistas Summerlin, Las Vegas, NV',
+  },
+  {
+    path: '/images/dr-jan-duffy.png',
+    pagePath: '/about',
+    title: 'Dr. Jan Duffy, REALTOR',
+    caption: 'Dr. Jan Duffy, Las Vegas real estate agent for The Vistas Summerlin',
+  },
+  {
+    path: '/logo.png',
+    pagePath: '',
+    title: 'The Vistas Summerlin logo',
+    caption: 'The Vistas Summerlin | Homes by Dr. Jan Duffy logo',
+  },
+];
+
+function escapeXml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
 
 export async function GET() {
   const baseUrl = getSiteUrl();
-  
-  try {
-    // Get community images from public/subcommunities directory
-    const subcommunitiesPath = path.join(process.cwd(), 'public', 'subcommunities');
-    const files = await fs.readdir(subcommunitiesPath);
-    const imageFiles = files.filter(file => 
-      file.toLowerCase().endsWith('.jpg') || 
-      file.toLowerCase().endsWith('.jpeg') || 
-      file.toLowerCase().endsWith('.png') ||
-      file.toLowerCase().endsWith('.webp')
-    );
 
-    // Get community names from neighborhoods
-    const communityImages = imageFiles.map(file => {
-      const slug = file.replace(/\.(jpg|jpeg|png|webp)$/i, '').toLowerCase();
-      let communityName = 'The Vistas Summerlin';
-      
-      // Map filenames to community names
-      const nameMap: Record<string, string> = {
-        'img_0737': 'Barrington Community',
-        'img_0738': 'Kingwood Community', 
-        'img_0739': 'Santalina Community'
-      };
-
-      // img-07xx photo URLs 308 to these community pages, so reference the destinations directly
-      const pageSlugMap: Record<string, string> = {
-        'img_0737': 'barrington',
-        'img_0738': 'kingwood',
-        'img_0739': 'santalina'
-      };
-      
-      communityName = nameMap[slug] || 'Luxury Home in The Vistas Summerlin';
-      
-      return {
-        url: `${baseUrl}/subcommunities/${file}`,
-        caption: `${communityName} - Luxury homes in The Vistas Summerlin, Las Vegas`,
-        title: `${communityName} - The Vistas Summerlin Real Estate`,
-        pageUrl: `${baseUrl}/communities/${pageSlugMap[slug] ?? slug.replace('img_', 'img-')}`
-      };
-    });
-
-    // Add other key images
-    const keyImages = [
-      {
-        url: `${baseUrl}/berkshire-hathaway-logo.png`,
-        caption: 'The Vistas Summerlin office mark',
-        title: 'The Vistas Summerlin',
-        pageUrl: `${baseUrl}/about`
-      },
-      {
-        url: `${baseUrl}/logo.png`,
-        caption: 'The Vistas Summerlin Logo - Luxury Real Estate',
-        title: 'The Vistas Summerlin Logo',
-        pageUrl: baseUrl
-      }
-    ];
-
-    const allImages = [...communityImages, ...keyImages];
-
-    const imageSitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${allImages.map(img => `  <url>
-    <loc>${img.pageUrl}</loc>
-    <image:image>
-      <image:loc>${img.url}</image:loc>
-      <image:caption><![CDATA[${img.caption}]]></image:caption>
-      <image:title><![CDATA[${img.title}]]></image:title>
-    </image:image>
-  </url>`).join('\n')}
-</urlset>`;
-
-    return new NextResponse(imageSitemap, {
-      headers: {
-        'Content-Type': 'application/xml; charset=utf-8',
-        'Cache-Control': 'public, max-age=86400, s-maxage=86400',
-      },
-    });
-  } catch (error) {
-    console.error('Error generating image sitemap:', error);
-    
-    // Fallback minimal image sitemap
-    const fallbackSitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>${baseUrl}</loc>
-    <image:image>
-      <image:loc>${baseUrl}/logo.png</image:loc>
-      <image:caption><![CDATA[The Vistas Summerlin Logo - Luxury Real Estate]]></image:caption>
-      <image:title><![CDATA[The Vistas Summerlin Logo]]></image:title>
-    </image:image>
-  </url>
-</urlset>`;
-
-    return new NextResponse(fallbackSitemap, {
-      headers: {
-        'Content-Type': 'application/xml; charset=utf-8',
-        'Cache-Control': 'public, max-age=3600, s-maxage=3600',
-      },
-    });
+  const byPage = new Map<string, SitemapImage[]>();
+  for (const image of IMAGES) {
+    byPage.set(image.pagePath, [...(byPage.get(image.pagePath) ?? []), image]);
   }
+
+  const urls = [...byPage.entries()]
+    .map(([pagePath, images]) => {
+      const imageXml = images
+        .map(
+          (image) => `    <image:image>
+      <image:loc>${escapeXml(`${baseUrl}${image.path}`)}</image:loc>
+      <image:caption>${escapeXml(image.caption)}</image:caption>
+      <image:title>${escapeXml(image.title)}</image:title>
+    </image:image>`,
+        )
+        .join('\n');
+      return `  <url>
+    <loc>${escapeXml(`${baseUrl}${pagePath}`)}</loc>
+${imageXml}
+  </url>`;
+    })
+    .join('\n');
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${urls}
+</urlset>`;
+
+  return new NextResponse(xml, {
+    headers: {
+      'Content-Type': 'application/xml; charset=utf-8',
+      'Cache-Control': 'public, max-age=86400, s-maxage=86400',
+    },
+  });
 }

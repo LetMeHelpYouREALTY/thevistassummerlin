@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
 import { 
-  RealEstateExpertSchema, 
   FAQSchema, 
   BreadcrumbSchema 
 } from '@/components/StructuredData';
@@ -155,7 +154,6 @@ export default function FAQPage() {
   return (
     <>
       {/* Structured Data */}
-      <RealEstateExpertSchema />
       <FAQSchema items={faqs.flatMap((group) => group.questions)} />
       <BreadcrumbSchema items={[
         { name: 'Home', url: `${getSiteUrl()}` },
