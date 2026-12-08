@@ -3,11 +3,11 @@ import Link from "next/link";
 
 const navLinks = [
   { href: "/search", label: "Find a Home" },
-  { href: "/about", label: "Life & Culture" },
-  { href: "/events", label: "Things to Do" },
-  { href: "/communities", label: "Downtown Summerlin" },
-  { href: "/commercial", label: "Commercial" },
-  { href: "/map", label: "Maps" },
+  { href: "/about", label: "About" },
+  { href: "/community-guide", label: "Community Guide" },
+  { href: "/communities", label: "Communities" },
+  { href: "/market-reports", label: "Market Reports" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -38,4 +38,4 @@ export default function Header() {
       </div>
     </header>
   );
-} 
+}

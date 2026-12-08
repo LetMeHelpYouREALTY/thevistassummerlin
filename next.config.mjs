@@ -20,6 +20,13 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Legacy static HTML paths from the pre-Next.js site (GSC 404s as of 2026-12-08)
+      { source: '/pages/market-analysis.html', destination: '/market-analysis', permanent: true },
+      { source: '/pages/communities.html', destination: '/communities', permanent: true },
+      { source: '/pages/search.html', destination: '/search', permanent: true },
+      { source: '/pages/investment.html', destination: '/investment', permanent: true },
+      { source: '/pages/about.html', destination: '/about', permanent: true },
+
       // Other page redirects (middleware handles www/HTTP redirects)
       { source: '/communities/casa-blanca', destination: '/communities', permanent: true },
       { source: '/communities/villa-rosa', destination: '/communities', permanent: true },
