@@ -29,6 +29,9 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: AI_SEARCH_AGENTS, allow: '/', disallow: DISALLOW },
     ],
     sitemap: [
+      // Prefer the index in GSC (“Add a new sitemap” → sitemap-index.xml).
+      // Keep legacy leaf URLs listed so existing Search Console submissions stay valid.
+      `${site}/sitemap-index.xml`,
       `${site}/sitemap.xml`,
       `${site}/image-sitemap.xml`,
     ],
