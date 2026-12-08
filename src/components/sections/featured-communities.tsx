@@ -10,7 +10,7 @@ const featuredCommunities = [
     id: 'barrington',
     name: 'Barrington',
     description: 'Single-family homes with mountain views in The Vistas Summerlin',
-    image: '/subcommunities/IMG_0737.JPG',
+    image: '/images/heroes/hero-barrington.jpg',
     icon: Mountain,
     gradient: 'from-blue-500 to-purple-600',
     badge: 'Vistas subcommunity',
@@ -20,22 +20,32 @@ const featuredCommunities = [
     id: 'kingwood',
     name: 'Kingwood',
     description: 'Homes with resort-style community amenities in The Vistas Summerlin',
-    image: '/subcommunities/IMG_0738.JPG',
+    image: '/images/heroes/hero-community-estate.jpg',
     icon: TreePine,
     gradient: 'from-green-500 to-teal-600',
     badge: 'Vistas subcommunity',
     color: 'green',
   },
   {
-    id: 'santalina',
-    name: 'Santalina',
-    description: 'Mediterranean-inspired architecture with private courtyards in The Vistas Summerlin',
-    image: '/subcommunities/IMG_0739.JPG',
+    id: 'canterra',
+    name: 'Canterra',
+    description: 'Tuscan-inspired plans and oversized lots in The Vistas Summerlin',
+    image: '/images/heroes/hero-community-mediterranean.jpg',
     icon: Home,
     gradient: 'from-purple-500 to-pink-600',
     badge: 'Vistas subcommunity',
     color: 'purple',
-  }
+  },
+  {
+    id: 'altessa',
+    name: 'Altessa',
+    description: 'Gated condominium-style living at 100 Park Vista Drive',
+    image: '/images/heroes/hero-altessa.jpg',
+    icon: Home,
+    gradient: 'from-cyan-500 to-blue-600',
+    badge: 'Vistas subcommunity',
+    color: 'cyan',
+  },
 ];
 
 export default function FeaturedCommunities() {
@@ -70,14 +80,14 @@ export default function FeaturedCommunities() {
           </div>
           
           <h2 className="text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-            Discover Our Most
+            Compare Vistas
             <span className="block bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-              Prestigious Communities
+              Neighborhood Profiles
             </span>
           </h2>
           
           <p className="text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto leading-relaxed">
-            Experience the finest lifestyle options across our most sought-after subcommunities, 
+            Fact-checked builder, access, and plan details across The Vistas subcommunities, 
             each offering unique amenities and unparalleled quality of life.
           </p>
         </div>

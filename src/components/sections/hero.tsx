@@ -5,6 +5,8 @@ import { ChevronDown, Phone, Search, ArrowRight } from 'lucide-react';
 const FEATURED_COMMUNITIES = [
   { name: 'Canterra', href: '/communities/canterra' },
   { name: 'Kingwood', href: '/communities/kingwood' },
+  { name: 'Barrington', href: '/communities/barrington' },
+  { name: 'Altessa', href: '/communities/altessa' },
   { name: 'Portofino', href: '/communities/portofino' },
   { name: 'Santalina', href: '/communities/santalina' },
 ] as const;

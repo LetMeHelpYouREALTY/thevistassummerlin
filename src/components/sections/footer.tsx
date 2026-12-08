@@ -11,7 +11,10 @@ const footerLinks = {
     { name: 'Kingwood (The Vistas)', href: '/communities/kingwood' },
     { name: 'Santalina', href: '/communities/santalina' },
     { name: 'Portofino', href: '/communities/portofino' },
-    { name: 'Canterra', href: '/communities/canterra' }
+    { name: 'Canterra', href: '/communities/canterra' },
+    { name: 'Altessa', href: '/communities/altessa' },
+    { name: 'Sonesta', href: '/communities/sonesta' },
+    { name: 'Paradiso', href: '/communities/paradiso' },
   ],
   services: [
     { name: "What's my Las Vegas home worth?", href: '/valuation' },
@@ -21,6 +24,9 @@ const footerLinks = {
     { name: 'Vistas community guide', href: '/community-guide' },
     { name: 'Vistas schools guide', href: '/vistas/schools' },
     { name: 'Vistas HOA & SID fees', href: '/vistas/hoa-fees' },
+    { name: 'Getting around The Vistas', href: '/vistas/getting-around' },
+    { name: 'Outdoor recreation', href: '/vistas/outdoor-recreation' },
+    { name: 'Dining & shopping', href: '/vistas/dining-shopping' },
     { name: 'Homes for sale in Summerlin', href: '/summerlin/homes-for-sale' },
     { name: 'Summerlin zip code map', href: '/summerlin/zip-codes' }
   ],
@@ -65,7 +71,7 @@ export default function Footer() {
             <div className="mb-6">
               <SiteLogo variant="dark" />
               <p className="mb-6 mt-4 leading-relaxed text-blue-100">
-                I track pricing in all 28 Vistas subcommunities. If you are selling, I will show you the nearby closings and where buyers are negotiating this month.
+                I track pricing across The Vistas subcommunities. If you are selling, I will show you the nearby closings and where buyers are negotiating this month.
               </p>
             </div>
             

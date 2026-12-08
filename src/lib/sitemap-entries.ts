@@ -1,19 +1,12 @@
-import { getNeighborhoodSlugs } from '@/constants/neighborhoods'
+import { VISTAS_NEIGHBORHOODS } from '@/constants/vistas-neighborhoods'
 import { VISTAS_GUIDES, guidePath } from '@/constants/vistas-guides'
 import { getSiteUrl } from '@/lib/site-url'
 
 /**
- * Vistas subcommunity routes that exist in `app/(routes)/communities/*` but are not in
- * `constants/neighborhoods` (e.g. nav-only or extended coverage pages).
- * Keeps XML sitemaps aligned with real 200 URLs for Search Console.
+ * Hub / legacy community routes that are not individual VISTAS_NEIGHBORHOODS
+ * profiles. img-0737/0738/0739 308 elsewhere (see next.config) — keep out of sitemap.
  */
-const EXTRA_COMMUNITY_SLUGS = [
-  'ashton-park',
-  'santaluz',
-  'vistas',
-  // img-0737/0738/0739 are legacy photo-named URLs that 308 to real community
-  // pages (see next.config), so they stay out of the sitemap.
-] as const
+const EXTRA_COMMUNITY_SLUGS = ['vistas'] as const
 
 const STATIC_PATHS = [
   '',
@@ -56,7 +49,10 @@ export function getPageSitemapUrls(): string[] {
 
 export function getCommunitySitemapUrls(): string[] {
   const communitySlugs = [
-    ...new Set([...getNeighborhoodSlugs(), ...EXTRA_COMMUNITY_SLUGS]),
+    ...new Set([
+      ...VISTAS_NEIGHBORHOODS.map((hood) => hood.slug),
+      ...EXTRA_COMMUNITY_SLUGS,
+    ]),
   ].sort((a, b) => a.localeCompare(b, 'en'))
 
   return communitySlugs.map((slug) => absoluteUrl(`/communities/${slug}`))

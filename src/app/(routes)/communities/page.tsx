@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Navigation from '@/components/sections/navigation';
 import Footer from '@/components/sections/footer';
-import { Search, MapPin, Filter, Grid, List, Star, Home, Users, TreePine, ArrowRight, ChevronDown } from 'lucide-react';
+import { Search, MapPin, Filter, Grid, List, Home, Users, TreePine, ArrowRight, ChevronDown } from 'lucide-react';
 import RealScoutAdvancedSearch from '@/components/RealScoutAdvancedSearch';
 import RealScoutYourListings from '@/components/RealScoutYourListings';
 import PropertyCategories from '@/components/sections/property-categories';
@@ -13,6 +13,7 @@ import FeaturedCommunities from '@/components/sections/featured-communities';
 import { PostHeroOfficeListings } from '@/components/sections/post-hero-office-listings';
 
 import { PhotoBackdrop } from '@/components/sections/photo-backdrop';
+import { VISTAS_NEIGHBORHOODS } from '@/constants/vistas-neighborhoods';
 // Debounce utility function
 const debounce = (func: Function, wait: number) => {
   let timeout: NodeJS.Timeout;
@@ -26,70 +27,24 @@ const debounce = (func: Function, wait: number) => {
   };
 };
 
-const allCommunities = [
-  {
-    id: 'barrington',
-    name: 'Barrington',
-    description: 'Elegant homes with sophisticated architecture and premium amenities',
-    priceRange: '$750K - $1.8M',
-    homesAvailable: 8,
-    image: '/subcommunities/IMG_0737.JPG',
-    features: ['Sophisticated Architecture', 'Premium Amenities', 'Gated Community', 'Landscaped Grounds'],
-    category: 'Luxury'
-  },
-  {
-    id: 'kingwood',
-    name: 'Kingwood',
-    description: 'Royal-inspired homes with majestic mountain views and luxury finishes',
-    priceRange: '$850K - $2.1M',
-    homesAvailable: 6,
-    image: '/subcommunities/IMG_0738.JPG',
-    features: ['Mountain Views', 'Luxury Finishes', 'Private Patios', 'Resort-Style Pool'],
-    category: 'Luxury'
-  },
-  {
-    id: 'santalina',
-    name: 'Santalina',
-    description: 'Mediterranean-inspired homes with warm colors and outdoor living spaces',
-    priceRange: '$650K - $1.4M',
-    homesAvailable: 12,
-    image: '/subcommunities/IMG_0739.JPG',
-    features: ['Mediterranean Style', 'Outdoor Living', 'Warm Colors', 'Community Gardens'],
-    category: 'Premium'
-  },
-  {
-    id: 'bella-vista',
-    name: 'Bella Vista',
-    description: 'Beautiful views and charming homes with Italian-inspired architecture',
-    priceRange: '$600K - $1.3M',
-    homesAvailable: 15,
-    image: '/subcommunities/IMG_0737.JPG',
-    features: ['Beautiful Views', 'Italian Architecture', 'Charming Streets', 'Community Center'],
-    category: 'Premium'
-  },
-  {
-    id: 'canterra',
-    name: 'Canterra',
-    description: 'Tuscan-inspired villas with oversized lots and luxury finishes',
-    priceRange: '$1M - $2M',
-    homesAvailable: 10,
-    image: '/subcommunities/IMG_0738.JPG',
-    features: ['Oversized Lots', 'Tuscan Architecture', 'Luxury Finishes', 'Community Amenities'],
-    category: 'Luxury'
-  },
-  {
-    id: 'sonesta',
-    name: 'Sonesta',
-    description: 'Resort-style living with modern amenities and mountain views',
-    priceRange: '$800K - $1.2M',
-    homesAvailable: 20,
-    image: '/subcommunities/IMG_0739.JPG',
-    features: ['Resort Style', 'Mountain Views', 'Modern Amenities', 'Community Events'],
-    category: 'Family'
-  }
-];
+const allCommunities = VISTAS_NEIGHBORHOODS.map((hood) => {
+  const accessLabel = hood.access.toLowerCase().includes('gated')
+    ? 'Gated'
+    : hood.access.toLowerCase().includes('not gated')
+      ? 'Open access'
+      : 'Access varies';
+  return {
+    id: hood.slug,
+    name: hood.name,
+    description: hood.headline,
+    detail: `${hood.builder ?? 'Builder varies'} · ${hood.homeCount} · ${hood.sizes}`,
+    image: hood.heroImage,
+    features: [accessLabel, hood.stories, hood.homeType, hood.styleNote].filter(Boolean),
+    category: accessLabel,
+  };
+});
 
-const categories = ['All', 'Luxury', 'Premium', 'Family'];
+const categories = ['All', 'Gated', 'Open access', 'Access varies'];
 
 export default function CommunitiesPage() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -147,9 +102,9 @@ export default function CommunitiesPage() {
               Discover The Vistas Communities
             </h1>
             <p className="text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto leading-relaxed mb-12">
-              Dr. Jan Duffy specializes in The Vistas Summerlin luxury community. Explore 28 prestigious 
-              subcommunities, each offering unique luxury living experiences with flexible scheduling 
-              that works around YOUR lifestyle.
+              Dr. Jan Duffy tracks The Vistas Summerlin across all subcommunities in Summerlin West
+              (ZIP 89138). Compare builders, home counts, and access details, then tour with
+              flexible scheduling that works around your calendar.
             </p>
             
             {/* V0 Search Bar */}
@@ -186,10 +141,11 @@ export default function CommunitiesPage() {
             
             <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed">
               <p className="text-xl mb-6">
-                Discover The Vistas Summerlin's 28 distinct subcommunities, each offering unique 
-                architectural styles and luxury amenities. From Mediterranean-inspired <Link href="/communities/portofino" className="text-blue-600 hover:text-blue-800 font-semibold underline">Portofino</Link> 
-                to the royal elegance of <Link href="/communities/kingwood" className="text-blue-600 hover:text-blue-800 font-semibold underline">Kingwood</Link>, The Vistas provides diverse options for 
-                discerning homebuyers seeking the ultimate in Summerlin living.
+                The Vistas includes distinct subcommunities with different builders, plan sizes, and
+                access rules. Start with <Link href="/communities/portofino" className="text-blue-600 hover:text-blue-800 font-semibold underline">Portofino</Link>,{' '}
+                <Link href="/communities/kingwood" className="text-blue-600 hover:text-blue-800 font-semibold underline">Kingwood</Link>,{' '}
+                <Link href="/communities/canterra" className="text-blue-600 hover:text-blue-800 font-semibold underline">Canterra</Link>, and{' '}
+                <Link href="/communities/barrington" className="text-blue-600 hover:text-blue-800 font-semibold underline">Barrington</Link>, then compare the full list below before you tour.
               </p>
               
               <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -205,11 +161,13 @@ export default function CommunitiesPage() {
               </p>
               
               <p className="mb-6">
-                The Vistas Summerlin features world-class subcommunities including <Link href="/communities/barrington" className="text-blue-600 hover:text-blue-800 font-semibold underline">Barrington</Link> with 
-                sophisticated architecture, <Link href="/communities/kingwood" className="text-blue-600 hover:text-blue-800 font-semibold underline">Kingwood</Link> with royal-inspired homes and mountain views, 
-                and <Link href="/communities/santalina" className="text-blue-600 hover:text-blue-800 font-semibold underline">Santalina</Link> with Mediterranean charm. Each community offers unique amenities 
-                ranging from resort-style pools to private patios and landscaped grounds, creating 
-                a diverse portfolio of luxury living options.
+                Fact-checked neighborhood pages cover builders and plan ranges for pockets such as{' '}
+                <Link href="/communities/barrington" className="text-blue-600 hover:text-blue-800 font-semibold underline">Barrington</Link>,{' '}
+                <Link href="/communities/kingwood" className="text-blue-600 hover:text-blue-800 font-semibold underline">Kingwood</Link>,{' '}
+                <Link href="/communities/santalina" className="text-blue-600 hover:text-blue-800 font-semibold underline">Santalina</Link>,{' '}
+                <Link href="/communities/sonesta" className="text-blue-600 hover:text-blue-800 font-semibold underline">Sonesta</Link>, and{' '}
+                <Link href="/communities/vistas" className="text-blue-600 hover:text-blue-800 font-semibold underline">The Vistas village hub</Link>.
+                Confirm square footage, dues, and SID balances on the MLS sheet for any specific address.
               </p>
               
               <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -217,10 +175,10 @@ export default function CommunitiesPage() {
               </h3>
               
               <p className="mb-6">
-                Our current inventory spans The Vistas Summerlin's prestigious communities with 
-                luxury homes ranging from $500,000 to $600,000. Each property benefits 
-                from The Vistas' world-class amenities including the community center at 11312 
-                Parkside Way, miles of walking paths, and access to TPC Summerlin golf course. Browse our live listings above or <Link href="/market-reports" className="text-blue-600 hover:text-blue-800 font-semibold underline">view market trends</Link>.
+                Live MLS inventory is in the listings widget above — prices move with the market, so
+                use RealScout rather than a static range. Village amenities include the community
+                center at 11312 Parkside Way and Summerlin trail connections. Browse listings above
+                or <Link href="/market-reports" className="text-blue-600 hover:text-blue-800 font-semibold underline">view market trends</Link>.
               </p>
               
               <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -239,11 +197,10 @@ export default function CommunitiesPage() {
               </h3>
               
               <p className="mb-6">
-                The Vistas Community Center, located at 11312 Parkside Way, serves as the heart 
-                of our community. This world-class facility features basketball courts, tennis 
-                courts, a football field, and ample green spaces perfect for family recreation. 
-                The community also offers miles of walking paths, professionally maintained parks, 
-                and access to TPC Summerlin golf course.
+                The Vistas Community Center at 11312 Parkside Way includes courts, fields, and
+                green space. Summerlin also publishes a trail network connecting villages and parks.
+                See the <Link href="/vistas/parks" className="text-blue-600 hover:text-blue-800 font-semibold underline">parks guide</Link> and{' '}
+                <Link href="/vistas/outdoor-recreation" className="text-blue-600 hover:text-blue-800 font-semibold underline">outdoor recreation guide</Link> for details.
               </p>
               
               <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -251,11 +208,12 @@ export default function CommunitiesPage() {
               </h3>
               
               <p className="mb-6">
-                The Vistas Summerlin HOA fees typically range from $200 to $400 per month, 
-                depending on the specific subcommunity and included amenities. These fees 
-                cover professional landscape maintenance, community security, and access to 
-                shared facilities. The community is served by nearby public schools including 
-                Palo Verde High School and Ernest May Elementary.
+                Master assessments differ across Summerlin West, North, and South, and many
+                neighborhoods add sub-association dues plus Special Improvement District (SID)
+                balances. Use the{' '}
+                <Link href="/vistas/hoa-fees" className="text-blue-600 hover:text-blue-800 font-semibold underline">HOA and SID guide</Link>{' '}
+                and confirm school zoning by address in the{' '}
+                <Link href="/vistas/schools" className="text-blue-600 hover:text-blue-800 font-semibold underline">schools guide</Link>.
               </p>
               
               <h3 className="text-2xl font-bold text-gray-900 mb-4 mt-8">
@@ -418,17 +376,14 @@ export default function CommunitiesPage() {
                   />
                   <div className="absolute top-4 left-4">
                     <span className={`px-3 py-1 rounded-full text-sm font-semibold ${
-                      community.category === 'Luxury' 
-                        ? 'bg-purple-100 text-purple-800' 
-                        : community.category === 'Premium'
+                      community.category === 'Gated'
                         ? 'bg-blue-100 text-blue-800'
-                        : 'bg-green-100 text-green-800'
+                        : community.category === 'Open access'
+                        ? 'bg-emerald-100 text-emerald-800'
+                        : 'bg-amber-100 text-amber-800'
                     }`}>
                       {community.category}
                     </span>
-                  </div>
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-full p-2">
-                    <Star className="w-5 h-5 text-yellow-500" />
                   </div>
                 </div>
 
@@ -437,12 +392,10 @@ export default function CommunitiesPage() {
                   <h3 className="text-2xl font-bold text-gray-900 mb-2">{community.name}</h3>
                   <p className="text-gray-600 mb-4 line-clamp-2">{community.description}</p>
                   
-                  {/* Price & Stats */}
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="text-2xl font-bold text-blue-600">{community.priceRange}</div>
-                    <div className="flex items-center space-x-1 text-gray-600">
-                      <Home className="w-4 h-4" />
-                      <span className="text-sm">{community.homesAvailable} homes</span>
+                  <div className="mb-4">
+                    <div className="flex items-start space-x-2 text-gray-700">
+                      <Home className="w-4 h-4 mt-1 shrink-0" />
+                      <span className="text-sm leading-relaxed">{community.detail}</span>
                     </div>
                   </div>
 

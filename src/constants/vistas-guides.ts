@@ -550,7 +550,12 @@ export const VISTAS_GUIDES: readonly Guide[] = [
       {
         h2: 'Parks inside The Vistas',
         intro: [
-          'For play areas, ball fields, and the community pool, see the Vistas parks guide.',
+          'For play areas, ball fields, and the community pool, see the Vistas parks guide. Named stops buyers ask about most often include The Vistas Community Park and Center, North Tower Park, and South Tower Park.',
+        ],
+        bullets: [
+          'Start with the parks guide for addresses and what each site includes.',
+          'Confirm pool and center hours with the association before you plan around them.',
+          'Pair park proximity with street-level comps \u2014 two homes a few blocks apart can feel very different.',
         ],
       },
       {
@@ -571,6 +576,11 @@ export const VISTAS_GUIDES: readonly Guide[] = [
       {
         question: 'How many miles of trails does Summerlin have?',
         answer: 'Summerlin publishes more than 150 miles of trails. Use Summerlin\u2019s trail map for current routes.',
+      },
+      {
+        question: 'Which parks are inside The Vistas?',
+        answer:
+          'Buyers most often ask about The Vistas Community Park and Center, North Tower Park, and South Tower Park. See the Vistas parks guide for details and verify hours with the association.',
       },
     ],
     sources: [
@@ -607,6 +617,16 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         intro: [
           'Vista Commons is a 13-acre neighborhood shopping center of more than 100,000 square feet anchored by Albertsons, according to Summerlin\u2019s village profile. Tenants change, so check current listings online.',
         ],
+        table: {
+          caption: 'Centers Vistas residents use most (tenants change \u2014 verify before you go)',
+          headers: ['Center', 'Rough role', 'Notes'],
+          rows: [
+            ['Vista Commons', 'In-village grocery and daily errands', '13 acres; Albertsons-anchored per Summerlin village profile'],
+            ['Downtown Summerlin', 'Open-air retail, dining, events', 'Also home to Las Vegas Ballpark (Aviators)'],
+            ['Red Rock Casino Resort Spa', 'Dining and entertainment', 'West Charleston near the beltway; check age rules'],
+            ['Sahara & Town Center retail', 'Larger grocery / retail trip', 'Whole Foods center opened May 2025 per Summerlin info'],
+          ],
+        },
         figure: {
           src: '/images/guides/guide-dining-shopping-entertainment.jpg',
           alt: 'AI-generated illustration of an open-air plaza with restaurants and shops at dusk near Summerlin, Las Vegas',
@@ -643,6 +663,11 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         question: 'What is Downtown Summerlin?',
         answer:
           'Downtown Summerlin is Summerlin\u2019s open-air shopping, dining, and entertainment district and the home of Las Vegas Ballpark, where the Las Vegas Aviators play.',
+      },
+      {
+        question: 'Where do Vistas residents go for a larger night out?',
+        answer:
+          'Downtown Summerlin and Red Rock Casino Resort Spa are the usual short drives. Confirm hours, events, and any age restrictions on each venue\u2019s site before you go.',
       },
     ],
     sources: [HOWARD_HUGHES_SOURCE, { label: 'Downtown Summerlin official site', url: 'https://www.downtownsummerlin.com' }],
@@ -682,6 +707,18 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         outro: [
           'Which interchange is fastest depends on your street, so check a map app for your address and the time of day you travel.',
         ],
+        table: {
+          caption: 'Arterials near The Vistas and what they connect (verify routing for your street)',
+          headers: ['Road', 'Useful for', 'Nearby neighborhoods'],
+          rows: [
+            ['I-215 Beltway', 'Valley-wide freeway access', 'West edge of The Vistas'],
+            ['Far Hills Avenue', 'Local east-west travel inside the village', 'Barrington, Altessa'],
+            ['Alta Drive', 'East-west arterial toward the beltway', 'Paradiso, Canterra area'],
+            ['Town Center Drive', 'North-south toward Downtown Summerlin', 'Central Summerlin West'],
+            ['Hualapai Way', 'North-south connector toward Charleston', 'Western Summerlin routes'],
+            ['Charleston Boulevard', 'Red Rock Canyon and east toward the Strip', 'Southern approach corridors'],
+          ],
+        },
         figure: {
           src: '/images/guides/guide-getting-around.jpg',
           alt: 'AI-generated illustration of a palm-lined boulevard heading toward the Spring Mountains in Summerlin, Las Vegas',
@@ -693,12 +730,18 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         intro: [
           'Harry Reid International Airport (formerly McCarran) is roughly 20 miles from The Vistas. Public mapping from Altessa estimates about 19.6 miles and 25 minutes in normal conditions. Rush hour, events, and construction can add time, so allow extra on travel days.',
         ],
+        numbered: [
+          'Check your map app for the exact I-215 route from your street, not a village average.',
+          'Add buffer for morning and evening peaks on the beltway.',
+          'On flight days, check NDOT alerts for construction before you leave.',
+        ],
       },
       {
         h2: 'Everyday errands',
         bullets: [
           'Public mapping from Altessa lists three shopping centers within 2.6 miles, about a six-minute drive.',
           'Summerlin Hospital Medical Center is about 2.7 miles from Altessa, about five minutes.',
+          'ZIP 89138 covers The Vistas; see the Summerlin ZIP guide for how 89135 and 89134 sit relative to West.',
         ],
       },
     ],
@@ -711,6 +754,11 @@ export const VISTAS_GUIDES: readonly Guide[] = [
       {
         question: 'What freeway serves The Vistas?',
         answer: 'The I-215 Beltway runs along Summerlin\u2019s west side near The Vistas.',
+      },
+      {
+        question: 'Which roads matter most inside The Vistas?',
+        answer:
+          'Far Hills Avenue and Alta Drive handle a lot of local trips. Town Center Drive and Hualapai Way connect toward Downtown Summerlin and Charleston Boulevard. Confirm the best exit for your street with a map app.',
       },
     ],
     sources: [
@@ -761,12 +809,24 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         ],
       },
       {
+        h2: 'Summerlin West vs North and South',
+        intro: [
+          'The Vistas sits in Summerlin West. Master assessments differ across West, North, and South, and many neighborhoods add sub-association dues. When you compare two listings, match the master association first, then the sub-HOA, then SID balances.',
+        ],
+        bullets: [
+          'West (includes The Vistas): start with the HOA/SID guide on this site, then confirm the parcel numbers on title.',
+          'North and South: useful comps for lifestyle, but not interchangeable for monthly cost.',
+          'New construction and resale mix differs by village — ask which inventory type you are seeing.',
+        ],
+      },
+      {
         h2: 'Where do I start?',
         numbered: [
-          'Pick the part of Summerlin that fits your commute and lifestyle.',
+          'Pick the part of Summerlin that fits your commute and schedule.',
           'Compare monthly cost with the HOA, SID, and tax estimates, not list price alone.',
-          'Check school zoning for each address.',
+          'Check school zoning for each address by street, not by village name.',
           'Tour in person and ask for the resale package early.',
+          'Save a RealScout search so new MLS matches reach you the same day.',
         ],
       },
     ],
@@ -780,6 +840,11 @@ export const VISTAS_GUIDES: readonly Guide[] = [
         question: 'Are Summerlin HOA fees the same everywhere?',
         answer:
           'No. Summerlin North, South, and West have different master assessments, and many neighborhoods add sub-association dues and special assessments.',
+      },
+      {
+        question: 'Is The Vistas in Summerlin West?',
+        answer:
+          'Yes. The Vistas is a Summerlin West village in ZIP 89138. Confirm master and sub-association dues for the specific parcel before you write an offer.',
       },
     ],
     sources: [
