@@ -16,6 +16,7 @@ import { AnswerFacts } from '@/components/AnswerFacts';
 import { BrokerageDisclosure } from '@/components/BrokerageDisclosure';
 import { GbpActionStrip } from '@/components/sections/gbp-action-strip';
 import { getSiteUrl } from '@/lib/site-url';
+import { Analytics } from '@vercel/analytics/next';
 
 const siteUrl = getSiteUrl();
 
@@ -197,6 +198,7 @@ export default function RootLayout({
         {children}
         <AnswerFacts />
         <BrokerageDisclosure />
+        <Analytics />
       
         {/* Follow Up Boss pixel (Widget Tracker) */}
         <Script id="fub-widget-tracker" strategy="afterInteractive">{`
