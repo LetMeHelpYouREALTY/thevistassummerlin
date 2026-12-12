@@ -4,6 +4,7 @@ import { Playfair_Display, DM_Sans } from "next/font/google";
 import "@/styles/globals.css";
 import "@/styles/realscout-widgets.css";
 import Script from 'next/script';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { 
   RealEstateExpertSchema, 
   WebsiteSchema,
@@ -208,6 +209,7 @@ e.parentNode.insertBefore(t,e);})
 window.widgetTracker("create", "WT-XQHVYQWW");
 window.widgetTracker("send", "pageview");
         `}</Script>
+        <SpeedInsights />
 </body>
     </html>
   );
